@@ -1,8 +1,8 @@
 {
-"zaktualizowano": "2026-11-28T21:40:35+00:00",
+"zaktualizowano": "2026-11-29T02:55:23+00:00",
 "polska": [
 {
-"t": "Rosja atakuje w Ukrainie. Jest alert RCB dla mieszkańców Lubelszczyzny",
+"t": "Rosja atakuje w Ukrainie. RCB wysłało alert do mieszkańców Lubelszczyzny",
 "l": "https://wiadomosci.onet.pl/kraj/rosja-atakuje-w-ukrainie-jest-alert-rcb-dla-mieszkancow-lubelszczyzny/4h96x59",
 "z": "Onet",
 "d": "2026-11-28T21:25:28+00:00"
@@ -148,6 +148,30 @@
 ],
 "swiat": [
 {
+"t": "Media: Starlink posłużył do ataków na armię USA. W firmie Muska poleciały głowy",
+"l": "https://wiadomosci.onet.pl/swiat/iran-mial-uzywac-starlinka-przeciw-usa-tak-zareagowal-elon-musk/tpz8lcx",
+"z": "Onet",
+"d": "2026-11-29T02:23:49+00:00"
+},
+{
+"t": "Wrze na Bałkanach. Policja użyła dronów z gazem przeciwko tłumowi",
+"l": "https://wiadomosci.onet.pl/swiat/gwaltowne-starcia-w-tiranie-wsrod-rannych-sa-rowniez-dziennikarze/hbnf985",
+"z": "Onet",
+"d": "2026-11-28T23:47:10+00:00"
+},
+{
+"t": "Rosyjski statek w strefie zdemilitaryzowanej. Jest objęty sankcjami",
+"l": "https://wiadomosci.onet.pl/swiat/niepokojacy-ruch-rosjan-w-arktyce-tajemniczy-statek-zawinal-na-svalbard/xmksen7",
+"z": "Onet",
+"d": "2026-11-28T23:08:27+00:00"
+},
+{
+"t": "Trzęsienie ziemi nawiedziło Kalifornię",
+"l": "https://www.rmf24.pl/fakty/swiat/news-trzesienie-ziemi-nawiedzilo-kalifornie,nIdn,1028132",
+"z": "RMF24",
+"d": "2026-11-28T21:45:00+00:00"
+},
+{
 "t": "Pilny dekret Zełenskiego. O tym media w Ukrainie nie będą mogły pisać",
 "l": "https://wiadomosci.onet.pl/swiat/wolodymyr-zelenski-podpisal-pilny-dekret-surowy-zakaz-dla-mediow-wkracza-sbu/0cz04wx",
 "z": "Onet",
@@ -256,12 +280,6 @@
 "d": "2026-11-28T15:05:53+00:00"
 },
 {
-"t": "Zełenski wydał rozkaz. Ukraina chce całkowicie zniszczyć Most Krymski",
-"l": "https://www.rmf24.pl/fakty/swiat/news-zelenski-wydal-rozkaz-ukraina-chce-calkowicie-zniszczyc-most,nIdn,1028105",
-"z": "RMF24",
-"d": "2026-11-28T14:30:00+00:00"
-},
-{
 "t": "Ruch w cieśninie Ormuz i Bramie Łez jak przed wojną. Jeden telefon z Iranu lub zbłąkany strzał i wszystko się posypie",
 "l": "https://wiadomosci.onet.pl/swiat/ruch-w-ormuzie-i-bramie-lez-jak-przed-wojna-jeden-zblakany-strzal-i-wszystko-sie/6vbwc88",
 "z": "Onet",
@@ -272,24 +290,6 @@
 "l": "https://wiadomosci.onet.pl/swiat/dwaj-nastepcy-trumpa-z-problemami-narazili-sie-prezydentowi/65cs97g",
 "z": "Onet",
 "d": "2026-11-28T13:52:56+00:00"
-},
-{
-"t": "Generał Carter: Putin może wkrótce przetestować NATO. Musimy stać się militarnym jeżozwierzem, zanim zaatakuje",
-"l": "https://wiadomosci.onet.pl/swiat/general-carter-putin-grozi-nato-musimy-szybko-przyjac-strategie-jezozwierza/xep7ny0",
-"z": "Onet",
-"d": "2026-11-28T11:15:47+00:00"
-},
-{
-"t": "Ukraina szykuje się do nowego ataku, który pognębi Putina. \"Czy Rosjanie są gotowi stawić czoła nieuchronnym konsekwencjom?\"",
-"l": "https://wiadomosci.onet.pl/swiat/ukraina-szykuje-nowy-atak-na-most-krymski-zamierza-go-calkowicie-zniszczyc/7b8bjkw",
-"z": "Onet",
-"d": "2026-11-28T10:11:40+00:00"
-},
-{
-"t": "Katastrofa wojskowego śmigłowca w Ameryce Południowej. Nie żyje ośmiu żołnierzy",
-"l": "https://wiadomosci.onet.pl/swiat/katastrofa-wojskowego-smiglowca-w-peru-nie-zyje-osmiu-zolnierzy/7qtxzl4",
-"z": "Onet",
-"d": "2026-11-28T09:17:20+00:00"
 }
 ],
 "religia": [
