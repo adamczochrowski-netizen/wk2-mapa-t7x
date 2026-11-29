@@ -1,6 +1,18 @@
 {
-"zaktualizowano": "2026-11-29T02:55:34+00:00",
+"zaktualizowano": "2026-11-29T11:45:18+00:00",
 "prad": [
+{
+"od": "2026-11-29 11:08:17",
+"do": "2026-11-29 13:15:00",
+"gminy": [
+"Krasnystaw"
+],
+"miejsca": [
+"Łany"
+],
+"opis": "Werbkowice: ul. Kryształowa, ul. Wspólna, ul. Buczyńskiego Stanisława, ul. 3 Maja, ul. Słoneczna, ul. Księdza Klingera, ul. Zamojska, ul. Pogodna, ul. Prusa, ul. Sienkiewicza, ul. 100-lecia Odzyskania Niepodległości, ul. Przemysłowa, ul. Konopnickiej, ul. Kopernika, ul. Parkowa, ul. Reja Mikołaja, ul. Staszica, ul. Kościuszki, ul. Piłsudskiego Józefa, ul. Generała Sikorskiego, ul. Wojska Polskiego",
+"odwolane": true
+},
 {
 "od": "2026-11-30 08:00:00",
 "do": "2026-11-30 16:00:00",
