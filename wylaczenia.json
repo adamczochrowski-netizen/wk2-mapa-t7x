@@ -1,57 +1,6 @@
 {
-"zaktualizowano": "2026-12-02T16:40:42+00:00",
+"zaktualizowano": "2026-12-03T18:41:52+00:00",
 "prad": [
-{
-"od": "2026-12-03 08:00:00",
-"do": "2026-12-03 12:00:00",
-"gminy": [
-"Sułów"
-],
-"miejsca": [
-"Deszkowice Pierwsze"
-],
-"opis": "Deszkowice Pierwsze",
-"odwolane": false
-},
-{
-"od": "2026-12-03 08:00:00",
-"do": "2026-12-03 15:00:00",
-"gminy": [
-"Krasnystaw"
-],
-"miejsca": [
-"Krasnystaw"
-],
-"opis": "Krasnystaw: ul. Kardynała Stefana Wyszyńskiego",
-"odwolane": false
-},
-{
-"od": "2026-12-03 08:30:00",
-"do": "2026-12-03 15:30:00",
-"gminy": [
-"Krasnystaw"
-],
-"miejsca": [
-"Krasnystaw"
-],
-"opis": "Krasnystaw: ul. Tytoniowa, ul. Wiśniowa, ul. Witosa, ul. Kwiatowa",
-"odwolane": false
-},
-{
-"od": "2026-12-03 11:00:00",
-"do": "2026-12-03 15:00:00",
-"gminy": [
-"Sułów"
-],
-"miejsca": [
-"Kawęczyn-Kolonia",
-"Rozłopy",
-"Rozłopy-Kolonia",
-"Tworyczów"
-],
-"opis": "Tworyczów; Rozłopy-Kolonia; Kawęczyn-Kolonia; Rozłopy",
-"odwolane": false
-},
 {
 "od": "2026-12-07 08:30:00",
 "do": "2026-12-07 09:30:00",
@@ -76,6 +25,18 @@
 "Wólka Panieńska"
 ],
 "opis": "Jatutów; Wólka Panieńska",
+"odwolane": false
+},
+{
+"od": "2026-12-09 08:00:00",
+"do": "2026-12-09 15:00:00",
+"gminy": [
+"Skierbieszów"
+],
+"miejsca": [
+"Podwysokie"
+],
+"opis": "Podwysokie",
 "odwolane": false
 },
 {
