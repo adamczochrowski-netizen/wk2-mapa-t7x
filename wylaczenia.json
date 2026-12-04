@@ -1,5 +1,5 @@
 {
-"zaktualizowano": "2026-12-04T09:53:31+00:00",
+"zaktualizowano": "2026-12-04T18:53:12+00:00",
 "prad": [
 {
 "od": "2026-12-07 08:30:00",
@@ -40,6 +40,18 @@
 "odwolane": false
 },
 {
+"od": "2026-12-10 08:30:00",
+"do": "2026-12-10 14:00:00",
+"gminy": [
+"Łopiennik Górny"
+],
+"miejsca": [
+"Nowiny"
+],
+"opis": "Nowiny; Izdebno-Kolonia",
+"odwolane": false
+},
+{
 "od": "2026-12-11 08:00:00",
 "do": "2026-12-11 15:00:00",
 "gminy": [
@@ -67,6 +79,18 @@
 },
 {
 "od": "2026-12-14 08:00:00",
+"do": "2026-12-14 15:00:00",
+"gminy": [
+"Krasnystaw"
+],
+"miejsca": [
+"Siennica Nadolna"
+],
+"opis": "Siennica Nadolna",
+"odwolane": false
+},
+{
+"od": "2026-12-14 08:00:00",
 "do": "2026-12-14 16:00:00",
 "gminy": [
 "Nielisz"
@@ -76,6 +100,30 @@
 ],
 "opis": "Złojec",
 "odwolane": false
+},
+{
+"od": "2026-12-15 08:00:00",
+"do": "2026-12-15 15:00:00",
+"gminy": [
+"Siennica Różana"
+],
+"miejsca": [
+"Baraki"
+],
+"opis": "Baraki",
+"odwolane": false
+},
+{
+"od": "2026-12-16 08:00:00",
+"do": "2026-12-16 15:00:00",
+"gminy": [
+"Krasnystaw"
+],
+"miejsca": [
+"Siennica Nadolna"
+],
+"opis": "Siennica Nadolna",
+"odwolane": true
 }
 ],
 "woda": [
