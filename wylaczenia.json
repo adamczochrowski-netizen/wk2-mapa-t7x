@@ -1,5 +1,5 @@
 {
-"zaktualizowano": "2026-12-03T18:41:52+00:00",
+"zaktualizowano": "2026-12-04T09:53:31+00:00",
 "prad": [
 {
 "od": "2026-12-07 08:30:00",
@@ -37,6 +37,20 @@
 "Podwysokie"
 ],
 "opis": "Podwysokie",
+"odwolane": false
+},
+{
+"od": "2026-12-11 08:00:00",
+"do": "2026-12-11 15:00:00",
+"gminy": [
+"Gorzków"
+],
+"miejsca": [
+"Chorupnik",
+"Gorzków-Osada",
+"Góry"
+],
+"opis": "Chorupnik; Góry; Gorzków-Osada: ul. Główna",
 "odwolane": false
 },
 {
