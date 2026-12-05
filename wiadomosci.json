@@ -1,6 +1,48 @@
 {
-"zaktualizowano": "2026-12-04T18:52:59+00:00",
+"zaktualizowano": "2026-12-05T01:39:34+00:00",
 "polska": [
+{
+"t": "Porozumienie Konfederacji i Rozwoju Plus. Chodzi o kandydata do Rady Mediów Narodowych",
+"l": "https://wiadomosci.onet.pl/kraj/konfederacja-i-rozwoj-plus-dogadali-sie-wspolny-kandydat-do-rmn/dkczz87",
+"z": "Onet",
+"d": "2026-12-04T21:55:16+00:00"
+},
+{
+"t": "Andrzej Domański porównany do Mateusza Morawieckiego. \"Chyba powinienem się obrazić\"",
+"l": "https://wiadomosci.onet.pl/kraj/andrzej-domanski-nastepca-donalda-tuska-odpowiedzial-wymijajaco/z82x65g",
+"z": "Onet",
+"d": "2026-12-04T21:26:17+00:00"
+},
+{
+"t": "Wieczorny alert dla mieszkańców Lubelszczyzny. Trwał niecałe 20 minut",
+"l": "https://www.rmf24.pl/regiony/lublin/news-wieczorny-alert-dla-mieszkancow-lubelszczyzny-trwal-niecale-,nIdn,1029087",
+"z": "RMF24",
+"d": "2026-12-04T20:18:00+00:00"
+},
+{
+"t": "Atak Rosji na zachodnią Ukrainę. Polska poderwała myśliwce, uderzenia blisko granicy",
+"l": "https://wiadomosci.onet.pl/kraj/atak-rosji-na-zachodnia-ukraine-polska-poderwala-mysliwce/ey3cht8",
+"z": "Onet",
+"d": "2026-12-04T20:02:59+00:00"
+},
+{
+"t": "Dowódca Bundeswehry o rosyjskich pociskach w Polsce. \"Rosja wysłała wyraźny sygnał\"",
+"l": "https://wiadomosci.onet.pl/kraj/niemiecki-general-o-rosyjskich-pociskach-w-polsce-rosja-wyslala-wyrazny-sygnal/ynyk6s4",
+"z": "Onet",
+"d": "2026-12-04T19:57:29+00:00"
+},
+{
+"t": "Baza wojsk USA pod znakiem zapytania? Wiceszefowa MON komentuje. \"Nie widzę zawahania\"",
+"l": "https://wiadomosci.onet.pl/kraj/baza-wojsk-usa-pod-znakiem-zapytania-sobkowiak-czarnecka-komentuje/8nwr2vx",
+"z": "Onet",
+"d": "2026-12-04T19:17:32+00:00"
+},
+{
+"t": "Żurek: Prokuratura powinna zająć się nieprawidłowościami w Trybunale Konstytucyjnym",
+"l": "https://www.rmf24.pl/fakty/polska/news-zurek-prokuratura-powinna-zajac-sie-nieprawidlowosciami-w-tr,nIdn,1029080",
+"z": "RMF24",
+"d": "2026-12-04T18:52:00+00:00"
+},
 {
 "t": "Były szef RARS się nie poddaje. Ruch Michała Kuczmierowskiego w sprawie ekstradycji",
 "l": "https://wiadomosci.onet.pl/kraj/byly-szef-rars-sie-nie-poddaje-ruch-michala-kuczmierowskiego-w-sprawie-ekstradycji/ejz0lrd",
@@ -102,51 +144,111 @@
 "l": "https://wiadomosci.onet.pl/kraj/wewnetrzny-list-szefa-polskiej-armii-do-nato-obnaza-slabosc-polski-wyjasniamy/g519s49",
 "z": "Onet",
 "d": "2026-12-04T15:00:58+00:00"
-},
-{
-"t": "Poseł zamilkł, bo zawiódł go gadżet. Teraz tłumaczy, co widzi przez \"czarodziejskie okulary\"",
-"l": "https://wiadomosci.onet.pl/kraj/futurystyczny-gadzet-zawiodl-posla-jaroslaw-sachajko-wyjasnia-jak-dziala/yxnyrrw",
-"z": "Onet",
-"d": "2026-12-04T14:46:47+00:00"
-},
-{
-"t": "Dobry pomysł to dopiero początek. Skąd Polacy biorą pieniądze na zmienianie świata wokół siebie?",
-"l": "https://wiadomosci.onet.pl/kraj/finansowanie-organizacji-pozarzadowych-w-polsce-jak-dziala-program-nowefio/f014z1s",
-"z": "Onet",
-"d": "2026-12-04T14:30:00+00:00"
-},
-{
-"t": "„Nie tracimy, a zarabiamy”. Litwa i Holandia stawiają na zestawy Piorun",
-"l": "https://www.rmf24.pl/fakty/polska/news-nie-tracimy-a-zarabiamy-litwa-i-holandia-stawiaja-na-zestawy,nIdn,1029038",
-"z": "RMF24",
-"d": "2026-12-04T14:23:00+00:00"
-},
-{
-"t": "Prognoza pogody: To jeszcze nie koniec ślizgawicy. A pod koniec grudnia ściśnie mróz",
-"l": "https://www.rmf24.pl/fakty/pogoda/news-prognoza-pogody-to-jeszcze-nie-koniec-slizgawicy-a-pod-konie,nIdn,1029034",
-"z": "RMF24",
-"d": "2026-12-04T14:16:00+00:00"
-},
-{
-"t": "Komendant szpitala w Bydgoszczy odwołany. Był odpowiedzialny za zwolnienie Anny Banaś. \"Będą kolejne dymisje\"",
-"l": "https://wiadomosci.onet.pl/kraj/komendant-szpitala-w-bydgoszczy-odwolany-byl-odpowiedzialny-za-zwolnienie-anny-banas/mglpyet",
-"z": "Onet",
-"d": "2026-12-04T13:53:44+00:00"
-},
-{
-"t": "Pożar w centrum jądrowym Rosji. Polska Agencja Atomistyki wydała komunikat",
-"l": "https://wiadomosci.onet.pl/kraj/pozar-w-centrum-broni-jadrowej-rosji-polska-agencja-atomistyki-wydala-komunikat/sk54mkj",
-"z": "Onet",
-"d": "2026-12-04T13:45:18+00:00"
-},
-{
-"t": "Paweł Jabłoński straci immunitet? Jest wniosek prokuratury",
-"l": "https://wiadomosci.onet.pl/kraj/waldemar-zurek-chce-uchylenia-immunitetu-pawla-jablonskiego-jest-wniosek/c6m0n1c",
-"z": "Onet",
-"d": "2026-12-04T13:37:24+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Łódź z migrantami zatonęła u wybrzeży Tunezji. Są ofiary",
+"l": "https://wiadomosci.onet.pl/swiat/tragedia-u-wybrzezy-tunezji-zatonela-lodz-z-migrantami-z-afryki/91f6llb",
+"z": "Onet",
+"d": "2026-12-05T00:50:04+00:00"
+},
+{
+"t": "Myśliwiec F-16 miał rozbić się w pobliżu Cieśniny Ormuz. Donald Trump zabrał głos",
+"l": "https://wiadomosci.onet.pl/swiat/katastrofa-f-16-w-poblizu-ciesniny-ormuz-donald-trump-komentuje/kkn9sbt",
+"z": "Onet",
+"d": "2026-12-05T00:00:24+00:00"
+},
+{
+"t": "Europa i NATO apelują do Rosji. \"Wzywamy do uzgodnienia terminu i podjęcia negocjacji\"",
+"l": "https://wiadomosci.onet.pl/swiat/uczestnicy-rozmow-o-ukrainie-wzywaja-rosje-do-negocjacji-jest-oswiadczenie/tw1de35",
+"z": "Onet",
+"d": "2026-12-04T23:19:48+00:00"
+},
+{
+"t": "E5, NATO, UE i Ukraina apelują do Rosji. „Bez dalszej zwłoki”",
+"l": "https://www.rmf24.pl/fakty/swiat/news-e5-nato-ue-i-ukraina-apeluja-do-rosji-bez-dalszej-zwloki,nIdn,1029095",
+"z": "RMF24",
+"d": "2026-12-04T23:02:00+00:00"
+},
+{
+"t": "Władimir Putin nie przyjedzie do Miami. Rzecznik Kremla wskazał, kto będzie reprezentował Rosję na szczycie G20",
+"l": "https://wiadomosci.onet.pl/swiat/siergiej-lawrow-pojedzie-na-g20-rzecznik-kremla-ujawnil-decyzje-putina/m9tvb9c",
+"z": "Onet",
+"d": "2026-12-04T22:35:46+00:00"
+},
+{
+"t": "Partner Nvidii w Azji ma powiązania z chińskim wojskiem",
+"l": "https://www.rmf24.pl/fakty/swiat/news-partner-nvidii-w-azji-ma-powiazania-z-chinskim-wojskiem,nIdn,1029094",
+"z": "RMF24",
+"d": "2026-12-04T22:29:00+00:00"
+},
+{
+"t": "Rosja zaatakowała rakietami Kijów. Są ofiary śmiertelne i ranni",
+"l": "https://wiadomosci.onet.pl/swiat/rosja-zaatakowala-rakietami-kijow-sa-ofiary-smiertelne-i-ranni/4fje775",
+"z": "Onet",
+"d": "2026-12-04T21:34:38+00:00"
+},
+{
+"t": "Atak rakietowy na Kijów. Zabici i ranni",
+"l": "https://www.rmf24.pl/fakty/swiat/news-atak-rakietowy-na-kijow-zabici-i-ranni,nIdn,1029093",
+"z": "RMF24",
+"d": "2026-12-04T21:34:00+00:00"
+},
+{
+"t": "Tragedia u wybrzeży Tunezji. Zginęło co najmniej 23 migrantów",
+"l": "https://www.rmf24.pl/fakty/swiat/news-tragedia-u-wybrzezy-tunezji-zginelo-co-najmniej-23-migrantow,nIdn,1029092",
+"z": "RMF24",
+"d": "2026-12-04T21:01:00+00:00"
+},
+{
+"t": "Agencja zażądała wyjaśnień od Rosji po wybuchu w ośrodku atomowym. Kreml mówi o „pracach eksperymentalnych”",
+"l": "https://www.rmf24.pl/fakty/swiat/news-agencja-zazadala-wyjasnien-od-rosji-po-wybuchu-w-osrodku-ato,nIdn,1029090",
+"z": "RMF24",
+"d": "2026-12-04T20:38:00+00:00"
+},
+{
+"t": "Rozstrzelają go w bazie, w której zabił 13 osób. Zapadła kluczowa decyzja Sądu Najwyższego USA",
+"l": "https://www.rmf24.pl/fakty/swiat/news-rozstrzelaja-go-w-bazie-w-ktorej-zabil-13-osob-zapadla-klucz,nIdn,1029088",
+"z": "RMF24",
+"d": "2026-12-04T20:25:00+00:00"
+},
+{
+"t": "Waldemar Żurek o nieprawidłowościach w TK. \"Toczy się kilka śledztw\"",
+"l": "https://wiadomosci.onet.pl/swiat/waldemar-zurek-prokuratura-powinna-zajac-sie-nieprawidlowosciami-w-tk/jnfh1m7",
+"z": "Onet",
+"d": "2026-12-04T20:08:51+00:00"
+},
+{
+"t": "Huang pogrąży Trumpa? Impeachment prezydenta USA na horyzoncie",
+"l": "https://www.rmf24.pl/fakty/swiat/news-huang-pograzy-trumpa-impeachment-prezydenta-usa-na-horyzonci,nIdn,1029082",
+"z": "RMF24",
+"d": "2026-12-04T19:52:00+00:00"
+},
+{
+"t": "Nowość od Spotify wywołała szał. Ludzie szukają w sieci „miłości swojego życia”",
+"l": "https://www.rmf24.pl/fakty/kultura/news-nowosc-od-spotify-wywolala-szal-ludzie-szukaja-w-sieci-milos,nIdn,1029083",
+"z": "RMF24",
+"d": "2026-12-04T19:51:00+00:00"
+},
+{
+"t": "„Całkowity łajdak”. Były doradca Trumpa skazany za ujawnianie poufnych informacji",
+"l": "https://www.rmf24.pl/fakty/swiat/news-calkowity-lajdak-byly-doradca-trumpa-skazany-za-ujawnianie-p,nIdn,1029084",
+"z": "RMF24",
+"d": "2026-12-04T19:46:00+00:00"
+},
+{
+"t": "Tajemnica wokół tragedii w Sarowie. Moskwa nie chce rozmawiać nawet z agencją ONZ",
+"l": "https://wiadomosci.onet.pl/swiat/smiertelny-incydent-w-osrodku-atomowym-moskwa-zamyka-drzwi-przed-agencja-onz/nhj5rb7",
+"z": "Onet",
+"d": "2026-12-04T19:22:44+00:00"
+},
+{
+"t": "Były doradca Trumpa skazany na 6 miesięcy więzienia. \"Najsurowszy wyrok\"",
+"l": "https://wiadomosci.onet.pl/swiat/john-bolton-skazany-na-6-miesiecy-wiezienia-wczesniej-doradzal-trumpowi/l829z1v",
+"z": "Onet",
+"d": "2026-12-04T18:55:58+00:00"
+},
 {
 "t": "Szef niemieckiej armii: Wtargnięcie rosyjskich rakiet do Polski było atakiem",
 "l": "https://www.rmf24.pl/fakty/swiat/news-szef-niemieckiej-armii-wtargniecie-rosyjskich-rakiet-do-pols,nIdn,1029074",
@@ -184,112 +286,10 @@
 "d": "2026-12-04T18:01:56+00:00"
 },
 {
-"t": "Ukraińcy chwalą się postępami na froncie. Tyle terenu wyzwolono w ramach operacji „Wieloryb”",
-"l": "https://www.rmf24.pl/fakty/swiat/news-ukraincy-chwala-sie-postepami-na-froncie-tyle-terenu-wyzwolo,nIdn,1029070",
-"z": "RMF24",
-"d": "2026-12-04T17:30:00+00:00"
-},
-{
-"t": "Samolot przeleciał nad Hawaną, zrzucając ulotki. Władze Kuby oburzone",
-"l": "https://www.rmf24.pl/fakty/swiat/news-samolot-przelecial-nad-hawana-zrzucajac-ulotki-wladze-kuby-o,nIdn,1029068",
-"z": "RMF24",
-"d": "2026-12-04T17:25:00+00:00"
-},
-{
-"t": "Europa korzysta z usług Abramowicza przy kontaktach z Putinem",
-"l": "https://www.rmf24.pl/fakty/swiat/news-europa-korzysta-z-uslug-abramowicza-przy-kontaktach-z-putine,nIdn,1029067",
-"z": "RMF24",
-"d": "2026-12-04T17:24:00+00:00"
-},
-{
 "t": "Niepokojące ruchy Rosji na północnej flance NATO. Analitycy mówią o pięciu punktach",
 "l": "https://wiadomosci.onet.pl/swiat/rosjanie-buduja-cos-duzego-przy-granicy-z-nato-analitycy-wskazali-piec-miejsc/67y8f39",
 "z": "Onet",
 "d": "2026-12-04T17:04:44+00:00"
-},
-{
-"t": "Sfabrykowana rozmowa Macrona z Burnhamem. Sikorski komentuje. \"Jakaś groteska\"",
-"l": "https://wiadomosci.onet.pl/swiat/sfabrykowana-rozmowa-macrona-z-burnhamem-sikorski-komentuje-jakas-groteska/z9mxlml",
-"z": "Onet",
-"d": "2026-12-04T16:46:27+00:00"
-},
-{
-"t": "3,4 biliona rubli. Kreml ratuje koncerny naftowe po atakach Ukrainy",
-"l": "https://www.rmf24.pl/fakty/swiat/news-34-biliona-rubli-kreml-ratuje-koncerny-naftowe-po-atakach-uk,nIdn,1029066",
-"z": "RMF24",
-"d": "2026-12-04T16:42:00+00:00"
-},
-{
-"t": "Trump o zestrzeliwaniu rakiet nad Ukrainą. Decyzja należy do dwóch państw",
-"l": "https://www.rmf24.pl/fakty/swiat/news-trump-o-zestrzeliwaniu-rakiet-nad-ukraina-decyzja-nalezy-do-,nIdn,1029061",
-"z": "RMF24",
-"d": "2026-12-04T16:31:00+00:00"
-},
-{
-"t": "Donald Trump skomentował pomysł zestrzeliwania rosyjskich rakiet lecących w kierunku Polski",
-"l": "https://wiadomosci.onet.pl/swiat/donald-trump-skomentowal-pomysl-zestrzeliwanie-rosyjskich-rakiet-lecacych-w-kierunku/jfr30p6",
-"z": "Onet",
-"d": "2026-12-04T15:41:10+00:00"
-},
-{
-"t": "Netanjahu łagodzi stanowisko ws. ważnej komisji. Media piszą o „desperackiej próbie”",
-"l": "https://www.rmf24.pl/fakty/swiat/news-netanjahu-lagodzi-stanowisko-ws-waznej-komisji-media-pisza-o,nIdn,1029040",
-"z": "RMF24",
-"d": "2026-12-04T14:50:00+00:00"
-},
-{
-"t": "Co z Władimirem Putinem na szczycie G20? Ważna zapowiedź Donalda Trumpa",
-"l": "https://wiadomosci.onet.pl/swiat/co-z-wladimirem-putinem-na-szczycie-g20-wazna-zapowiedz-donalda-trumpa/be5qks0",
-"z": "Onet",
-"d": "2026-12-04T14:19:17+00:00"
-},
-{
-"t": "Nie chcieliśmy spotkania z Putinem. Czy pojawi się na szczycie G20?",
-"l": "https://www.rmf24.pl/fakty/swiat/news-nie-chcielismy-spotkania-z-putinem-czy-pojawi-sie-na-szczyci,nIdn,1029035",
-"z": "RMF24",
-"d": "2026-12-04T14:18:00+00:00"
-},
-{
-"t": "Europa przygotowała się na nowy atak handlowy Trumpa. Nadszedł z innej strony. \"My tego nie chcieliśmy. To oni\"",
-"l": "https://wiadomosci.onet.pl/swiat/europa-przygotowala-sie-na-nowy-atak-handlowy-trumpa-nadszedl-z-innej-strony/e5f3pn9",
-"z": "Onet",
-"d": "2026-12-04T13:57:55+00:00"
-},
-{
-"t": "Ukraina udaremniła plan Putina. Operacja \"Wieloryb\" zaskoczyła siły Moskwy. \"Nie tylko powstrzymaliśmy Rosjan, ale także zepchnęliśmy ich z powrotem\"",
-"l": "https://wiadomosci.onet.pl/swiat/zwrot-na-froncie-operacja-wieloryb-skompromitowala-rosjan/p3jptht",
-"z": "Onet",
-"d": "2026-12-04T13:52:29+00:00"
-},
-{
-"t": "Nowe przepisy dla premierów katolików. Historyczna zmiana w brytyjskim parlamencie",
-"l": "https://wiadomosci.onet.pl/swiat/andy-burnham-walczy-o-zmiane-prawa-chodzi-o-doradzanie-krolowi-przez-katolikow/6cdmj19",
-"z": "Onet",
-"d": "2026-12-04T12:44:18+00:00"
-},
-{
-"t": "Jak z rosyjskiego podręcznika. KE o fałszywce dotyczącej rozmowy Macrona i Burnhama",
-"l": "https://www.rmf24.pl/fakty/swiat/news-jak-z-rosyjskiego-podrecznika-ke-o-falszywce-dotyczacej-rozm,nIdn,1029011",
-"z": "RMF24",
-"d": "2026-12-04T12:44:00+00:00"
-},
-{
-"t": "Afera z Nvidią rozwścieczyła republikanów. Kolejni politycy zrywają z Trumpem. \"Nie pamiętam tak jednolitej ponadpartyjnej wrogości\"",
-"l": "https://wiadomosci.onet.pl/swiat/afera-z-nvidia-republikanie-stawiaja-sie-trumpowi-ponadpartyjna-sprawa/mcw8crz",
-"z": "Onet",
-"d": "2026-12-04T12:41:35+00:00"
-},
-{
-"t": "Jedna z najlepszych haubic świata dołączyła do walki z Rosją. Kijów pokazał nagranie",
-"l": "https://wiadomosci.onet.pl/swiat/ukraina-najlepszy-artyleryjski-system-swiata-dolaczyl-do-walki-z-rosja/9ssxe3s",
-"z": "Onet",
-"d": "2026-12-04T12:29:04+00:00"
-},
-{
-"t": "Niemcy nie są przygotowane. Szefowa BSI ostrzega przedsiębiorstwa",
-"l": "https://www.rmf24.pl/fakty/swiat/news-niemcy-nie-sa-przygotowane-szefowa-bsi-ostrzega-przedsiebior,nIdn,1028994",
-"z": "RMF24",
-"d": "2026-12-04T11:30:00+00:00"
 }
 ],
 "religia": [
