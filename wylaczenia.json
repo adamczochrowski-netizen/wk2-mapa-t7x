@@ -1,19 +1,6 @@
 {
-"zaktualizowano": "2026-12-07T00:02:05+00:00",
+"zaktualizowano": "2026-12-07T08:49:10+00:00",
 "prad": [
-{
-"od": "2026-12-07 08:30:00",
-"do": "2026-12-07 09:30:00",
-"gminy": [
-"Zamość"
-],
-"miejsca": [
-"Jatutów",
-"Wólka Panieńska"
-],
-"opis": "Jatutów; Wólka Panieńska",
-"odwolane": false
-},
 {
 "od": "2026-12-08 15:00:00",
 "do": "2026-12-08 16:30:00",
@@ -120,10 +107,35 @@
 "Krasnystaw"
 ],
 "miejsca": [
+"Krasnystaw",
+"Siennica Nadolna"
+],
+"opis": "Krasnystaw: ul. Rejowiecka; Siennica Nadolna",
+"odwolane": false
+},
+{
+"od": "2026-12-16 08:00:00",
+"do": "2026-12-16 15:00:00",
+"gminy": [
+"Krasnystaw"
+],
+"miejsca": [
 "Siennica Nadolna"
 ],
 "opis": "Siennica Nadolna",
 "odwolane": true
+},
+{
+"od": "2026-12-17 08:00:00",
+"do": "2026-12-17 15:00:00",
+"gminy": [
+"Krasnystaw"
+],
+"miejsca": [
+"Krasnystaw"
+],
+"opis": "Krasnystaw: ul. Wąska, ul. Niesieckiego, ul. Księdza Ściegiennego, ul. Stokowa",
+"odwolane": false
 }
 ],
 "woda": [
