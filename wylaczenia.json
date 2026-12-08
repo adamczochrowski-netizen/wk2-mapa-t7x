@@ -1,5 +1,5 @@
 {
-"zaktualizowano": "2026-12-07T22:41:24+00:00",
+"zaktualizowano": "2026-12-08T08:05:36+00:00",
 "prad": [
 {
 "od": "2026-12-08 15:00:00",
@@ -24,7 +24,7 @@
 "Podwysokie"
 ],
 "opis": "Podwysokie",
-"odwolane": false
+"odwolane": true
 },
 {
 "od": "2026-12-10 08:30:00",
