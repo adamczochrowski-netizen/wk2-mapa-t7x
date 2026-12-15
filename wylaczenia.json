@@ -1,42 +1,6 @@
 {
-"zaktualizowano": "2026-12-14T06:59:32+00:00",
+"zaktualizowano": "2026-12-15T03:29:25+00:00",
 "prad": [
-{
-"od": "2026-12-14 08:00:00",
-"do": "2026-12-14 15:00:00",
-"gminy": [
-"Krasnystaw"
-],
-"miejsca": [
-"Siennica Nadolna"
-],
-"opis": "Siennica Nadolna",
-"odwolane": false
-},
-{
-"od": "2026-12-14 08:00:00",
-"do": "2026-12-14 16:00:00",
-"gminy": [
-"Nielisz"
-],
-"miejsca": [
-"Złojec"
-],
-"opis": "Złojec",
-"odwolane": false
-},
-{
-"od": "2026-12-14 09:00:00",
-"do": "2026-12-14 15:00:00",
-"gminy": [
-"Krasnystaw"
-],
-"miejsca": [
-"Krasnystaw"
-],
-"opis": "Krasnystaw: ul. Wiśniowa, ul. Tytoniowa, ul. Kwiatowa, ul. Witosa",
-"odwolane": false
-},
 {
 "od": "2026-12-15 08:00:00",
 "do": "2026-12-15 15:00:00",
@@ -157,6 +121,18 @@
 ],
 "opis": "Zamość: ul. Błonie",
 "odwolane": false
+},
+{
+"od": "2026-12-19 07:00:00",
+"do": "2026-12-19 14:00:00",
+"gminy": [
+"Zamość"
+],
+"miejsca": [
+"Zamość"
+],
+"opis": "Zamość: ul. Szczebrzeska, ul. Błonie",
+"odwolane": true
 }
 ],
 "woda": [
