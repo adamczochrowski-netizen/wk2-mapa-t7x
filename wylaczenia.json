@@ -1,43 +1,6 @@
 {
-"zaktualizowano": "2026-12-16T11:33:23+00:00",
+"zaktualizowano": "2026-12-16T20:56:37+00:00",
 "prad": [
-{
-"od": "2026-12-16 08:00:00",
-"do": "2026-12-16 15:00:00",
-"gminy": [
-"Krasnystaw"
-],
-"miejsca": [
-"Krasnystaw",
-"Siennica Nadolna"
-],
-"opis": "Krasnystaw: ul. Rejowiecka; Siennica Nadolna",
-"odwolane": false
-},
-{
-"od": "2026-12-16 08:00:00",
-"do": "2026-12-16 15:00:00",
-"gminy": [
-"Krasnystaw"
-],
-"miejsca": [
-"Siennica Nadolna"
-],
-"opis": "Siennica Nadolna",
-"odwolane": true
-},
-{
-"od": "2026-12-16 09:00:00",
-"do": "2026-12-16 15:00:00",
-"gminy": [
-"Krasnystaw"
-],
-"miejsca": [
-"Krasnystaw"
-],
-"opis": "Krasnystaw: ul. Kwiatowa",
-"odwolane": false
-},
 {
 "od": "2026-12-17 07:15:00",
 "do": "2026-12-17 15:00:00",
@@ -75,18 +38,6 @@
 "odwolane": false
 },
 {
-"od": "2026-12-18 07:15:00",
-"do": "2026-12-18 15:00:00",
-"gminy": [
-"Zamość"
-],
-"miejsca": [
-"Zamość"
-],
-"opis": "Zamość: ul. Ludwika Zamenhofa, ul. Solna, ul. Pereca, pl. Jana Jaroszewicza",
-"odwolane": false
-},
-{
 "od": "2026-12-19 07:00:00",
 "do": "2026-12-19 14:00:00",
 "gminy": [
@@ -109,6 +60,30 @@
 ],
 "opis": "Zamość: ul. Szczebrzeska, ul. Błonie",
 "odwolane": true
+},
+{
+"od": "2026-12-28 07:15:00",
+"do": "2026-12-28 14:00:00",
+"gminy": [
+"Zamość"
+],
+"miejsca": [
+"Zamość"
+],
+"opis": "Zamość: ul. Ludwika Zamenhofa, ul. Solna, ul. Pereca, pl. Jana Jaroszewicza",
+"odwolane": false
+},
+{
+"od": "2026-12-30 08:00:00",
+"do": "2026-12-30 15:00:00",
+"gminy": [
+"Siennica Różana"
+],
+"miejsca": [
+"Baraki"
+],
+"opis": "Baraki",
+"odwolane": false
 }
 ],
 "woda": []
