@@ -1,6 +1,132 @@
 {
-"zaktualizowano": "2026-12-17T01:44:48+00:00",
+"zaktualizowano": "2026-12-17T08:16:20+00:00",
 "polska": [
+{
+"t": "Marszałek Sejmu komentuje ustalenia Onetu. \"Co to za towarzystwo?!\"",
+"l": "https://wiadomosci.onet.pl/kraj/wlodzimierz-czarzasty-komentuje-ustalenia-onetu-co-to-za-towarzystwo/vqymbev",
+"z": "Onet",
+"d": "2026-12-17T08:04:30+00:00"
+},
+{
+"t": "Aparaty Polaroid zyskają polski rodowód. Firma uruchamia u nas fabrykę",
+"l": "https://www.rmf24.pl/fakty/ekonomia/news-aparaty-polaroid-zyskaja-polski-rodowod-firma-uruchamia-u-na,nIdn,1030701",
+"z": "RMF24",
+"d": "2026-12-17T08:02:00+00:00"
+},
+{
+"t": "Świąteczne stresy Polaków. Badanie daje do myślenia",
+"l": "https://www.rmf24.pl/fakty/polska/news-swiateczne-stresy-polakow-badanie-daje-do-myslenia,nIdn,1030703",
+"z": "RMF24",
+"d": "2026-12-17T07:58:00+00:00"
+},
+{
+"t": "Demolka we Wrocławiu, zniszczył przystanki, lampy i samochód. Są nagrania",
+"l": "https://www.rmf24.pl/regiony/wroclaw/news-demolka-we-wroclawiu-zniszczyl-przystanki-lampy-i-samochod-s,nIdn,1030700",
+"z": "RMF24",
+"d": "2026-12-17T07:54:00+00:00"
+},
+{
+"t": "Awantura na pokładzie samolotu w Katowicach. Pięć kobiet nie poleciało na Teneryfę",
+"l": "https://www.rmf24.pl/regiony/slaskie/news-awantura-na-pokladzie-samolotu-w-katowicach-piec-kobiet-nie-,nIdn,1030704",
+"z": "RMF24",
+"d": "2026-12-17T07:48:00+00:00"
+},
+{
+"t": "Zderzenie oznakowanych radiowozów w Warszawie. Ranni policjanci",
+"l": "https://www.rmf24.pl/regiony/warszawa/news-zderzenie-oznakowanych-radiowozow-w-warszawie-ranni-policjan,nIdn,1030694",
+"z": "RMF24",
+"d": "2026-12-17T07:13:00+00:00"
+},
+{
+"t": "Utrudnienia i zmiany na A4. Jeden zjazd całkowicie zamknięty",
+"l": "https://www.rmf24.pl/regiony/krakow/news-utrudnienia-i-zmiany-na-a4-jeden-zjazd-calkowicie-zamkniety,nIdn,1030696",
+"z": "RMF24",
+"d": "2026-12-17T07:13:00+00:00"
+},
+{
+"t": "Sikorski: Ukraina powinna uważać, by nie irytować przyjaciół",
+"l": "https://www.rmf24.pl/fakty/polityka/news-sikorski-ukraina-powinna-uwazac-by-nie-irytowac-przyjaciol,nIdn,1030695",
+"z": "RMF24",
+"d": "2026-12-17T07:10:00+00:00"
+},
+{
+"t": "Sędzia Anna Korwin-Piotrowska w kontekście TK: Nie boję się więzienia, mam dużo książek do przeczytania",
+"l": "https://www.rmf24.pl/rozmowy/poranna-rozmowa/news-sedzia-anna-korwin-piotrowska-w-kontekscie-tk-nie-boje-sie-w,nIdn,1030588",
+"z": "RMF24",
+"d": "2026-12-17T07:02:00+00:00"
+},
+{
+"t": "Donald Tusk krótko o decyzji Karola Nawrockiego. \"No, widzicie\"",
+"l": "https://wiadomosci.onet.pl/kraj/donald-tusk-krotko-o-decyzji-karola-nawrockiego-no-widzicie/m767km8",
+"z": "Onet",
+"d": "2026-12-17T06:47:29+00:00"
+},
+{
+"t": "Rada Miasta Krakowa zdecydowała w sprawie partnerstwa z Lwowem. W tle UPA i jej dowódca",
+"l": "https://www.rmf24.pl/regiony/krakow/news-rada-miasta-krakowa-zdecydowala-w-sprawie-partnerstwa-z-lwow,nIdn,1030690",
+"z": "RMF24",
+"d": "2026-12-17T06:34:00+00:00"
+},
+{
+"t": "Janek Wiśniewski padł. Gdynia oddaje hołd ofiarom 17 grudnia '70",
+"l": "https://www.rmf24.pl/regiony/trojmiasto/news-janek-wisniewski-padl-gdynia-oddaje-hold-ofiarom-17-grudnia-,nIdn,1030687",
+"z": "RMF24",
+"d": "2026-12-17T06:32:00+00:00"
+},
+{
+"t": "Będzie wspólna lista koalicji? Jasna deklaracja Władysława Kosiniaka-Kamysza",
+"l": "https://wiadomosci.onet.pl/kraj/wladyslaw-kosiniak-kamysz-stawia-na-psl-jasna-deklaracja-w-sprawie-wyborow/gcnpfzt",
+"z": "Onet",
+"d": "2026-12-17T06:02:28+00:00"
+},
+{
+"t": "Za nowe studia wiceministry płaci resort. Wcześniej zdobyła dyplom Collegium Humanum",
+"l": "https://wiadomosci.onet.pl/kraj/za-nowe-studia-wiceministry-placi-resort-wczesniej-zdobyla-dyplom-collegium-humanum/pt77z2x",
+"z": "Onet",
+"d": "2026-12-17T06:02:22+00:00"
+},
+{
+"t": "Polscy siatkarze zmierzą się z Rosjanami? „Nie wyobrażam sobie”",
+"l": "https://www.rmf24.pl/rozmowy/rozmowa-o-7/news-polscy-siatkarze-zmierza-sie-z-rosjanami-nie-wyobrazam-sobie,nIdn,1030629",
+"z": "RMF24",
+"d": "2026-12-17T06:00:00+00:00"
+},
+{
+"t": "Strefa Czystego Transportu w Krakowie. Radni zdecydowali",
+"l": "https://www.rmf24.pl/regiony/krakow/news-strefa-czystego-transportu-w-krakowie-radni-zdecydowali,nIdn,1030685",
+"z": "RMF24",
+"d": "2026-12-17T05:57:00+00:00"
+},
+{
+"t": "Spięcie w studiu. Poszło o gen. Kukułę i Sławomira Mentzena. \"Nieprawdopodobne\"",
+"l": "https://wiadomosci.onet.pl/kraj/spiecie-w-studiu-poszlo-o-gen-wieslawa-kukule-i-slawomira-mentzena/tgdx3j7",
+"z": "Onet",
+"d": "2026-12-17T05:02:32+00:00"
+},
+{
+"t": "Karol Nawrocki na G20. Tak Polacy ocenili postawę prezydenta [SONDAŻ]",
+"l": "https://wiadomosci.onet.pl/kraj/karol-nawrocki-na-g20-tak-polacy-ocenili-postawe-prezydenta-sondaz/emmm4mk",
+"z": "Onet",
+"d": "2026-12-17T04:28:00+00:00"
+},
+{
+"t": "Reportażystka z Wrocławia skazana za opisanie gwałtu w Aquaparku. Odsłaniamy kulisy",
+"l": "https://wiadomosci.onet.pl/kraj/opisala-gwalt-na-chlopcu-we-wroclawskim-aquaparku-sad-skazal-ja-na-grzywne/lgeb315",
+"z": "Onet",
+"d": "2026-12-17T04:05:00+00:00"
+},
+{
+"t": "Amerykanie zacieśniają współpracę z Polską. Departament Stanu wydał oświadczenie",
+"l": "https://wiadomosci.onet.pl/kraj/polska-i-usa-poglebiaja-wspolprace-jest-komunikat-o-atomie/5wr6ypc",
+"z": "Onet",
+"d": "2026-12-17T03:56:35+00:00"
+},
+{
+"t": "Donald Tusk pokazał nagranie z unijnego szczytu. Zamieścił krótki podpis",
+"l": "https://wiadomosci.onet.pl/kraj/donald-tusk-na-szczycie-ue-pokazal-nagranie-z-unijnymi-przywodcami/hb8qr1e",
+"z": "Onet",
+"d": "2026-12-17T02:25:59+00:00"
+},
 {
 "t": "Burzliwe obrady nad ustawą o psychoterapeutach. Buczenie i śmiech na Komisji Zdrowia",
 "l": "https://wiadomosci.onet.pl/kraj/debata-nad-ustawa-o-psychoterapeutach-goraca-atmosfera-na-komisji-zdrowia/x6rykz6",
@@ -18,135 +144,105 @@
 "l": "https://wiadomosci.onet.pl/kraj/jacek-sasin-byl-pytany-o-mateusza-morawieckiego-padla-stanowcza-deklaracja/ym2mn31",
 "z": "Onet",
 "d": "2026-12-16T21:33:10+00:00"
-},
-{
-"t": "Akcja CBŚP w Lubogoszczy. Odkryto substancje nieznanego pochodzenia",
-"l": "https://www.rmf24.pl/regiony/szczecin/news-akcja-cbsp-w-lubogoszczy-odkryto-substancje-nieznanego-pocho,nIdn,1030665",
-"z": "RMF24",
-"d": "2026-12-16T19:34:00+00:00"
-},
-{
-"t": "Donald Tusk komentuje zdjęcia z bankietu Trumpa, które obiegły świat. \"Niesmak\"",
-"l": "https://wiadomosci.onet.pl/kraj/donald-tusk-komentuje-zdjecia-z-bankietu-trumpa-ktore-obiegly-swiat-niesmak/ny446ym",
-"z": "Onet",
-"d": "2026-12-16T19:33:20+00:00"
-},
-{
-"t": "Sławomir Mentzen zawiedziony decyzją Karola Nawrockiego. \"Zabrakło odwagi\"",
-"l": "https://wiadomosci.onet.pl/kraj/slawomir-mentzen-zawiedziony-decyzja-karola-nawrockiego-zabraklo-odwagi/4gtww4g",
-"z": "Onet",
-"d": "2026-12-16T19:14:17+00:00"
-},
-{
-"t": "Policja odpowiada ojcu zaginionego Krzysztofa Dymińskiego. \"Rozumiemy dramat\"",
-"l": "https://wiadomosci.onet.pl/kraj/policja-odpowiada-ojcu-zaginionego-krzysztofa-dyminskiego-rozumiemy-dramat/hvy4bt4",
-"z": "Onet",
-"d": "2026-12-16T19:09:19+00:00"
-},
-{
-"t": "Prezydent Nawrocki podpisał 12 ustaw, m.in. o Karcie Rodziny Mundurowej",
-"l": "https://www.rmf24.pl/fakty/polityka/news-prezydent-nawrocki-podpisal-12-ustaw-min-o-karcie-rodziny-mu,nIdn,1030651",
-"z": "RMF24",
-"d": "2026-12-16T18:07:00+00:00"
-},
-{
-"t": "Raport z audytu PKOl. Co z niego wynika? Piotr Borys gościem Radia RMF24",
-"l": "https://www.rmf24.pl/rozmowy/rozmowa-o-7/news-raport-z-audytu-pkol-co-z-niego-wynika-piotr-borys-gosciem-r,nIdn,1030629",
-"z": "RMF24",
-"d": "2026-12-16T18:00:00+00:00"
-},
-{
-"t": "Może warto zostać marynarzem? Polska rozbudowuje flotę na podwyższonych obrotach",
-"l": "https://www.rmf24.pl/fakty/polska/news-moze-warto-zostac-marynarzem-polska-rozbudowuje-flote-na-pod,nIdn,1030648",
-"z": "RMF24",
-"d": "2026-12-16T17:46:00+00:00"
-},
-{
-"t": "Atak maczetą i afera z ułaskawieniami. Mateusz P. znów na celowniku śledczych",
-"l": "https://wiadomosci.onet.pl/kraj/4-syn-cukiernika-atak-maczeta-i-wplywy-u-prezydenta-kim-jest-mateusz-p/el53mxr",
-"z": "Onet",
-"d": "2026-12-16T17:41:37+00:00"
-},
-{
-"t": "Spięcie na konferencji w Sejmie. Poseł od Brauna szarpał operatora TVN24",
-"l": "https://wiadomosci.onet.pl/kraj/spiecie-na-konferencji-w-sejmie-posel-od-brauna-szarpnal-operatora-tvn24/b0brkb8",
-"z": "Onet",
-"d": "2026-12-16T17:38:09+00:00"
-},
-{
-"t": "Czy rząd musi opublikować zaległe wyroki TK? Anna Korwin-Piotrowska w RMF FM",
-"l": "https://www.rmf24.pl/rozmowy/poranna-rozmowa/news-czy-rzad-musi-opublikowac-zalegle-wyroki-tk-anna-korwin-piot,nIdn,1030588",
-"z": "RMF24",
-"d": "2026-12-16T17:30:00+00:00"
-},
-{
-"t": "Karol Nawrocki podjął decyzję w sprawie 12 ustaw. Wśród nich ustawa okołobudżetowa",
-"l": "https://wiadomosci.onet.pl/kraj/karol-nawrocki-podjal-decyzje-w-sprawie-12-ustaw-wsrod-nich-ustawa-okolobudzetowa/vrjrqf2",
-"z": "Onet",
-"d": "2026-12-16T17:19:52+00:00"
-},
-{
-"t": "Soloch: Wizyta Nawrockiego na G20 „doskonale wykorzystana”",
-"l": "https://www.rmf24.pl/rozmowy/popoludniowa-rozmowa/news-soloch-wizyta-nawrockiego-na-g20-doskonale-wykorzystana,nIdn,1030627",
-"z": "RMF24",
-"d": "2026-12-16T17:02:00+00:00"
-},
-{
-"t": "Centrum ESA w Polsce. Jest zgoda na utworzenie ośrodka agencji kosmicznej",
-"l": "https://www.rmf24.pl/fakty/polska/news-centrum-esa-w-polsce-jest-zgoda-na-utworzenie-osrodka-agencj,nIdn,1030640",
-"z": "RMF24",
-"d": "2026-12-16T16:24:00+00:00"
-},
-{
-"t": "AI zmienia polski rynek pracy. Ekspertka branży HR: w tym obszarze widać wyraźny przestój",
-"l": "https://wiadomosci.onet.pl/kraj/kogo-najczesciej-zwalniaja-pracodawcy-ekspertka-wskazuje-dwie-branze/d59ncmz",
-"z": "Onet",
-"d": "2026-12-16T16:14:54+00:00"
-},
-{
-"t": "W Polsce powstanie ośrodek Europejskiej Agencji Kosmicznej. Wicepremier ogłasza",
-"l": "https://wiadomosci.onet.pl/kraj/w-polsce-powstanie-osrodek-europejskiej-agencji-kosmicznej/ehh9hlq",
-"z": "Onet",
-"d": "2026-12-16T15:48:04+00:00"
-},
-{
-"t": "Żołnierz WOT wziął udział w demonstracji pod Trybunałem. Sprawą zajęła się żandarmeria",
-"l": "https://www.rmf24.pl/fakty/polska/news-zolnierz-wot-wzial-udzial-w-demonstracji-pod-trybunalem-spra,nIdn,1030636",
-"z": "RMF24",
-"d": "2026-12-16T15:39:00+00:00"
-},
-{
-"t": "Radosław Sikorski zadowolony ze słów Karola Nawrockiego. \"Wspólne spojrzenie państwa polskiego\"",
-"l": "https://wiadomosci.onet.pl/kraj/radoslaw-sikorski-komentuje-slowa-karola-nawrockiego-na-g20-ciesze-sie/9gfbqg2",
-"z": "Onet",
-"d": "2026-12-16T15:23:26+00:00"
-},
-{
-"t": "Pożar w zakładzie produkującym okna na Mazowszu. Duża akcja straży pożarnej",
-"l": "https://www.rmf24.pl/regiony/warszawa/news-pozar-w-zakladzie-produkujacym-okna-na-mazowszu-duza-akcja-s,nIdn,1030628",
-"z": "RMF24",
-"d": "2026-12-16T14:33:00+00:00"
-},
-{
-"t": "Nowe pokolenie musi odnieść sukces, inaczej „przegraliśmy wszyscy”. Mocne słowa Wałęsy w Gdańsku",
-"l": "https://www.rmf24.pl/regiony/trojmiasto/news-nowe-pokolenie-musi-odniesc-sukces-inaczej-przegralismy-wszy,nIdn,1030622",
-"z": "RMF24",
-"d": "2026-12-16T14:09:00+00:00"
-},
-{
-"t": "Odwołany prezydent piastuje ważną funkcję w Związku Miast Polskich. Jest wniosek",
-"l": "https://www.rmf24.pl/regiony/slaskie/news-odwolany-prezydent-piastuje-wazna-funkcje-w-zwiazku-miast-po,nIdn,1030619",
-"z": "RMF24",
-"d": "2026-12-16T13:49:00+00:00"
-},
-{
-"t": "Giganci podpisali przełomową umowę. Polska i Tajwan budują centrum produkcji aut elektrycznych",
-"l": "https://www.rmf24.pl/fakty/polska/news-giganci-podpisali-przelomowa-umowe-polska-i-tajwan-buduja-ce,nIdn,1030616",
-"z": "RMF24",
-"d": "2026-12-16T13:24:00+00:00"
 }
 ],
 "swiat": [
+{
+"t": "\"Ponosimy porażkę na wszystkich frontach\". Kulisy kryzysu amerykańskiej dyplomacji pod rządami Trumpa",
+"l": "https://wiadomosci.onet.pl/swiat/ponosimy-porazke-na-wszystkich-frontach-kulisy-kryzysu-amerykanskiej-dyplomacji-pod/wd64f7q",
+"z": "Onet",
+"d": "2026-12-17T07:23:43+00:00"
+},
+{
+"t": "Grenlandia reaguje na słowa Donalda Trumpa. \"Ani teraz, ani nigdy\"",
+"l": "https://wiadomosci.onet.pl/swiat/donald-trump-twierdzi-ze-grenlandia-nalezy-do-usa-dostal-szybka-odpowiedz/r6rjg41",
+"z": "Onet",
+"d": "2026-12-17T07:20:48+00:00"
+},
+{
+"t": "Senat USA weźmie pod lupę wysłanników Trumpa? \"Wszystko śmierdzi na kilometr\"",
+"l": "https://wiadomosci.onet.pl/swiat/senat-usa-wezmie-pod-lupe-wyslannikow-trumpa-wszystko-smierdzi-na-kilometr/ve3b1lb",
+"z": "Onet",
+"d": "2026-12-17T07:07:42+00:00"
+},
+{
+"t": "Wydobyto wiele ciał. Rośnie liczba ofiar wybuchu w kopalni",
+"l": "https://www.rmf24.pl/fakty/swiat/news-wydobyto-wiele-cial-rosnie-liczba-ofiar-wybuchu-w-kopalni,nIdn,1030691",
+"z": "RMF24",
+"d": "2026-12-17T06:51:00+00:00"
+},
+{
+"t": "Nowe przepisy unijne dotyczące bagażu podręcznego. Co czeka podróżnych w 2027 r.?",
+"l": "https://www.rmf24.pl/fakty/swiat/news-nowe-przepisy-unijne-dotyczace-bagazu-podrecznego-co-czeka-p,nIdn,1030692",
+"z": "RMF24",
+"d": "2026-12-17T06:43:00+00:00"
+},
+{
+"t": "Koncerty Sex Pistols nagle odwołane. Niepokojące doniesienia o stanie zdrowia 71-letniej legendy",
+"l": "https://www.rmf24.pl/fakty/swiat/news-koncerty-sex-pistols-nagle-odwolane-niepokojace-doniesienia-,nIdn,1030689",
+"z": "RMF24",
+"d": "2026-12-17T06:31:00+00:00"
+},
+{
+"t": "Trump zdecydował w sprawie akt afery Epsteina. O północy mijał czas",
+"l": "https://www.rmf24.pl/fakty/swiat/news-trump-zdecydowal-w-sprawie-akt-afery-epsteina-o-polnocy-mija,nIdn,1030684",
+"z": "RMF24",
+"d": "2026-12-17T06:16:00+00:00"
+},
+{
+"t": "Przełomowa decyzja Senatu USA. Chodzi o chińskie samochody",
+"l": "https://wiadomosci.onet.pl/swiat/przelomowa-decyzja-senatu-usa-chodzi-o-chinskie-samochody/yb7y6sq",
+"z": "Onet",
+"d": "2026-12-17T06:12:28+00:00"
+},
+{
+"t": "Siergiej Ławrow nie wrócił z USA sam. Do sieci trafiły nagrania",
+"l": "https://wiadomosci.onet.pl/swiat/siergiej-lawrow-nie-wrocil-z-usa-sam-towarzyszyl-mu-uwolniony-michail-akinczenko/n56qeyx",
+"z": "Onet",
+"d": "2026-12-17T06:11:06+00:00"
+},
+{
+"t": "„Panorama jest obłędna”. Darmowe lodowisko z widokiem na Koloseum",
+"l": "https://www.rmf24.pl/fakty/swiat/news-panorama-jest-obledna-darmowe-lodowisko-z-widokiem-na-kolose,nIdn,1030681",
+"z": "RMF24",
+"d": "2026-12-17T05:41:00+00:00"
+},
+{
+"t": "Węgry przedłużają stan wyjątkowy. Magyar: Nasz cel pozostaje niezmienny",
+"l": "https://www.rmf24.pl/fakty/swiat/news-wegry-przedluzaja-stan-wyjatkowy-magyar-nasz-cel-pozostaje-n,nIdn,1030680",
+"z": "RMF24",
+"d": "2026-12-17T05:32:00+00:00"
+},
+{
+"t": "Wspólne oświadczenie Polski i USA. Ważna deklaracja w sprawie elektrowni atomowej",
+"l": "https://www.rmf24.pl/fakty/swiat/news-wspolne-oswiadczenie-polski-i-usa-wazna-deklaracja-w-sprawie,nIdn,1030678",
+"z": "RMF24",
+"d": "2026-12-17T05:22:00+00:00"
+},
+{
+"t": "Ujawnienie akt ze sprawy Epsteina. Donald Trump zawetował ustawę",
+"l": "https://wiadomosci.onet.pl/swiat/ujawnienie-akt-ze-sprawy-epsteina-trump-podjal-decyzje/eq23jtc",
+"z": "Onet",
+"d": "2026-12-17T05:16:43+00:00"
+},
+{
+"t": "Premier na unijnym szczycie, Zełenski krytykuje Trumpa. Podsumowanie nocy",
+"l": "https://wiadomosci.onet.pl/swiat/wazne-decyzje-ue-o-ukrainie-zelenski-odpowiada-trumpowi-podsumowanie-nocy/d9ysv3h",
+"z": "Onet",
+"d": "2026-12-17T04:53:06+00:00"
+},
+{
+"t": "„Imponujące postępy” Kijowa. Ukraina coraz bliżej Unii Europejskiej",
+"l": "https://www.rmf24.pl/fakty/swiat/news-imponujace-postepy-kijowa-ukraina-coraz-blizej-unii-europejs,nIdn,1030677",
+"z": "RMF24",
+"d": "2026-12-17T04:53:00+00:00"
+},
+{
+"t": "Historyczna wymiana jeńców między Rosją i Ukrainą. Trump dziękuje Putinowi i Zełenskiemu",
+"l": "https://www.rmf24.pl/fakty/swiat/news-historyczna-wymiana-jencow-miedzy-rosja-i-ukraina-trump-dzie,nIdn,1030676",
+"z": "RMF24",
+"d": "2026-12-17T04:24:00+00:00"
+},
 {
 "t": "Przywódcy Unii Europejskiej chwalą reformy Ukrainy. Padła zapowiedź. \"Do końca roku\"",
 "l": "https://wiadomosci.onet.pl/swiat/ukraina-blizej-unii-europejskiej-jest-zapowiedz-w-sprawie-negocjacji/79sfh8t",
@@ -194,105 +290,27 @@
 "l": "https://wiadomosci.onet.pl/swiat/zmiany-we-wladzach-europejskiego-banku-centralnego-jest-decyzja/4wsh5s2",
 "z": "Onet",
 "d": "2026-12-16T22:10:17+00:00"
-},
-{
-"t": "Gwiazda „Avengers” jako Zełenski. Powstaje film o rosyjskiej inwazji na Ukrainę",
-"l": "https://www.rmf24.pl/fakty/kultura/news-gwiazda-avengers-jako-zelenski-powstaje-film-o-rosyjskiej-in,nIdn,1030672",
-"z": "RMF24",
-"d": "2026-12-16T21:21:00+00:00"
-},
-{
-"t": "\"Operacja Legoland\". Europa łączy siły w celu cyberataków na Rosję",
-"l": "https://wiadomosci.onet.pl/swiat/operacja-legoland-na-jaw-wyszly-kulisy-dzialan-europy-przeciwko-rosji/9x5hj9w",
-"z": "Onet",
-"d": "2026-12-16T21:18:28+00:00"
-},
-{
-"t": "ESA finansuje europejski program lotów załogowych. Celem własny statek kosmiczny",
-"l": "https://www.rmf24.pl/fakty/swiat/news-esa-finansuje-europejski-program-lotow-zalogowych-celem-wlas,nIdn,1030668",
-"z": "RMF24",
-"d": "2026-12-16T20:55:00+00:00"
-},
-{
-"t": "Twórca znanego modelu AI ogłasza nową erę. Człowiek przestał być najinteligentniejszy?",
-"l": "https://www.rmf24.pl/fakty/swiat/news-tworca-znanego-modelu-ai-oglasza-nowa-ere-czlowiek-przestal-,nIdn,1030671",
-"z": "RMF24",
-"d": "2026-12-16T20:41:00+00:00"
-},
-{
-"t": "Izrael zaatakował posterunek ONZ w Syrii. Są ofiary śmiertelne",
-"l": "https://wiadomosci.onet.pl/swiat/izrael-zaatakowal-posterunek-onz-w-syrii-sa-ofiary-smiertelne/pnly9s4",
-"z": "Onet",
-"d": "2026-12-16T20:36:08+00:00"
-},
-{
-"t": "Tusk przed szczytem UE: Polska uzyskała zabezpieczenia dla rynku rolnego",
-"l": "https://www.rmf24.pl/fakty/swiat/news-tusk-przed-szczytem-ue-polska-uzyskala-zabezpieczenia-dla-ry,nIdn,1030664",
-"z": "RMF24",
-"d": "2026-12-16T20:10:00+00:00"
-},
-{
-"t": "Makabryczne odkrycie w USA. Szczątki 28 osób w porzuconej ciężarówce",
-"l": "https://wiadomosci.onet.pl/swiat/makabryczne-odkrycie-w-usa-szczatki-28-osob-w-porzuconej-ciezarowce/3wjqrwl",
-"z": "Onet",
-"d": "2026-12-16T20:09:08+00:00"
-},
-{
-"t": "Wypadek podczas eskorty delegacji na szczycie G20. 10 policjantów rannych",
-"l": "https://www.rmf24.pl/fakty/swiat/news-wypadek-podczas-eskorty-delegacji-na-szczycie-g20-10-policja,nIdn,1030662",
-"z": "RMF24",
-"d": "2026-12-16T19:19:00+00:00"
-},
-{
-"t": "„To śmierdzi na kilometr”. Demokraci chcą zbadać misje Kushnera i Witkoffa",
-"l": "https://www.rmf24.pl/fakty/swiat/news-to-smierdzi-na-kilometr-demokraci-chca-zbadac-misje-kushnera,nIdn,1030655",
-"z": "RMF24",
-"d": "2026-12-16T19:14:00+00:00"
-},
-{
-"t": "Sześciolatkom zaklejono usta taśmą. Nauczycielka ukarana",
-"l": "https://www.rmf24.pl/fakty/swiat/news-szesciolatkom-zaklejono-usta-tasma-nauczycielka-ukarana,nIdn,1030656",
-"z": "RMF24",
-"d": "2026-12-16T19:05:00+00:00"
-},
-{
-"t": "Na rozkaz Putina odbiorą Rosjanom ziemię. Wystarczy jedno uzasadnienie",
-"l": "https://wiadomosci.onet.pl/swiat/putin-otwiera-droge-do-wywlaszczen-rosyjska-zbrojeniowka-przejmie-grunty/wlldtrj",
-"z": "Onet",
-"d": "2026-12-16T18:46:10+00:00"
-},
-{
-"t": "Wstydliwa statystyka Izraela. Znalazł się między Chinami i Rosją",
-"l": "https://wiadomosci.onet.pl/swiat/wstydliwa-statystyka-izraela-przetrzymuje-kilkudziesieciu-dziennikarzy/fjcqtl8",
-"z": "Onet",
-"d": "2026-12-16T18:29:56+00:00"
-},
-{
-"t": "Banksy pokazał nową pracę. Ludzie coś podejrzewali",
-"l": "https://www.rmf24.pl/fakty/kultura/news-banksy-pokazal-nowa-prace-ludzie-cos-podejrzewali,nIdn,1030653",
-"z": "RMF24",
-"d": "2026-12-16T18:19:00+00:00"
-},
-{
-"t": "Wielka akcja policji. Upada jeden z ostatnich bastionów skrajnej lewicy w Berlinie",
-"l": "https://www.rmf24.pl/fakty/swiat/news-wielka-akcja-policji-upada-jeden-z-ostatnich-bastionow-skraj,nIdn,1030652",
-"z": "RMF24",
-"d": "2026-12-16T18:05:00+00:00"
-},
-{
-"t": "\"Odrażający spektakl\" ludzi Trumpa z Ławrowem. Ostra ocena amerykańskiej gazety",
-"l": "https://wiadomosci.onet.pl/swiat/siergiej-lawrow-i-ludzie-donalda-trumpa-ostra-reakcja-amerykanskiej-prasy/ss1zmkb",
-"z": "Onet",
-"d": "2026-12-16T17:47:26+00:00"
-},
-{
-"t": "Show Trumpa na G20. Złote posągi i przeciekające toalety. Przywódcy krajów mogli być zażenowani",
-"l": "https://wiadomosci.onet.pl/swiat/show-trumpa-na-g20-zlote-posagi-i-przeciekajace-toalety-przywodcy-krajow-mogli-byc/gpj0sje",
-"z": "Onet",
-"d": "2026-12-16T17:43:21+00:00"
 }
 ],
 "religia": [
+{
+"t": "Kard. Ryś: Pan chce nas tam, gdzie nas wezwał",
+"l": "https://www.vaticannews.va/pl/watykan/news/2026-12/kardynal-grzegorz-rys-pan-bog-chce-nas-tam-gdzie-nas-wezwal.html",
+"z": "Vatican News",
+"d": "2026-12-17T07:45:00+00:00"
+},
+{
+"t": "Psalm na 17 grudnia: prawdziwa władza w służbie najsłabszym",
+"l": "https://www.vaticannews.va/pl/kosciol/news/2026-12/psalm-na-17-grudnia-prawdziwa-wladza-w-sluzbie-najslabszym.html",
+"z": "Vatican News",
+"d": "2026-12-17T06:42:00+00:00"
+},
+{
+"t": "Mozambik: bogactwo surowców, bieda i terror dżihadystów",
+"l": "https://www.vaticannews.va/pl/swiat/news/2026-12/afryka-mozambik-bogactwo-surowce-bieda-terror-dzihadysci-przemoc.html",
+"z": "Vatican News",
+"d": "2026-12-17T05:57:00+00:00"
+},
 {
 "t": "Młodzi z Ziemi Świętej u Leona XIV",
 "l": "https://www.vaticannews.va/pl/watykan/news/2026-12/papiez-leon-xiv-audiencja-generalna-mlodzi-ziema-swieta-pokoj.html",
@@ -384,24 +402,6 @@
 "d": "2026-12-16T09:44:00+00:00"
 },
 {
-"t": "Papież: tradycje chrześcijańskiego Wschodu – dziedzictwem całego Kościoła",
-"l": "https://www.vaticannews.va/pl/papiez/news/2026-12/papiez-tradycje-chrzescijanskiego-wschodu-dziedzictwem-calego.html",
-"z": "Vatican News",
-"d": "2026-12-16T09:25:30+00:00"
-},
-{
-"t": "Ćwierć wieku temu Jan Paweł II odebrał dyplom z UKSW",
-"l": "https://www.vaticannews.va/pl/swiat/news/2026-12/jan-pawel-ii-doktor-honoris-causa-uksw-warszawa.html",
-"z": "Vatican News",
-"d": "2026-12-16T08:21:00+00:00"
-},
-{
-"t": "Amazonia żegna wodza Raoniego Metuktire, rzecznika jej praw",
-"l": "https://www.vaticannews.va/pl/swiat/news/2026-12/amazonia-obronca-praw-zmarl-raoni-metuktire.html",
-"z": "Vatican News",
-"d": "2026-12-16T06:59:00+00:00"
-},
-{
 "t": "Czy psychologia wystarczy, by zrozumieć człowieka? „21 gramów” o życiu, relacjach i duchowości. Rozmowy nieoczywiste.”",
 "l": "https://stacja7.pl/ksiazki/czy-psychologia-wystarczy-by-zrozumiec-czlowieka-21-gramow-o-zyciu-relacjach-i-duchowosci-rozmowy-nieoczywiste/",
 "z": "Stacja7",
@@ -445,6 +445,42 @@
 }
 ],
 "rolnicze": [
+{
+"t": "Mieli 15 hektarów i problem z utrzymaniem rodziny. Dziś nie nadążają z produkcją",
+"l": "https://www.tygodnik-rolniczy.pl/uprawa/mieli-15-hektarow-i-problem-z-utrzymaniem-rodziny-dzis-nie-nadazaja-z-produkcja-2697445",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-17T08:12:00+00:00"
+},
+{
+"t": "Rolnik przekazuje gospodarstwo synowi, ale zostawia sobie nowe maszyny. Czy będzie musiał zwrócić VAT?",
+"l": "https://www.tygodnik-rolniczy.pl/prawo/porady-prawne/rolnik-przekazuje-gospodarstwo-synowi-ale-zostawia-sobie-nowe-maszyny-czy-bedzie-musial-zwrocic-vat-2697434",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-17T08:00:00+00:00"
+},
+{
+"t": "Na żyznej glebie nie potrzebuje nawożenia, a plonuje do 3 ton z hektara. Za jej uprawę można dostać dopłaty",
+"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-w-polsce/na-zyznej-glebie-nie-potrzebuje-nawozenia-a-plonuje-do-3-ton-z-hektara-za-jej-uprawe-mozna-dostac-doplaty-2697421",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-17T07:30:00+00:00"
+},
+{
+"t": "Chemirol nagrodzony podwójnie. Doceniono preparat, który pomaga roślinom przetrwać stres",
+"l": "https://www.tygodnik-rolniczy.pl/uprawa/srodki-ochrony-roslin/chemirol-nagrodzony-podwojnie-doceniono-preparat-ktory-pomaga-roslinom-przetrwac-stres-2697429",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-17T07:00:00+00:00"
+},
+{
+"t": "Świń nie ma tu od lat. Teraz w starej chlewni robią coś, na co nie nadążają z zamówieniami",
+"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-na-swiecie/swin-nie-ma-tu-od-lat-teraz-w-starej-chlewni-robia-cos-na-co-nie-nadazaja-z-zamowieniami-swin-nie-ma-tu-od-lat-teraz-w-starej-chlewni-produkuja-cos-co-klienci-kupuja-na-potege-2697413",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-17T06:01:00+00:00"
+},
+{
+"t": "Nie tylko pszenica i tradycyjne zboża. Rolnik zaczął od prób na polu, dziś jego niszowa uprawa zajmuje 100 ha",
+"l": "https://www.tygodnik-rolniczy.pl/uprawa/komosa-ryzowa-zamiast-kolejnego-hektara-pszenicy-rolnik-od-16-lat-rozwija-niszowa-uprawe-2697410",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-17T05:35:00+00:00"
+},
 {
 "t": "Kredyty klęskowe dla rolników – pula rośnie, na co można je wziąć?",
 "l": "https://www.agropolska.pl/prawo-i-pieniadze/kredyty-kleskowe-dla-rolnikow-pula-rosnie-na-co-mozna-je-wziac/",
@@ -494,18 +530,6 @@
 "d": "2026-12-16T15:30:00+00:00"
 },
 {
-"t": "Ardanowski: rolnicy dostaną mniejsze dopłaty. I to nie małe gospodarstwa są najbardziej zagrożone",
-"l": "https://www.tygodnik-rolniczy.pl/projekt-infocap/ardanowski-rolnicy-dostana-mniejsze-doplaty-i-to-nie-male-gospodarstwa-sa-najbardziej-zagrozone-2697345",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-16T15:00:00+00:00"
-},
-{
-"t": "Co by się stało, gdyby rolnikom zabrano wszystkie dopłaty?",
-"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/komenatrze-rolnikow/co-by-sie-stalo-gdyby-rolnikom-zabrano-wszystkie-doplaty-2697358",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-16T14:30:00+00:00"
-},
-{
 "t": "Jęczmień browarny i pastewny. Które odmianowe pewniaki wybrać na sezon 2027?",
 "l": "https://www.agrofakt.pl/jeczmien-browarny-i-pastewny-ktore-odmianowe-pewniaki-wybrac-na-sezon-2027/",
 "z": "Agrofakt",
@@ -518,12 +542,6 @@
 "d": "2026-12-16T14:16:29+00:00"
 },
 {
-"t": "Nowe ceny ziemi rolnej od 15 grudnia. Ile kosztuje hektar gruntów V i VI klasy?",
-"l": "https://www.tygodnik-rolniczy.pl/pieniadze/ziemia-rolna/nowe-ceny-ziemi-rolnej-od-15-grudnia-ile-kosztuje-hektar-gruntow-v-i-vi-klasy-2697342",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-16T14:00:00+00:00"
-},
-{
 "t": "Ceny pasz dla drobiu systematycznie rosną. Mieszanki dla brojlerów droższe o 16 proc.",
 "l": "https://www.agropolska.pl/hodowla/drob/ceny-pasz-dla-drobiu/",
 "z": "agroPolska",
@@ -534,12 +552,6 @@
 "l": "https://www.agrofakt.pl/sady-i-plantacje-jagodowe-w-2027-r-co-proponuje-sadownikom-bayer/",
 "z": "Agrofakt",
 "d": "2026-12-16T13:12:55+00:00"
-},
-{
-"t": "Jeden stracił 17 cieląt, drugi 90 proc. stada owiec. Rolnicy chcą policzyć wilki w całej Polsce",
-"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/izby-rolnicze/jeden-stracil-17-cielat-drugi-90-proc-stada-owiec-rolnicy-chca-policzyc-wilki-w-calej-polsce-2697362",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-16T13:00:00+00:00"
 },
 {
 "t": "Japonia otwiera rynek dla polskiego drobiu. Eksport wraca po blokadzie HPAI",
@@ -560,12 +572,6 @@
 "d": "2026-12-16T12:28:00+00:00"
 },
 {
-"t": "Polska produkuje więcej mleka niż Holandia i Włochy. Gdzie jest największe mleczne zagłębie Europy?",
-"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-w-polsce/polska-produkuje-wiecej-mleka-niz-holandia-i-wlochy-gdzie-jest-najwieksze-mleczne-zaglebie-europy-2697347",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-16T12:00:00+00:00"
-},
-{
 "t": "Kolejne ogniska HPAI. Ponad 9,8 mln sztuk drobiu do utylizacji w 2026 roku",
 "l": "https://www.agropolska.pl/hodowla/drob/kolejne-ogniska-hpai-ponad-98-mln-sztuk-drobiu-do-utylizacji-w-2026-roku/",
 "z": "agroPolska",
@@ -576,12 +582,6 @@
 "l": "https://www.agropolska.pl/uprawa/inne-uprawy/mrozoodpornosc-a-zimotrwalosc-dlaczego-nie-sa-tym-samym/",
 "z": "agroPolska",
 "d": "2026-12-16T11:45:29+00:00"
-},
-{
-"t": "Polska i Niemcy łączą siły w walce z ASF. Aż 12 krajów UE chce nadzwyczajnej pomocy dla hodowców świń",
-"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-w-polsce/warszawa-i-berlin-lacza-sily-w-sprawie-asf-kluczowe-bezpieczenstwo-hodowli-2697340",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-16T11:00:00+00:00"
 },
 {
 "t": "Ognisko ND w gminie Sośno. Nowe strefy obejmują trzy powiaty",
