@@ -1,42 +1,6 @@
 {
-"zaktualizowano": "2026-12-17T08:16:53+00:00",
+"zaktualizowano": "2026-12-17T15:18:37+00:00",
 "prad": [
-{
-"od": "2026-12-17 07:15:00",
-"do": "2026-12-17 15:00:00",
-"gminy": [
-"Zamość"
-],
-"miejsca": [
-"Szopinek"
-],
-"opis": "Szopinek",
-"odwolane": false
-},
-{
-"od": "2026-12-17 08:00:00",
-"do": "2026-12-17 10:00:00",
-"gminy": [
-"Krasnystaw"
-],
-"miejsca": [
-"Krasnystaw"
-],
-"opis": "Krasnystaw: ul. Polewana",
-"odwolane": false
-},
-{
-"od": "2026-12-17 08:00:00",
-"do": "2026-12-17 15:00:00",
-"gminy": [
-"Krasnystaw"
-],
-"miejsca": [
-"Krasnystaw"
-],
-"opis": "Krasnystaw: ul. Wąska, ul. Niesieckiego, ul. Księdza Ściegiennego, ul. Stokowa",
-"odwolane": false
-},
 {
 "od": "2026-12-19 07:00:00",
 "do": "2026-12-19 14:00:00",
@@ -74,6 +38,19 @@
 "odwolane": false
 },
 {
+"od": "2026-12-28 09:00:00",
+"do": "2026-12-28 12:00:00",
+"gminy": [
+"Zamość"
+],
+"miejsca": [
+"Sitaniec-Kolonia",
+"Łapiguz"
+],
+"opis": "Sitaniec-Kolonia; Łapiguz",
+"odwolane": false
+},
+{
 "od": "2026-12-30 08:00:00",
 "do": "2026-12-30 15:00:00",
 "gminy": [
@@ -83,6 +60,18 @@
 "Baraki"
 ],
 "opis": "Baraki",
+"odwolane": false
+},
+{
+"od": "2026-12-30 11:30:00",
+"do": "2026-12-30 14:30:00",
+"gminy": [
+"Nielisz"
+],
+"miejsca": [
+"Nielisz"
+],
+"opis": "Nielisz",
 "odwolane": false
 }
 ],
