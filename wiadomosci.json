@@ -1,6 +1,102 @@
 {
-"zaktualizowano": "2026-12-19T10:34:08+00:00",
+"zaktualizowano": "2026-12-19T15:45:39+00:00",
 "polska": [
+{
+"t": "Bohaterscy policjanci z Krakowa pojawili się pierwszy raz od czasu zamachu. Zwrócił się do nich premier",
+"l": "https://wiadomosci.onet.pl/kraj/donald-tusk-zwrocil-sie-do-bohaterow-z-krakowa-chcialbym-zebyscie-pamietali/l7exkd3",
+"z": "Onet",
+"d": "2026-12-19T15:42:56+00:00"
+},
+{
+"t": "Alert RCB na wschodzie Polski. Podniesiono gotowość obrony powietrznej",
+"l": "https://www.rmf24.pl/fakty/polska/news-alert-rcb-na-wschodzie-polski-podniesiono-gotowosc-obrony-po,nIdn,1031077",
+"z": "RMF24",
+"d": "2026-12-19T15:40:00+00:00"
+},
+{
+"t": "Rosja atakuje Ukrainę. RCB wysłało alerty do mieszkańców dwóch województw",
+"l": "https://wiadomosci.onet.pl/kraj/rosja-atakuje-ukraine-rcb-wyslalo-alerty-do-mieszkancow-dwoch-wojewodztw/ddd2j7c",
+"z": "Onet",
+"d": "2026-12-19T15:32:30+00:00"
+},
+{
+"t": "Miliony na bezpieczeństwo Krakowa pod znakiem zapytania. Problem z wnioskiem miasta",
+"l": "https://www.rmf24.pl/regiony/krakow/news-miliony-na-bezpieczenstwo-krakowa-pod-znakiem-zapytania-prob,nIdn,1031073",
+"z": "RMF24",
+"d": "2026-12-19T15:15:00+00:00"
+},
+{
+"t": "Pożar siłowni w Słupsku. Policja podejrzewa podpalenie, właściciel wskazuje sprawcę",
+"l": "https://www.rmf24.pl/regiony/trojmiasto/news-pozar-silowni-w-slupsku-policja-podejrzewa-podpalenie-wlasci,nIdn,1031074",
+"z": "RMF24",
+"d": "2026-12-19T15:14:00+00:00"
+},
+{
+"t": "Niebezpieczna noc na północy Polski. IMGW wydało ostrzeżenia dla pięciu województw",
+"l": "https://wiadomosci.onet.pl/kraj/imgw-ostrzega-przed-gesta-mgla-alerty-dla-pieciu-wojewodztw/rssepfs",
+"z": "Onet",
+"d": "2026-12-19T14:50:21+00:00"
+},
+{
+"t": "Koalicja kontra sojusz prawicy. Nowy sondaż wskazuje zwycięzcę",
+"l": "https://wiadomosci.onet.pl/kraj/koalicja-kontra-sojusz-prawicy-nowy-sondaz-wskazuje-zwyciezce/te61dp9",
+"z": "Onet",
+"d": "2026-12-19T13:59:50+00:00"
+},
+{
+"t": "Rzecznik rządu zwrócił się do prezydenckiego ministra. Dostał odpowiedź. \"Kłamca i manipulator\"",
+"l": "https://wiadomosci.onet.pl/kraj/zbigniew-bogucki-odpowiada-adamowi-szlapce-goraco-po-publikacji-onetu/27k0xyh",
+"z": "Onet",
+"d": "2026-12-19T13:47:01+00:00"
+},
+{
+"t": "Zaatakował mężczyznę ostrym narzędziem. Policyjna obława w Dzierzgoniu",
+"l": "https://www.rmf24.pl/regiony/trojmiasto/news-zaatakowal-mezczyzne-ostrym-narzedziem-policyjna-oblawa-w-dz,nIdn,1031061",
+"z": "RMF24",
+"d": "2026-12-19T12:43:00+00:00"
+},
+{
+"t": "Jest nowe ostrzeżenie IMGW. Chodzi o północ Polski",
+"l": "https://www.rmf24.pl/fakty/polska/news-jest-nowe-ostrzezenie-imgw-chodzi-o-polnoc-polski,nIdn,1031058",
+"z": "RMF24",
+"d": "2026-12-19T12:27:00+00:00"
+},
+{
+"t": "Radosław Sikorski postawił pytanie prezydentowi. MSZ pokazało wymowną mapę",
+"l": "https://wiadomosci.onet.pl/kraj/radoslaw-sikorski-postawil-pytanie-prezydentowi-msz-pokazalo-wymowna-mape/jf41svf",
+"z": "Onet",
+"d": "2026-12-19T12:14:57+00:00"
+},
+{
+"t": "Jacek Sutryk nazwał go \"szkodnikiem\". Odpowiada: przyznaję się do winy, ale nie obiecuję poprawy",
+"l": "https://wiadomosci.onet.pl/kraj/piotr-uhle-odpowiada-jackowi-sutrykowi-przyznaje-sie-do-winy-ale-nie-obiecuje-poprawy/cmkyyt3",
+"z": "Onet",
+"d": "2026-12-19T12:08:12+00:00"
+},
+{
+"t": "Ważna deklaracja Szymona Hołowni. To wydarzy się już w styczniu",
+"l": "https://www.rmf24.pl/fakty/polityka/news-wazna-deklaracja-szymona-holowni-to-wydarzy-sie-juz-w-styczn,nIdn,1031055",
+"z": "RMF24",
+"d": "2026-12-19T11:54:00+00:00"
+},
+{
+"t": "Szymon Hołownia pojawił się na radzie PSL. Zapowiedział umowę o ścisłej współpracy",
+"l": "https://wiadomosci.onet.pl/kraj/szymon-holownia-pojawil-sie-na-radzie-psl-zapowiedzial-umowe-o-scislej-wspolpracy/7nw14t5",
+"z": "Onet",
+"d": "2026-12-19T11:33:45+00:00"
+},
+{
+"t": "Nawrocki: Za ułaskawienie nikt nie jest w stanie zapłacić",
+"l": "https://www.rmf24.pl/fakty/polska/news-nawrocki-za-ulaskawienie-nikt-nie-jest-w-stanie-zaplacic,nIdn,1031053",
+"z": "RMF24",
+"d": "2026-12-19T11:33:00+00:00"
+},
+{
+"t": "Andrzej Duda zabrał głos po publikacji Onetu. \"Bardzo trudne i przykre sprawy\"",
+"l": "https://wiadomosci.onet.pl/kraj/andrzej-duda-zabral-glos-po-tekscie-onetu-bardzo-trudne-i-przykre-sprawy/f8j1ddg",
+"z": "Onet",
+"d": "2026-12-19T10:43:59+00:00"
+},
 {
 "t": "Kalendarz szczepień na 2027 rok. Co się zmienia w nowych zaleceniach?",
 "l": "https://www.rmf24.pl/fakty/polska/news-kalendarz-szczepien-na-2027-rok-co-sie-zmienia-w-nowych-zale,nIdn,1030729",
@@ -44,111 +140,87 @@
 "d": "2026-12-19T08:12:00+00:00"
 },
 {
-"t": "Poseł złożył skargę na dziennikarza TVN24. Wcześniej sam szarpał operatora stacji",
-"l": "https://wiadomosci.onet.pl/kraj/posel-zlozyl-skarge-na-dziennikarza-tvn24-wczesniej-sam-szarpal-operatora-stacji/fqnf2fp",
-"z": "Onet",
-"d": "2026-12-19T07:33:39+00:00"
-},
-{
 "t": "Silny wiatr na południu Śląska. Zamknięte stoki i interwencje strażaków",
 "l": "https://www.rmf24.pl/regiony/slaskie/news-silny-wiatr-na-poludniu-slaska-zamkniete-stoki-i-interwencje,nIdn,1031037",
 "z": "RMF24",
 "d": "2026-12-19T07:33:00+00:00"
-},
-{
-"t": "Nie żyje sędzia Maciej Strączyński. „Człowiek nietuzinkowy, charyzmatyczny”",
-"l": "https://www.rmf24.pl/regiony/news-nie-zyje-sedzia-maciej-straczynski-czlowiek-nietuzinkowy-cha,nIdn,1031038",
-"z": "RMF24",
-"d": "2026-12-19T07:31:00+00:00"
-},
-{
-"t": "Magia Bożego Narodzenia na scenie. Skąd wzięła się tradycja jasełek?",
-"l": "https://www.rmf24.pl/fakty/kultura/news-magia-bozego-narodzenia-na-scenie-skad-wziela-sie-tradycja-j,nIdn,1030763",
-"z": "RMF24",
-"d": "2026-12-19T07:14:00+00:00"
-},
-{
-"t": "Czy można jeść mięso w Wigilię? Stanowisko Kościoła",
-"l": "https://www.rmf24.pl/fakty/polska/news-czy-mozna-jesc-mieso-w-wigilie-stanowisko-kosciola,nIdn,1030596",
-"z": "RMF24",
-"d": "2026-12-19T06:36:00+00:00"
-},
-{
-"t": "Dobro nie zna granic. Już po raz dziewiąty RMF FM i słuchacze pomagają dziecięcym hospicjom",
-"l": "https://www.rmf24.pl/fakty/polska/news-dobro-nie-zna-granic-juz-po-raz-dziewiaty-rmf-fm-i-sluchacze,nIdn,1031033",
-"z": "RMF24",
-"d": "2026-12-19T06:18:00+00:00"
-},
-{
-"t": "Czy Polacy obawiają się o bezpieczeństwo kraju w nadchodzącym roku? Jest odpowiedź [SONDAŻ]",
-"l": "https://wiadomosci.onet.pl/kraj/czy-polacy-obawiaja-sie-o-bezpieczenstwo-kraju-w-nadchodzacym-roku-jest-odpowiedz/3vt4l01",
-"z": "Onet",
-"d": "2026-12-19T04:00:00+00:00"
-},
-{
-"t": "Rosyjski skoczek narciarski znów w Pucharze Świata. Po 5 latach przerwy",
-"l": "https://www.rmf24.pl/fakty/sport/news-rosyjski-skoczek-narciarski-znow-w-pucharze-swiata-po-5-lata,nIdn,1031028",
-"z": "RMF24",
-"d": "2026-12-18T21:42:00+00:00"
-},
-{
-"t": "Groźna bakteria w popularnych śledziach. GIS ostrzega",
-"l": "https://www.rmf24.pl/fakty/polska/news-grozna-bakteria-w-popularnych-sledziach-gis-ostrzega,nIdn,1031026",
-"z": "RMF24",
-"d": "2026-12-18T20:57:00+00:00"
-},
-{
-"t": "Nowe przepisy ochronią dzieci przed pornografią? Sejm zdecydował",
-"l": "https://wiadomosci.onet.pl/kraj/internet-pod-nadzorem-sejm-za-weryfikacja-wieku-przy-tresciach-18/14rqj74",
-"z": "Onet",
-"d": "2026-12-18T19:58:16+00:00"
-},
-{
-"t": "„Małpki” w systemie kaucyjnym? W Sejmie pojawił się projekt",
-"l": "https://www.rmf24.pl/fakty/polska/news-malpki-w-systemie-kaucyjnym-w-sejmie-pojawil-sie-projekt,nIdn,1031017",
-"z": "RMF24",
-"d": "2026-12-18T19:47:00+00:00"
-},
-{
-"t": "Lider Konfederacji krytykuje Święczkowskiego i Sochańskiego. \"Nie mają pomysłu na siebie\"",
-"l": "https://wiadomosci.onet.pl/kraj/krzysztof-bosak-o-sporze-w-tk-odkladanie-do-stycznia-to-bardzo-odlegly-termin/s1vgn62",
-"z": "Onet",
-"d": "2026-12-18T19:17:10+00:00"
-},
-{
-"t": "Radosław Sikorski napisał do Jerzego Owsiaka. \"Niesprawiedliwie został pan ofiarą nagonki\"",
-"l": "https://wiadomosci.onet.pl/kraj/sikorski-napisal-do-owsiaka-niesprawiedliwie-zostal-pan-ofiara-nagonki/7cw9fkm",
-"z": "Onet",
-"d": "2026-12-18T18:03:22+00:00"
-},
-{
-"t": "Szef gabinetu prezydenta reaguje na publikację Onetu. \"Nie posiadam na ten temat żadnej wiedzy\"",
-"l": "https://wiadomosci.onet.pl/kraj/pawel-szefernaker-odpowiada-na-tekst-onetu-zaprzecza-znajomosci-z-mateuszem-p/gy5tmy7",
-"z": "Onet",
-"d": "2026-12-18T18:00:13+00:00"
-},
-{
-"t": "Atak hakerski na Orlen. Koncern wydał nowy komunikat",
-"l": "https://wiadomosci.onet.pl/kraj/atak-hakerski-na-orlen-koncern-wydal-nowy-komunikat/5mrtdpv",
-"z": "Onet",
-"d": "2026-12-18T17:24:58+00:00"
-},
-{
-"t": "Donald Tusk z dużą przewagą nad Jarosławem Kaczyńskim. Istotna rola partii Morawieckiego [SONDAŻ]",
-"l": "https://wiadomosci.onet.pl/kraj/koalicja-z-duza-przewaga-nad-pis-istotna-rola-partii-morawieckiego-sondaz/ctc1ljs",
-"z": "Onet",
-"d": "2026-12-18T16:53:11+00:00"
-},
-{
-"t": "Rząd reaguje na cyberataki. Pilne spotkanie ministrów z prezesami kluczowych spółek",
-"l": "https://wiadomosci.onet.pl/kraj/rzad-reaguje-na-cyberataki-wazne-spotkanie-ministrow-z-prezesami-spolek/b1tdn24",
-"z": "Onet",
-"d": "2026-12-18T16:36:45+00:00"
 }
 ],
 "swiat": [
 {
-"t": "Napięcie w okolicy Królewca. Putina zwiększa obecność wojskową przy granicy z NATO. \"Coś planuje w krajach bałtyckich\"",
+"t": "Atak dronów na statki u wybrzeży Rumunii. Bukareszt mówi o „nieodpowiedzialnej eskalacji”",
+"l": "https://www.rmf24.pl/fakty/swiat/news-atak-dronow-na-statki-u-wybrzezy-rumunii-bukareszt-mowi-o-ni,nIdn,1031069",
+"z": "RMF24",
+"d": "2026-12-19T14:45:00+00:00"
+},
+{
+"t": "Szpital w Wołgogradzie stanął w płomieniach. Zginęło siedmiu żołnierzy",
+"l": "https://wiadomosci.onet.pl/swiat/w-wolgogradzie-splonal-szpital-wojskowy-nie-zyje-siedmiu-zolnierzy/nkbzz3g",
+"z": "Onet",
+"d": "2026-12-19T14:24:15+00:00"
+},
+{
+"t": "Goście uciekali przez okna. Wielki pożar restauracji w Moskwie",
+"l": "https://www.rmf24.pl/fakty/swiat/news-goscie-uciekali-przez-okna-wielki-pozar-restauracji-w-moskwi,nIdn,1031067",
+"z": "RMF24",
+"d": "2026-12-19T14:23:00+00:00"
+},
+{
+"t": "Polacy utknęli na Dominikanie. „Nie wiemy, kiedy wrócimy do Polski”",
+"l": "https://www.rmf24.pl/fakty/swiat/news-polacy-utkneli-na-dominikanie-nie-wiemy-kiedy-wrocimy-do-pol,nIdn,1031068",
+"z": "RMF24",
+"d": "2026-12-19T14:21:00+00:00"
+},
+{
+"t": "Wołgograd: Pożar w szpitalu wojskowym. Zginęło siedmiu kontraktowych żołnierzy",
+"l": "https://www.rmf24.pl/fakty/swiat/news-wolgograd-pozar-w-szpitalu-wojskowym-zginelo-siedmiu-kontrak,nIdn,1031066",
+"z": "RMF24",
+"d": "2026-12-19T13:57:00+00:00"
+},
+{
+"t": "Raporty o rodzinie królewskiej skasowane. W tle relacja Mette-Marit z Epsteinem",
+"l": "https://www.rmf24.pl/fakty/swiat/news-raporty-o-rodzinie-krolewskiej-skasowane-w-tle-relacja-mette,nIdn,1031065",
+"z": "RMF24",
+"d": "2026-12-19T13:44:00+00:00"
+},
+{
+"t": "Nowe informacje o zamachowcy z Kijowa. Pojawił się polski wątek",
+"l": "https://wiadomosci.onet.pl/swiat/nowe-informacje-o-zamachowcy-z-kijowa-pojawil-sie-polski-watek/6bglp1n",
+"z": "Onet",
+"d": "2026-12-19T13:41:16+00:00"
+},
+{
+"t": "Zamach w Kijowie. SBU ujawnia tożsamość i stawia zarzuty sprawcy",
+"l": "https://www.rmf24.pl/fakty/swiat/news-zamach-w-kijowie-sbu-ujawnia-tozsamosc-i-stawia-zarzuty-spra,nIdn,1031063",
+"z": "RMF24",
+"d": "2026-12-19T13:26:00+00:00"
+},
+{
+"t": "„Najdroższy węzeł przesiadkowy świata” otwarty. Wydrążona w skale „katedra”",
+"l": "https://www.rmf24.pl/fakty/swiat/news-najdrozszy-wezel-przesiadkowy-swiata-otwarty-wydrazona-w-ska,nIdn,1031057",
+"z": "RMF24",
+"d": "2026-12-19T12:23:00+00:00"
+},
+{
+"t": "Dawne więzienie, gwiazdka Michelin i czerwony szalik. Wilno pokazuje inne oblicze grudnia",
+"l": "https://wiadomosci.onet.pl/swiat/swieta-za-kratami-kolacja-z-gwiazdka-michelin-wilno-nie-gra-wedlug-schematu/wexd8m9",
+"z": "Onet",
+"d": "2026-12-19T12:06:36+00:00"
+},
+{
+"t": "Rosjanie sfrustrowani sytuacją w kraju. \"Nie ma już w ogóle nadziei\"",
+"l": "https://wiadomosci.onet.pl/swiat/wstrzas-w-rosyjskiej-mieszkaniowce-rosjanie-sfrustrowani-nie-ma-juz-nadziei/2et911h",
+"z": "Onet",
+"d": "2026-12-19T11:55:56+00:00"
+},
+{
+"t": "Kluczowy zakład koncernu lotniczo-obronnego w ogniu",
+"l": "https://www.rmf24.pl/fakty/swiat/news-kluczowy-zaklad-koncernu-lotniczo-obronnego-w-ogniu,nIdn,1031049",
+"z": "RMF24",
+"d": "2026-12-19T10:43:00+00:00"
+},
+{
+"t": "Napięcie w okolicy Królewca. Putin zwiększa obecność wojskową przy granicy z NATO. \"Coś planuje w krajach bałtyckich\"",
 "l": "https://wiadomosci.onet.pl/swiat/niebezpieczne-ruchy-putina-w-krolewcu-mamy-mniej-czasu-niz-nam-sie-wydaje/fv9glnn",
 "z": "Onet",
 "d": "2026-12-19T10:15:21+00:00"
@@ -178,7 +250,7 @@
 "d": "2026-12-19T08:36:00+00:00"
 },
 {
-"t": "\"Trudno. Niech się złości\". Bunt w partii Trumpa. Republikanie wściekli o akta Epsteina. \"Polityczna katastrofa\"",
+"t": "\"Żenująco głupie\". Bunt wśród republikanów. Trump traci kontrolę nad własną partią. \"Polityczna katastrofa\"",
 "l": "https://wiadomosci.onet.pl/swiat/zenujaco-glupie-republikanie-maja-dosc-samowoli-trumpa-chodzi-o-akta-epsteina/epvdt24",
 "z": "Onet",
 "d": "2026-12-19T08:24:18+00:00"
@@ -208,18 +280,6 @@
 "d": "2026-12-19T05:52:50+00:00"
 },
 {
-"t": "Zabił szefa giganta ubezpieczeniowego. Sąd ogłosił wyrok, rodzina żądała dożywocia",
-"l": "https://www.rmf24.pl/fakty/swiat/news-zabil-szefa-giganta-ubezpieczeniowego-sad-oglosil-wyrok-rodz,nIdn,1031032",
-"z": "RMF24",
-"d": "2026-12-19T05:52:00+00:00"
-},
-{
-"t": "Trump stawia ultimatum Korei Południowej. Zapowiada spotkanie z Kim Dzong Unem",
-"l": "https://www.rmf24.pl/fakty/swiat/news-trump-stawia-ultimatum-korei-poludniowej-zapowiada-spotkanie,nIdn,1031031",
-"z": "RMF24",
-"d": "2026-12-19T05:20:00+00:00"
-},
-{
 "t": "Donald Trump odgraża się Korei Południowej. Podsumowanie nocy",
 "l": "https://wiadomosci.onet.pl/swiat/prezydent-donald-trump-odgraza-sie-korei-poludniowej-podsumowanie-nocy/qg56e17",
 "z": "Onet",
@@ -230,69 +290,45 @@
 "l": "https://wiadomosci.onet.pl/swiat/ukraina-wyrzucila-rosjan-z-niezdobytej-twierdzy-nie-zdolaja-tu-wejsc/cybyhxg",
 "z": "Onet",
 "d": "2026-12-19T04:31:47+00:00"
-},
-{
-"t": "Polska przeciwko białoruskiej opozycji. Witold Jurasz: interweniowałem osobiście",
-"l": "https://wiadomosci.onet.pl/swiat/polska-przeciwko-bialoruskiej-opozycji-witold-jurasz-pyta-przypadek-czy-rosyjska/6kyszme",
-"z": "Onet",
-"d": "2026-12-19T04:15:00+00:00"
-},
-{
-"t": "Lekarz miał eksperymentować na ciężarnych kobietach. Skandal w USA",
-"l": "https://wiadomosci.onet.pl/swiat/lekarz-mial-eksperymentowac-na-ciezarnych-kobietach-skandal-w-usa/ecc3tk1",
-"z": "Onet",
-"d": "2026-12-19T03:10:57+00:00"
-},
-{
-"t": "Rząd Sebastiena Lecornu przetrwał głosowania. \"Lewicy zabrakło głosów\"",
-"l": "https://wiadomosci.onet.pl/swiat/francuski-parlament-przyjal-budzet-na-2027-rok-rzad-przetrwal-glosowania/32vsllg",
-"z": "Onet",
-"d": "2026-12-19T01:02:23+00:00"
-},
-{
-"t": "USA wzmacniają presję na Kubę. Setki żołnierzy mogą trafić do Guantanamo",
-"l": "https://wiadomosci.onet.pl/swiat/donald-trump-zapowiada-przelom-na-kubie-szykuje-sie-cos-gwaltownego/4kbv5g7",
-"z": "Onet",
-"d": "2026-12-19T00:01:31+00:00"
-},
-{
-"t": "Trump: Myślę, że coś gwałtownego i pozytywnego wydarzy się na Kubie",
-"l": "https://www.rmf24.pl/fakty/swiat/news-trump-mysle-ze-cos-gwaltownego-i-pozytywnego-wydarzy-sie-na-,nIdn,1031029",
-"z": "RMF24",
-"d": "2026-12-18T22:42:00+00:00"
-},
-{
-"t": "Nie żyje wybitna reżyserka Marta Meszaros. Miała 95 lat",
-"l": "https://www.rmf24.pl/fakty/kultura/news-nie-zyje-wybitna-rezyserka-marta-meszaros-miala-95-lat,nIdn,1031027",
-"z": "RMF24",
-"d": "2026-12-18T21:06:00+00:00"
-},
-{
-"t": "Ucieczka jak z filmu. Przecięli kraty i zeszli po prześcieradłach",
-"l": "https://www.rmf24.pl/fakty/swiat/news-ucieczka-jak-z-filmu-przecieli-kraty-i-zeszli-po-przescierad,nIdn,1031025",
-"z": "RMF24",
-"d": "2026-12-18T20:54:00+00:00"
-},
-{
-"t": "Rosyjskie Centrum 16 wzięło na cel Polskę. „NYT” ujawnia groźny zwrot w działaniach FSB",
-"l": "https://www.rmf24.pl/fakty/swiat/news-rosyjskie-centrum-16-wzielo-na-cel-polske-nyt-ujawnia-grozny,nIdn,1031024",
-"z": "RMF24",
-"d": "2026-12-18T20:35:00+00:00"
-},
-{
-"t": "Wywołali śmiertelny pożar. Strażacy winni śmierci 138 osób",
-"l": "https://www.rmf24.pl/fakty/swiat/news-wywolali-smiertelny-pozar-strazacy-winni-smierci-138-osob,nIdn,1031022",
-"z": "RMF24",
-"d": "2026-12-18T20:06:00+00:00"
-},
-{
-"t": "To wstęp do walki o prezydenturę Ukrainy? Zaskakująca dymisja gen. Załużnego",
-"l": "https://www.rmf24.pl/fakty/swiat/news-to-wstep-do-walki-o-prezydenture-ukrainy-zaskakujaca-dymisja,nIdn,1031020",
-"z": "RMF24",
-"d": "2026-12-18T19:53:00+00:00"
 }
 ],
 "religia": [
+{
+"t": "Laureat Nagrody Ratzingera: godność człowieka jest darem, a nie osiągnięciem",
+"l": "https://www.vaticannews.va/pl/watykan/news/2026-12/laureat-nagrody-ratzingera-prof-j-cavadini-wywiad.html",
+"z": "Vatican News",
+"d": "2026-12-19T14:24:00+00:00"
+},
+{
+"t": "Kłopoty ze słuchaniem. TV Lectio Divina – IV Niedziela Adwentu „B” (Łk 1, 26-38)",
+"l": "https://archidiecezjalubelska.pl/blog/klopoty-ze-sluchaniem-tv-lectio-divina-iv-niedziela-adwentu-b-lk-1-26-38/",
+"z": "Archidiecezja Lubelska",
+"d": "2026-12-19T12:26:18+00:00"
+},
+{
+"t": "Bruksela: coraz trudniej desakralizować katolickie kościoły",
+"l": "https://www.vaticannews.va/pl/swiat/news/2026-12/bruksela-coraz-trudniej-desakralizowac-katolickie-koscioly.html",
+"z": "Vatican News",
+"d": "2026-12-19T12:24:00+00:00"
+},
+{
+"t": "Roratni bum w kościołach. SPOTKANIA Z WIARĄ w 4 Niedzielę Adwentu „B” (20.12.2026)",
+"l": "https://archidiecezjalubelska.pl/blog/roratni-bum-w-kosciolach-spotkania-z-wiara-w-4-niedziele-adwentu-b-20-12-2026/",
+"z": "Archidiecezja Lubelska",
+"d": "2026-12-19T12:20:06+00:00"
+},
+{
+"t": "Leon XIV zachęca teologów do uczenia się od Benedykta XVI",
+"l": "https://www.vaticannews.va/pl/papiez/news/2026-12/leon-xiv-zacheca-teologow-do-uczenia-sie-od-benedykta-xvi.html",
+"z": "Vatican News",
+"d": "2026-12-19T11:37:00+00:00"
+},
+{
+"t": "Litewski męczennik zmarły w Pucku zostanie beatyfikowany",
+"l": "https://www.vaticannews.va/pl/kosciol/news/2026-12/litewski-meczennik-zmarly-w-pucku-zostanie-beatyfikowany.html",
+"z": "Vatican News",
+"d": "2026-12-19T11:02:00+00:00"
+},
 {
 "t": "Etiopia: wojna odcina mieszkańców od opieki medycznej",
 "l": "https://www.vaticannews.va/pl/swiat/news/2026-12/etiopia-wojna-odcina-mieszkancow-od-opieka-medyczna-zdrowie.html",
@@ -330,10 +366,10 @@
 "d": "2026-12-18T21:04:00+00:00"
 },
 {
-"t": "Pielgrzymka adwentowa do maryjnych sanktuariów Lublina 5-19.12.2026",
-"l": "https://archidiecezjalubelska.pl/blog/pielgrzymka-adwentowa-do-maryjnych-sanktuariow-lublina-5-19-12-2026/",
+"t": "10. Wigilia Miłosierdzia Caritas Archidiecezji Lubelskiej 23-24.12.2026",
+"l": "https://archidiecezjalubelska.pl/blog/10-wigilia-milosierdzia-caritas-archidiecezji-lubelskiej-23-24-12-2026/",
 "z": "Archidiecezja Lubelska",
-"d": "2026-12-18T20:04:00+00:00"
+"d": "2026-12-18T20:03:00+00:00"
 },
 {
 "t": "Tragedia u wybrzeży Lampedusy. Nie żyje sześcioro dzieci",
@@ -366,34 +402,16 @@
 "d": "2026-12-18T16:45:00+00:00"
 },
 {
-"t": "Indonezja: biskup Timiki apeluje o pokój i dialog w Papui",
-"l": "https://www.vaticannews.va/pl/swiat/news/2026-12/indonezja-biskup-timiki-apeluje-o-pokoj-i-dialog-w-papui.html",
-"z": "Vatican News",
-"d": "2026-12-18T15:57:00+00:00"
-},
-{
-"t": "W rzymskim więzieniu Regina Coeli otwarto Bramę Nadziei",
-"l": "https://www.vaticannews.va/pl/watykan/news/2026-12/w-rzymskim-wiezieniu-regina-coeli-brama-nadzieja-wiezniowie.html",
-"z": "Vatican News",
-"d": "2026-12-18T14:55:00+00:00"
-},
-{
-"t": "Félix Varela – budowniczy mostów między wiarą, kulturą a wolnością",
-"l": "https://www.vaticannews.va/pl/watykan/news/2026-12/felix-varela-kuba-usa-budowniczy-mostow-wiara-kultura-wolnosc.html",
-"z": "Vatican News",
-"d": "2026-12-18T13:51:00+00:00"
+"t": "Dni skupienia dla młodych rozeznających powołanie 27-29.12.2026",
+"l": "https://archidiecezjalubelska.pl/blog/dni-skupienia-dla-mlodych-rozeznajacych-powolanie-27-29-12-2026/",
+"z": "Archidiecezja Lubelska",
+"d": "2026-12-18T15:04:00+00:00"
 },
 {
 "t": "Sanah śpiewa „Lulajże Jezuniu”. Posłuchaj tego wyjątkowego wykonania! [WIDEO]",
 "l": "https://stacja7.pl/muzyka/sanah-spiewa-lulajze-jezuniu-posluchaj-tego-wyjatkowego-wykonania-wideo/",
 "z": "Stacja7",
 "d": "2026-12-18T13:27:43+00:00"
-},
-{
-"t": "Haiti: biskupi apelują o zakończenie przemocy i rozpisanie wyborów",
-"l": "https://www.vaticannews.va/pl/swiat/news/2026-12/haiti-biskupi-apeluja-o-zakonczenie-przemoc-wojna-wybory.html",
-"z": "Vatican News",
-"d": "2026-12-18T12:54:00+00:00"
 },
 {
 "t": "Wylosuj patrona na 2027 rok!",
@@ -424,27 +442,81 @@
 "l": "https://archidiecezjalubelska.pl/blog/puste-miejsce-przy-stole-wiecej-niz-wigilijna-tradycja/",
 "z": "Archidiecezja Lubelska",
 "d": "2026-12-17T18:02:00+00:00"
-},
-{
-"t": "Został ciężko ranny w zamachu w Krakowie. Teraz szuka człowieka, który uratował mu życie",
-"l": "https://stacja7.pl/z-kraju/zostal-ciezko-ranny-w-zamachu-w-krakowie-teraz-szuka-czlowieka-ktory-uratowal-mu-zycie/",
-"z": "Stacja7",
-"d": "2026-12-17T15:14:14+00:00"
-},
-{
-"t": "Polscy biskupi po spotkaniu z papieżem: „Powiedział, że chce przyjechać do Polski”",
-"l": "https://stacja7.pl/zwatykanu/polscy-biskupi-po-spotkaniu-z-papiezem-powiedzial-ze-chce-przyjechac-do-polski/",
-"z": "Stacja7",
-"d": "2026-12-17T13:31:58+00:00"
-},
-{
-"t": "Jerzy Owsiak nie będzie już kierował WOŚP",
-"l": "https://stacja7.pl/z-kraju/jerzy-owsiak-nie-bedzie-juz-kierowal-wosp/",
-"z": "Stacja7",
-"d": "2026-12-17T12:21:00+00:00"
 }
 ],
 "rolnicze": [
+{
+"t": "Duńskie stawki ubojowe bez zmian. Danish Crown ogranicza ubój przed świętami",
+"l": "https://www.agropolska.pl/hodowla/trzoda-chlewna/dunskie-stawki-ubojowe/",
+"z": "agroPolska",
+"d": "2026-12-19T15:30:00+00:00"
+},
+{
+"t": "Gdy mleczarnie obniżały ceny o 45 gr, oni obniżyli tylko o 12 gr. Prezes wyjaśnia, skąd mieli pieniądze",
+"l": "https://www.tygodnik-rolniczy.pl/mleko/mleczarnia/gdy-mleczarnie-obnizaly-ceny-o-45-gr-oni-obnizyli-tylko-o-12-gr-prezes-wyjasnia-skad-mieli-pieniadze-2697269",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-19T15:00:00+00:00"
+},
+{
+"t": "Żywa choinka w 2026 r. kosztuje od 30 do 1 000 zł. A ile na plantacji zarobi rolnik?",
+"l": "https://www.agrofakt.pl/zywa-choinka-w-2026-r-kosztuje-od-30-do-1-000-zl-a-ile-na-plantacji-zarobi-rolnik/",
+"z": "Agrofakt",
+"d": "2026-12-19T14:06:21+00:00"
+},
+{
+"t": "Mają sześć fabryk w Europie, ale największą w Polsce. Rolnicy przylatywali tu specjalnym czarterem",
+"l": "https://www.tygodnik-rolniczy.pl/maszyny-rolnicze/przyczepy-rolnicze/maja-szesc-fabryk-w-europie-ale-najwieksza-w-polsce-rolnicy-przylatywali-tu-specjalnym-czarterem-2697268",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-19T14:00:00+00:00"
+},
+{
+"t": "Wieprzowina w hurcie. Schab i boczek drożeją, szynka i mięso mielone tanieją",
+"l": "https://www.agropolska.pl/hodowla/trzoda-chlewna/wieprzowina-w-hurcie/",
+"z": "agroPolska",
+"d": "2026-12-19T13:30:00+00:00"
+},
+{
+"t": "Pierwsze 40 tys. ton polskiej pszenicy popłynie do Egiptu. Elewarr chce rozliczać nawozy zbożem",
+"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-w-polsce/pierwsze-40-tys-ton-polskiej-pszenicy-poplynie-do-egiptu-elewarr-chce-rozliczac-nawozy-zbozem-2697659",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-19T13:10:00+00:00"
+},
+{
+"t": "Kupił stary kombajn, wymontował wytrząsacze i sita. Teraz ludzie płacą mu 700 zł za noc",
+"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-na-swiecie/kupil-stary-kombajn-wymontowal-wytrzasacze-i-sita-teraz-ludzie-placa-mu-700-zl-za-noc-2697201",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-19T13:00:00+00:00"
+},
+{
+"t": "Dziki rozgrzebują kiszonkę, a krowy dają nawet 5 litrów mleka mniej. CowDoctor wyjaśnia dlaczego",
+"l": "https://www.tygodnik-rolniczy.pl/mleko/zywienie-krow/pryzma-kiszonki-nieszczelna-cowdoctor-wyjasnia-co-dzieje-sie-z-krowami-i-mlekiem-2697267",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-19T12:00:00+00:00"
+},
+{
+"t": "Ciągniki elektryczne – kolejny etap mechanizacji rolnictwa?",
+"l": "https://www.agropolska.pl/technika-rolnicza/ciagniki-elektryczne-kolejny-etap-mechanizacji-rolnictwa/",
+"z": "agroPolska",
+"d": "2026-12-19T11:31:19+00:00"
+},
+{
+"t": "Ceny jaj w pakowniach. Jaja klatkowe drożeją, a przemysłowe nadal tracą na wartości",
+"l": "https://www.agropolska.pl/hodowla/drob/ceny-jaj-w-pakowniach/",
+"z": "agroPolska",
+"d": "2026-12-19T11:30:00+00:00"
+},
+{
+"t": "Zbiory jabłek w dół. Polskie sadownictwo po pogodowym nokaucie",
+"l": "https://www.agropolska.pl/aktualnosci/polska/zbiory-jablek-w-dol/",
+"z": "agroPolska",
+"d": "2026-12-19T11:02:12+00:00"
+},
+{
+"t": "Rolnik wydzierżawił ziemię. Kto musi zapłacić podatek rolny – właściciel czy dzierżawca?",
+"l": "https://www.tygodnik-rolniczy.pl/prawo/porady-prawne/rolnik-wydzierzawil-ziemie-kto-musi-zaplacic-podatek-rolny-wlasciciel-czy-dzierzawca-2697202",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-19T11:00:00+00:00"
+},
 {
 "t": "Mają czas na serwis ciągnika, ale nie na własne zdrowie. Na wsi kobiety mają jeszcze trudniej",
 "l": "https://www.tygodnik-rolniczy.pl/wies-i-rodzina/maja-czas-na-serwis-ciagnika-ale-nie-na-wlasne-zdrowie-na-wsi-kobiety-maja-jeszcze-trudniej-2697264",
@@ -494,36 +566,6 @@
 "d": "2026-12-18T17:10:00+00:00"
 },
 {
-"t": "Pszenica podrożała o ponad 30 proc., świnie nadal bez podwyżek. Co z cenami nawozów? [RAPORT 18.12]",
-"l": "https://www.tygodnik-rolniczy.pl/rynki-rolne/analizy-rynkowe/pszenica-podrozala-o-ponad-30-proc-swinie-nadal-bez-podwyzek-co-z-cenami-nawozow-raport-18-12-2697610",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-18T17:00:00+00:00"
-},
-{
-"t": "Ceny świń przed świętami. Ubojnie mają zamówienia, a co będzie po Bożym Narodzeniu? [SONDA 18.12]",
-"l": "https://www.tygodnik-rolniczy.pl/rynki-rolne/ceny-tucznikow/ceny-swin-przed-swietami-ubojnie-maja-zamowienia-a-co-bedzie-po-bozym-narodzeniu-sonda-18-12-2697617",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-18T16:30:00+00:00"
-},
-{
-"t": "Rok temu na tonę śruty wystarczały 373 litry mleka. Dziś potrzeba aż 617 litrów",
-"l": "https://www.tygodnik-rolniczy.pl/rynki-rolne/ceny-skupu-mleka/rok-temu-na-tone-sruty-wystarczaly-373-litry-mleka-dzis-potrzeba-az-617-litrow-2697594",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-18T16:00:00+00:00"
-},
-{
-"t": "Kupują cielęta po 65–85 kg, a kończą opas na 750 kg. Na sprzedaży byków jednak nie poprzestają",
-"l": "https://www.tygodnik-rolniczy.pl/zwierzeta/opasy/kupuja-cieleta-po-65-85-kg-a-koncza-opas-na-750-kg-na-sprzedazy-bykow-jednak-nie-poprzestaja-2697597",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-18T15:30:00+00:00"
-},
-{
-"t": "Nie trzeba kupować nowego kultywatora. Wystarczy zmienić jeden element, by zupełnie inaczej uprawiać glebę",
-"l": "https://www.tygodnik-rolniczy.pl/maszyny-rolnicze/agregat/nie-trzeba-kupowac-nowego-kultywatora-wystarczy-zmienic-jeden-element-by-zupelnie-inaczej-uprawiac-glebe-2697591",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-18T15:00:00+00:00"
-},
-{
 "t": "Notowania świń w 51. tygodniu: tuczniki lekko w górę, a prosięta dalej drożeją",
 "l": "https://www.agropolska.pl/hodowla/trzoda-chlewna/notowania-swin-w-51-tygodniu-tuczniki-lekko-w-gore-a-prosieta-dalej-drozeja/",
 "z": "agroPolska",
@@ -542,12 +584,6 @@
 "d": "2026-12-18T13:14:32+00:00"
 },
 {
-"t": "Nie wpuścił kontrolerów do chlewni i stracił wszystkie dopłaty za rok. NSA wydał wyrok",
-"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-w-polsce/nie-wpuscil-kontrolerow-do-chlewni-i-stracil-wszystkie-doplaty-za-rok-nsa-wydal-wyrok-2697589",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-18T13:00:00+00:00"
-},
-{
 "t": "Ceny drobiu w ubojniach. Indyki coraz tańsze, brojlery z niewielkim odbiciem",
 "l": "https://www.agropolska.pl/hodowla/drob/ceny-drobiu-w-ubojniach/",
 "z": "agroPolska",
@@ -558,42 +594,6 @@
 "l": "https://www.agropolska.pl/aktualnosci/polska/zbiory-zboz-w-polsce-jak-wypadly-zniwa-w-2026-r/",
 "z": "agroPolska",
 "d": "2026-12-18T12:56:54+00:00"
-},
-{
-"t": "Herbicydy na chwasty jednoliścienne w pszenicy ozimej. Program ochrony na wiosnę 2027",
-"l": "https://www.agrofakt.pl/herbicydy-na-chwasty-jednoliscienne-w-pszenicy-ozimej-program-ochrony-na-wiosne-2027/",
-"z": "Agrofakt",
-"d": "2026-12-18T11:48:00+00:00"
-},
-{
-"t": "Grudniowe notowania wołowiny. Bydło tanieje, ale ceny niektórych elementów mięsa rosną",
-"l": "https://www.agropolska.pl/hodowla/bydlo/grudniowe-notowania-wolowiny/",
-"z": "agroPolska",
-"d": "2026-12-18T11:30:00+00:00"
-},
-{
-"t": "Okradzione magazyny zbożowe, straty sięgają blisko 50 tys. zł",
-"l": "https://www.agropolska.pl/aktualnosci/polska/okradzione-magazyny-zbozowe-straty-siegaja-blisko-50-tys-zl/",
-"z": "agroPolska",
-"d": "2026-12-18T11:11:45+00:00"
-},
-{
-"t": "Kąty w talerzówce",
-"l": "https://www.agropolska.pl/technika-rolnicza/katy-w-talerzowce/",
-"z": "agroPolska",
-"d": "2026-12-18T09:46:47+00:00"
-},
-{
-"t": "KRUS podwyższy renty wdowie od stycznia. Kto może stracić na podwyżce?",
-"l": "https://www.agrofakt.pl/krus-podwyzszy-renty-wdowie-od-stycznia-kto-moze-stracic-na-podwyzce/",
-"z": "Agrofakt",
-"d": "2026-12-18T09:19:27+00:00"
-},
-{
-"t": "Separacja pofermentu w biogazowni. Kiedy warto oddzielać frakcję stałą od płynnej?",
-"l": "https://www.agropolska.pl/oze/separacja-pofermentu/",
-"z": "agroPolska",
-"d": "2026-12-18T09:00:00+00:00"
 }
 ]
 }
