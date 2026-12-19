@@ -1,6 +1,12 @@
 {
-"zaktualizowano": "2026-12-18T23:50:45+00:00",
+"zaktualizowano": "2026-12-19T04:44:45+00:00",
 "polska": [
+{
+"t": "Czy Polacy obawiają się o bezpieczeństwo kraju w nadchodzącym roku? Jest odpowiedź [SONDAŻ]",
+"l": "https://wiadomosci.onet.pl/kraj/czy-polacy-obawiaja-sie-o-bezpieczenstwo-kraju-w-nadchodzacym-roku-jest-odpowiedz/3vt4l01",
+"z": "Onet",
+"d": "2026-12-19T04:00:00+00:00"
+},
 {
 "t": "Rosyjski skoczek narciarski znów w Pucharze Świata. Po 5 latach przerwy",
 "l": "https://www.rmf24.pl/fakty/sport/news-rosyjski-skoczek-narciarski-znow-w-pucharze-swiata-po-5-lata,nIdn,1031028",
@@ -138,15 +144,39 @@
 "l": "https://wiadomosci.onet.pl/kraj/dymisja-w-ministerstwie-zdrowia-wiceminister-katarzyna-kecka-rezygnuje/c0f8g52",
 "z": "Onet",
 "d": "2026-12-18T14:07:11+00:00"
-},
-{
-"t": "Niedźwiedzie u boku polskich Abramsów. \"Informacja z ostatniej chwili\"",
-"l": "https://wiadomosci.onet.pl/kraj/niedzwiedzie-u-boku-polskich-abramsow-informacja-z-ostatniej-chwili/rke0yjs",
-"z": "Onet",
-"d": "2026-12-18T13:59:57+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Ukraina wyrzuciła Rosjan z \"niezdobytej twierdzy\". \"Nie zdołają tu wejść\"",
+"l": "https://wiadomosci.onet.pl/swiat/ukraina-wyrzucila-rosjan-z-niezdobytej-twierdzy-nie-zdolaja-tu-wejsc/cybyhxg",
+"z": "Onet",
+"d": "2026-12-19T04:31:47+00:00"
+},
+{
+"t": "Polska przeciwko białoruskiej opozycji. Witold Jurasz: interweniowałem osobiście",
+"l": "https://wiadomosci.onet.pl/swiat/polska-przeciwko-bialoruskiej-opozycji-witold-jurasz-pyta-przypadek-czy-rosyjska/6kyszme",
+"z": "Onet",
+"d": "2026-12-19T04:15:00+00:00"
+},
+{
+"t": "Lekarz miał eksperymentować na ciężarnych kobietach. Skandal w USA",
+"l": "https://wiadomosci.onet.pl/swiat/lekarz-mial-eksperymentowac-na-ciezarnych-kobietach-skandal-w-usa/ecc3tk1",
+"z": "Onet",
+"d": "2026-12-19T03:10:57+00:00"
+},
+{
+"t": "Rząd Sebastiena Lecornu przetrwał głosowania. \"Lewicy zabrakło głosów\"",
+"l": "https://wiadomosci.onet.pl/swiat/francuski-parlament-przyjal-budzet-na-2027-rok-rzad-przetrwal-glosowania/32vsllg",
+"z": "Onet",
+"d": "2026-12-19T01:02:23+00:00"
+},
+{
+"t": "USA wzmacniają presję na Kubę. Setki żołnierzy mogą trafić do Guantanamo",
+"l": "https://wiadomosci.onet.pl/swiat/donald-trump-zapowiada-przelom-na-kubie-szykuje-sie-cos-gwaltownego/4kbv5g7",
+"z": "Onet",
+"d": "2026-12-19T00:01:31+00:00"
+},
 {
 "t": "Trump: Myślę, że coś gwałtownego i pozytywnego wydarzy się na Kubie",
 "l": "https://www.rmf24.pl/fakty/swiat/news-trump-mysle-ze-cos-gwaltownego-i-pozytywnego-wydarzy-sie-na-,nIdn,1031029",
@@ -250,18 +280,6 @@
 "d": "2026-12-18T18:19:00+00:00"
 },
 {
-"t": "Atak na Rosję. Ukraińcy uderzyli w lotnisko, z którego startują drony Szahid",
-"l": "https://wiadomosci.onet.pl/swiat/atak-na-rosje-i-okupowane-tereny-ukrainska-armia-trafila-baze-sieszcza/njg90b8",
-"z": "Onet",
-"d": "2026-12-18T18:16:14+00:00"
-},
-{
-"t": "\"Tak zmieniamy bieg wojny\". Zaglądamy za kulisy tajnej misji Ukraińców wymierzonej w święte miejsce Putina [REPORTAŻ]",
-"l": "https://wiadomosci.onet.pl/swiat/cios-w-swiete-miejsce-putina-kulisy-tajnej-misji-ukraincow-ktora-utrudniaja-im-usa/sl691jj",
-"z": "Onet",
-"d": "2026-12-18T17:53:42+00:00"
-},
-{
 "t": "Ile konstrukcji można zbudować z 11 klocków LEGO? Matematyk potrzebował superkomputera",
 "l": "https://www.rmf24.pl/ciekawostki-rmf24/news-ile-konstrukcji-mozna-zbudowac-z-11-klockow-lego-matematyk-p,nIdn,1031006",
 "z": "RMF24",
@@ -272,24 +290,6 @@
 "l": "https://www.rmf24.pl/fakty/swiat/news-nowy-premier-izraela-o-strefie-gazy-nie-widze-mozliwosci,nIdn,1031001",
 "z": "RMF24",
 "d": "2026-12-18T17:43:00+00:00"
-},
-{
-"t": "Wołodymyr Zełenski rozmawiał z Donaldem Trumpem. Tematem był rozejm z Rosją",
-"l": "https://wiadomosci.onet.pl/swiat/wolodymyr-zelenski-rozmawial-z-donaldem-trumpem-tematem-byl-rozejm-z-rosja/kf5re23",
-"z": "Onet",
-"d": "2026-12-18T17:09:39+00:00"
-},
-{
-"t": "Polska prokuratura prosi Irlandię o pomoc. Chodzi o zamach w Krakowie",
-"l": "https://wiadomosci.onet.pl/swiat/prokuratura-prosi-irlandie-o-pomoc-chce-wpisow-zamachowca-z-krakowa/hsp5tp9",
-"z": "Onet",
-"d": "2026-12-18T16:32:50+00:00"
-},
-{
-"t": "Ukraińcy zniszczyli Rosjanom rzadki system przeciwlotniczy. Kosztuje ponad 100 mln zł",
-"l": "https://wiadomosci.onet.pl/swiat/rzadki-rosyjski-system-zniszczony-ukraincy-pokazali-nagranie-z-akcji/npge9ts",
-"z": "Onet",
-"d": "2026-12-18T16:00:34+00:00"
 }
 ],
 "religia": [
