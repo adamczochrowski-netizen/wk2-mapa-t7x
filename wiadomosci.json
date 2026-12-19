@@ -1,6 +1,24 @@
 {
-"zaktualizowano": "2026-12-19T19:40:15+00:00",
+"zaktualizowano": "2026-12-19T22:53:38+00:00",
 "polska": [
+{
+"t": "Zbigniew Hołdys odczytał SMS-a do Jerzego Owsiaka. „To okropne”",
+"l": "https://www.rmf24.pl/fakty/polska/news-zbigniew-holdys-odczytal-sms-a-do-jerzego-owsiaka-to-okropne,nIdn,1031089",
+"z": "RMF24",
+"d": "2026-12-19T21:24:00+00:00"
+},
+{
+"t": "Koniec alarmu na wschodzie Polski. RCB: Nie ma zagrożenia",
+"l": "https://www.rmf24.pl/fakty/polska/news-koniec-alarmu-na-wschodzie-polski-rcb-nie-ma-zagrozenia,nIdn,1031077",
+"z": "RMF24",
+"d": "2026-12-19T20:05:00+00:00"
+},
+{
+"t": "Rosja atakowała Ukrainę. RCB ostrzegało mieszkańców wschodnich województw",
+"l": "https://wiadomosci.onet.pl/kraj/rosja-atakuje-ukraine-rcb-ostrzega-mieszkancow-wschodnich-wojewodztw/shg0vsd",
+"z": "Onet",
+"d": "2026-12-19T19:48:35+00:00"
+},
 {
 "t": "Ostra wymiana zdań między Kancelarią Prezydenta RP a rządem. „Tchórzliwe przerzucanie win”",
 "l": "https://www.rmf24.pl/fakty/polska/news-ostra-wymiana-zdan-miedzy-kancelaria-prezydenta-rp-a-rzadem-,nIdn,1031083",
@@ -50,12 +68,6 @@
 "d": "2026-12-19T15:42:56+00:00"
 },
 {
-"t": "RCB: Atak powietrzny na Ukrainę zakończony. Nie ma zagrożenia dla Polski",
-"l": "https://www.rmf24.pl/fakty/polska/news-rcb-atak-powietrzny-na-ukraine-zakonczony-nie-ma-zagrozenia-,nIdn,1031077",
-"z": "RMF24",
-"d": "2026-12-19T15:40:00+00:00"
-},
-{
 "t": "Rosja atakowała Ukrainę. RCB wysłało alerty do mieszkańców dwóch województw",
 "l": "https://wiadomosci.onet.pl/kraj/rosja-atakuje-ukraine-rcb-wyslalo-alerty-do-mieszkancow-dwoch-wojewodztw/ddd2j7c",
 "z": "Onet",
@@ -98,8 +110,8 @@
 "d": "2026-12-19T12:43:00+00:00"
 },
 {
-"t": "Jest nowe ostrzeżenie IMGW. Chodzi o północ Polski",
-"l": "https://www.rmf24.pl/fakty/polska/news-jest-nowe-ostrzezenie-imgw-chodzi-o-polnoc-polski,nIdn,1031058",
+"t": "IMGW wydał ostrzeżenia przed silnym wiatrem i gęstą mgłą. Alert RCB dla południowej Polski",
+"l": "https://www.rmf24.pl/fakty/polska/news-imgw-wydal-ostrzezenia-przed-silnym-wiatrem-i-gesta-mgla-ale,nIdn,1031058",
 "z": "RMF24",
 "d": "2026-12-19T12:27:00+00:00"
 },
@@ -128,25 +140,43 @@
 "d": "2026-12-19T11:33:45+00:00"
 },
 {
-"t": "Nawrocki: Za ułaskawienie nikt nie jest w stanie zapłacić",
-"l": "https://www.rmf24.pl/fakty/polska/news-nawrocki-za-ulaskawienie-nikt-nie-jest-w-stanie-zaplacic,nIdn,1031053",
-"z": "RMF24",
-"d": "2026-12-19T11:33:00+00:00"
-},
-{
 "t": "Andrzej Duda zabrał głos po publikacji Onetu. \"Bardzo trudne i przykre sprawy\"",
 "l": "https://wiadomosci.onet.pl/kraj/andrzej-duda-zabral-glos-po-tekscie-onetu-bardzo-trudne-i-przykre-sprawy/f8j1ddg",
 "z": "Onet",
 "d": "2026-12-19T10:43:59+00:00"
-},
-{
-"t": "Karol Nawrocki zabrał głos po publikacji Onetu. \"Za ułaskawienia nikt nie jest w stanie zapłacić\"",
-"l": "https://wiadomosci.onet.pl/kraj/karol-nawrocki-zabral-glos-po-publikacji-onetu-za-ulaskawienia-nikt-nie-jest-w-stanie/j81f5ze",
-"z": "Onet",
-"d": "2026-12-19T10:15:58+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Ukraińcy uderzyli w ważny punkt dla Rosjan. \"Będzie latać mniej dronów\"",
+"l": "https://wiadomosci.onet.pl/swiat/ukraincy-uderzyli-w-rosyjskich-dowodcow-bedzie-latac-mniej-dronow/gye8rgm",
+"z": "Onet",
+"d": "2026-12-19T21:44:05+00:00"
+},
+{
+"t": "Ataki Rosji na Zaporoże trwają już całą dobę. Władze informują o kolejnych ofiarach",
+"l": "https://wiadomosci.onet.pl/swiat/zaporoze-pozostaje-pod-ostrzalem-zginely-kolejne-trzy-osoby/sl9lyd2",
+"z": "Onet",
+"d": "2026-12-19T20:45:26+00:00"
+},
+{
+"t": "Płoną flagi Unii Europejskiej. Francja znów protestuje, tysiące osób na ulicach",
+"l": "https://www.rmf24.pl/fakty/swiat/news-plona-flagi-unii-europejskiej-francja-znow-protestuje-tysiac,nIdn,1031088",
+"z": "RMF24",
+"d": "2026-12-19T20:31:00+00:00"
+},
+{
+"t": "Potężne eksplozje pod Belgradem. USA wskazują na rosyjski wywiad wojskowy",
+"l": "https://www.rmf24.pl/fakty/swiat/news-potezne-eksplozje-pod-belgradem-usa-wskazuja-na-rosyjski-wyw,nIdn,1031087",
+"z": "RMF24",
+"d": "2026-12-19T20:20:00+00:00"
+},
+{
+"t": "Donald Trump miał nie być świadomy politycznych konsekwencji swojego weta",
+"l": "https://wiadomosci.onet.pl/swiat/donald-trump-mial-nie-byc-swiadomy-politycznych-konsekwencji-swojego-weta/9djl5ys",
+"z": "Onet",
+"d": "2026-12-19T20:00:32+00:00"
+},
 {
 "t": "Iskrzy w cieśninie Ormuz. Cztery tankowce stanęły w ogniu",
 "l": "https://wiadomosci.onet.pl/swiat/iskrzy-w-ciesninie-ormuz-cztery-tankowce-stanely-w-ogniu/9zg12lz",
@@ -260,36 +290,6 @@
 "l": "https://wiadomosci.onet.pl/swiat/swieta-za-kratami-kolacja-z-gwiazdka-michelin-wilno-nie-gra-wedlug-schematu/wexd8m9",
 "z": "Onet",
 "d": "2026-12-19T12:06:36+00:00"
-},
-{
-"t": "Rosjanie sfrustrowani sytuacją w kraju. \"Nie ma już w ogóle nadziei\"",
-"l": "https://wiadomosci.onet.pl/swiat/wstrzas-w-rosyjskiej-mieszkaniowce-rosjanie-sfrustrowani-nie-ma-juz-nadziei/2et911h",
-"z": "Onet",
-"d": "2026-12-19T11:55:56+00:00"
-},
-{
-"t": "Kluczowy zakład koncernu lotniczo-obronnego w ogniu",
-"l": "https://www.rmf24.pl/fakty/swiat/news-kluczowy-zaklad-koncernu-lotniczo-obronnego-w-ogniu,nIdn,1031049",
-"z": "RMF24",
-"d": "2026-12-19T10:43:00+00:00"
-},
-{
-"t": "Napięcie w okolicy Królewca. Putin zwiększa obecność wojskową przy granicy z NATO. \"Coś planuje w krajach bałtyckich\"",
-"l": "https://wiadomosci.onet.pl/swiat/niebezpieczne-ruchy-putina-w-krolewcu-mamy-mniej-czasu-niz-nam-sie-wydaje/fv9glnn",
-"z": "Onet",
-"d": "2026-12-19T10:15:21+00:00"
-},
-{
-"t": "Rosnące napięcie na linii Zełenski - Trump. Europejscy dyplomaci ostrzegają",
-"l": "https://www.rmf24.pl/fakty/swiat/news-rosnace-napiecie-na-linii-zelenski-trump-europejscy-dyplomac,nIdn,1031046",
-"z": "RMF24",
-"d": "2026-12-19T10:15:00+00:00"
-},
-{
-"t": "Groźny incydent na Litwie. Balony uderzyły w samolot pasażerski",
-"l": "https://wiadomosci.onet.pl/swiat/grozny-incydent-na-litwie-balony-uderzyly-w-samolot-pasazerski/9gbrn80",
-"z": "Onet",
-"d": "2026-12-19T09:34:59+00:00"
 }
 ],
 "religia": [
@@ -446,6 +446,18 @@
 ],
 "rolnicze": [
 {
+"t": "Ślady zwierzyny w pszenicy ozimej. Kiedy można mówić o szkodzie łowieckiej?",
+"l": "https://www.agrofakt.pl/szkody-lowieckie-w-oziminach-zima/",
+"z": "Agrofakt",
+"d": "2026-12-19T21:48:48+00:00"
+},
+{
+"t": "Pracuje w Warszawie, a w wolne wraca do krów. Bywa, że wstaje o 3 rano",
+"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-w-polsce/pracuje-w-warszawie-a-w-wolne-wraca-do-krow-bywa-ze-wstaje-o-3-rano-2697668",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-19T20:19:00+00:00"
+},
+{
 "t": "Pszenica ozima żółknie w grudniu. Na polu jest 5°C, a stan liści daje do myślenia",
 "l": "https://www.agrofakt.pl/pszenica-ozima-w-grudniu-zolkniecie-lisci/",
 "z": "Agrofakt",
@@ -554,12 +566,6 @@
 "d": "2026-12-19T09:00:00+00:00"
 },
 {
-"t": "Bóle pleców, drętwienie rąk i zawroty głowy wiązali z pracą na Ursusie C-45. Dolegliwości zgłaszało 37 z 46 obserwowanych traktorzystów",
-"l": "https://www.tygodnik-rolniczy.pl/maszyny-rolnicze/ciagniki-rolnicze/bole-plecow-dretwienie-rak-i-zawroty-glowy-wiazali-z-praca-na-ursusie-c-45-dolegliwosci-zglaszalo-37-z-46-obserwowanych-traktorzystow-2697655",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-19T08:01:00+00:00"
-},
-{
 "t": "Gruźlica bydła wciąż groźna. Choroba nie zniknęła, a hodowcy nie powinni tracić czujności",
 "l": "https://www.agropolska.pl/hodowla/bydlo/gruzlica-bydla/",
 "z": "agroPolska",
@@ -588,12 +594,6 @@
 "l": "https://www.agrofakt.pl/pszenica-podrozala-ale-nawozy-jeszcze-bardziej-ile-ziarna-trzeba-sprzedac-na-tone-saletry/",
 "z": "Agrofakt",
 "d": "2026-12-18T13:14:32+00:00"
-},
-{
-"t": "Ceny drobiu w ubojniach. Indyki coraz tańsze, brojlery z niewielkim odbiciem",
-"l": "https://www.agropolska.pl/hodowla/drob/ceny-drobiu-w-ubojniach/",
-"z": "agroPolska",
-"d": "2026-12-18T13:00:00+00:00"
 }
 ]
 }
