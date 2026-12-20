@@ -1,6 +1,12 @@
 {
-"zaktualizowano": "2026-12-19T22:53:38+00:00",
+"zaktualizowano": "2026-12-20T01:45:22+00:00",
 "polska": [
+{
+"t": "800 12 12 12. Ten numer jest bezcenny dla dzieci i młodzieży",
+"l": "https://wiadomosci.onet.pl/kraj/800-12-12-12-ten-numer-jest-bezcenny-dla-dzieci-i-mlodziezy/lyychtw",
+"z": "Onet",
+"d": "2026-12-20T01:10:17+00:00"
+},
 {
 "t": "Zbigniew Hołdys odczytał SMS-a do Jerzego Owsiaka. „To okropne”",
 "l": "https://www.rmf24.pl/fakty/polska/news-zbigniew-holdys-odczytal-sms-a-do-jerzego-owsiaka-to-okropne,nIdn,1031089",
@@ -138,15 +144,21 @@
 "l": "https://wiadomosci.onet.pl/kraj/szymon-holownia-pojawil-sie-na-radzie-psl-zapowiedzial-umowe-o-scislej-wspolpracy/7nw14t5",
 "z": "Onet",
 "d": "2026-12-19T11:33:45+00:00"
-},
-{
-"t": "Andrzej Duda zabrał głos po publikacji Onetu. \"Bardzo trudne i przykre sprawy\"",
-"l": "https://wiadomosci.onet.pl/kraj/andrzej-duda-zabral-glos-po-tekscie-onetu-bardzo-trudne-i-przykre-sprawy/f8j1ddg",
-"z": "Onet",
-"d": "2026-12-19T10:43:59+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Akty sabotażu w Polsce. Minister Siemoniak zdradza szczegóły operacji",
+"l": "https://wiadomosci.onet.pl/swiat/akty-sabotazu-w-polsce-minister-siemoniak-zdradza-szczegoly-operacji/mvqzq8c",
+"z": "Onet",
+"d": "2026-12-20T00:05:22+00:00"
+},
+{
+"t": "Rosyjska propaganda oskarża Polskę. \"Ryzyko prowokacji na granicach\"",
+"l": "https://wiadomosci.onet.pl/swiat/rosyjska-propaganda-oskarza-polske-ryzyko-prowokacji-na-granicach/cev6yw5",
+"z": "Onet",
+"d": "2026-12-19T23:03:21+00:00"
+},
 {
 "t": "Ukraińcy uderzyli w ważny punkt dla Rosjan. \"Będzie latać mniej dronów\"",
 "l": "https://wiadomosci.onet.pl/swiat/ukraincy-uderzyli-w-rosyjskich-dowodcow-bedzie-latac-mniej-dronow/gye8rgm",
@@ -268,12 +280,6 @@
 "d": "2026-12-19T13:44:00+00:00"
 },
 {
-"t": "Nowe informacje o zamachowcy z Kijowa. Pojawił się polski wątek",
-"l": "https://wiadomosci.onet.pl/swiat/nowe-informacje-o-zamachowcy-z-kijowa-pojawil-sie-polski-watek/6bglp1n",
-"z": "Onet",
-"d": "2026-12-19T13:41:16+00:00"
-},
-{
 "t": "Zamach w Kijowie. SBU ujawnia tożsamość i stawia zarzuty sprawcy",
 "l": "https://www.rmf24.pl/fakty/swiat/news-zamach-w-kijowie-sbu-ujawnia-tozsamosc-i-stawia-zarzuty-spra,nIdn,1031063",
 "z": "RMF24",
@@ -284,15 +290,15 @@
 "l": "https://www.rmf24.pl/fakty/swiat/news-najdrozszy-wezel-przesiadkowy-swiata-otwarty-wydrazona-w-ska,nIdn,1031057",
 "z": "RMF24",
 "d": "2026-12-19T12:23:00+00:00"
-},
-{
-"t": "Dawne więzienie, gwiazdka Michelin i czerwony szalik. Wilno pokazuje inne oblicze grudnia",
-"l": "https://wiadomosci.onet.pl/swiat/swieta-za-kratami-kolacja-z-gwiazdka-michelin-wilno-nie-gra-wedlug-schematu/wexd8m9",
-"z": "Onet",
-"d": "2026-12-19T12:06:36+00:00"
 }
 ],
 "religia": [
+{
+"t": "Wieczór kolęd z bohaterami z Krakowa. Jakub Kulik i Artur Morański otrzymali olbrzymie owacje",
+"l": "https://stacja7.pl/z-kraju/wieczor-koled-z-bohaterami-z-krakowa-jakub-kulik-i-artur-moranski-otrzymali-olbrzymie-owacje/",
+"z": "Stacja7",
+"d": "2026-12-19T23:18:03+00:00"
+},
 {
 "t": "Pakistan: kryzys żywnościowy dotyka blisko 15 mln ludzi",
 "l": "https://www.vaticannews.va/pl/swiat/news/2026-12/pakistan-kryzys-zywnosciowy-dotyka-blisko-15-mln-ludzi.html",
@@ -436,12 +442,6 @@
 "l": "https://archidiecezjalubelska.pl/blog/stypendia-fundacji-dzielo-nowego-tysiaclecia-nabor-wnioskow-2027/",
 "z": "Archidiecezja Lubelska",
 "d": "2026-12-17T20:04:00+00:00"
-},
-{
-"t": "Puste miejsce przy stole – więcej niż wigilijna tradycja",
-"l": "https://archidiecezjalubelska.pl/blog/puste-miejsce-przy-stole-wiecej-niz-wigilijna-tradycja/",
-"z": "Archidiecezja Lubelska",
-"d": "2026-12-17T18:02:00+00:00"
 }
 ],
 "rolnicze": [
