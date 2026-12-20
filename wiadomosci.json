@@ -1,6 +1,24 @@
 {
-"zaktualizowano": "2026-12-20T18:44:20+00:00",
+"zaktualizowano": "2026-12-20T22:12:55+00:00",
 "polska": [
+{
+"t": "MON nie otrzymał notatki ze spotkania Nawrocki-Trump. W poniedziałek rozmowa z szefem BBN",
+"l": "https://www.rmf24.pl/fakty/polityka/news-mon-nie-otrzymal-notatki-ze-spotkania-nawrocki-trump-w-ponie,nIdn,1031161",
+"z": "RMF24",
+"d": "2026-12-20T20:09:00+00:00"
+},
+{
+"t": "\"Mam jedną radę dla pana prezydenta\". Radosław Sikorski o Karolu Nawrockim na G20",
+"l": "https://wiadomosci.onet.pl/kraj/radoslaw-sikorski-ocenil-karola-nawrockiego-na-g20-mam-jedna-rade-dla-prezydenta/6fhg9gf",
+"z": "Onet",
+"d": "2026-12-20T19:48:10+00:00"
+},
+{
+"t": "Tusk, Żurek, Bodnar i Kierwiński na „czarnej liście”. „W trzy miesiące będzie po wszystkim”",
+"l": "https://www.rmf24.pl/fakty/polityka/news-tusk-zurek-bodnar-i-kierwinski-na-czarnej-liscie-w-trzy-mies,nIdn,1031159",
+"z": "RMF24",
+"d": "2026-12-20T19:26:00+00:00"
+},
 {
 "t": "Sprawdziliśmy, jak się mieszka przy granicy Polski z Rosją. \"Nagle zniknęli\"",
 "l": "https://wiadomosci.onet.pl/kraj/ostatnia-plaza-w-schengen-tak-sie-mieszka-tuz-przy-granicy-z-rosja/z49chy0",
@@ -116,12 +134,6 @@
 "d": "2026-12-20T12:26:00+00:00"
 },
 {
-"t": "Co dalej z Fort Trump? Na to pytanie odpowie wiceszef MON",
-"l": "https://www.rmf24.pl/rozmowy/poranna-rozmowa/news-co-dalej-z-fort-trump-na-to-pytanie-odpowie-wiceszef-mon,nIdn,1031122",
-"z": "RMF24",
-"d": "2026-12-20T11:51:00+00:00"
-},
-{
 "t": "Co z księgą wejść do Pałacu? Kancelaria Prezydenta stawia warunek",
 "l": "https://wiadomosci.onet.pl/kraj/co-z-ksiega-wejsc-do-palacu-kancelaria-prezydenta-stawia-warunek/kcsws7e",
 "z": "Onet",
@@ -132,21 +144,75 @@
 "l": "https://wiadomosci.onet.pl/kraj/polska-potepia-ataki-rosji-na-statki-na-morzu-czarnym-zagrazaja-zyciu-cywilow/d4qgtht",
 "z": "Onet",
 "d": "2026-12-20T11:31:40+00:00"
-},
-{
-"t": "Nie żyje nauczycielka z Dolnego Śląska. \"Zdarzenie o charakterze kryminalnym”",
-"l": "https://www.rmf24.pl/regiony/wroclaw/news-nie-zyje-nauczycielka-z-dolnego-slaska-zdarzenie-o-charakter,nIdn,1031116",
-"z": "RMF24",
-"d": "2026-12-20T11:19:00+00:00"
-},
-{
-"t": "Spięcie w studiu o rezygnację Jerzego Owsiaka. \"Uruchomiliście całą waszą szczujnię\"",
-"l": "https://wiadomosci.onet.pl/kraj/spiecie-w-studiu-o-rezygnacje-jerzego-owsiaka-uruchomiliscie-cala-szczujnie/z6zm8lq",
-"z": "Onet",
-"d": "2026-12-20T11:15:27+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Najpotężniejsza rakieta nie może lecieć w kosmos. SpaceX zmienia plany",
+"l": "https://wiadomosci.onet.pl/swiat/najpotezniejsza-rakieta-nie-moze-leciec-w-kosmos-spacex-zmienia-plany/86nvlj5",
+"z": "Onet",
+"d": "2026-12-20T22:03:05+00:00"
+},
+{
+"t": "Nastolatkowie planowali zamach terrorystyczny we Francji. Chcieli użyć m.in. rycyny",
+"l": "https://www.rmf24.pl/fakty/swiat/news-nastolatkowie-planowali-zamach-terrorystyczny-we-francji-chc,nIdn,1031165",
+"z": "RMF24",
+"d": "2026-12-20T21:46:00+00:00"
+},
+{
+"t": "Nowy premier Izraela jedzie do Donalda Trumpa. Chce konkretów",
+"l": "https://www.rmf24.pl/fakty/swiat/news-nowy-premier-izraela-jedzie-do-donalda-trumpa-chce-konkretow,nIdn,1031166",
+"z": "RMF24",
+"d": "2026-12-20T21:19:00+00:00"
+},
+{
+"t": "Norwegowie reagują na agresywne loty Rosjan. Wprowadzają specjalne procedury",
+"l": "https://wiadomosci.onet.pl/swiat/agresywne-loty-rosjan-nad-morzem-barentsa-norwegowie-reaguja/qw521rl",
+"z": "Onet",
+"d": "2026-12-20T21:06:37+00:00"
+},
+{
+"t": "Potężny kłopot Wołodymyra Zełenskiego. Kolejni kandydaci odmawiają",
+"l": "https://wiadomosci.onet.pl/swiat/wolodymyr-zelenski-szuka-ambasadora-w-usa-kolejni-kandydaci-odmawiaja/1vhxg23",
+"z": "Onet",
+"d": "2026-12-20T20:57:37+00:00"
+},
+{
+"t": "Rosjanie nisko latają. Norwegowie zaostrzają procedury na platformach wiertniczych",
+"l": "https://www.rmf24.pl/fakty/swiat/news-rosjanie-nisko-lataja-norwegowie-zaostrzaja-procedury-na-pla,nIdn,1031164",
+"z": "RMF24",
+"d": "2026-12-20T20:54:00+00:00"
+},
+{
+"t": "Czym była Gwiazda Betlejemska? Nie mogła być naturalnym obiektem na niebie",
+"l": "https://www.rmf24.pl/fakty/swiat/news-czym-byla-gwiazda-betlejemska-nie-mogla-byc-naturalnym-obiek,nIdn,1031162",
+"z": "RMF24",
+"d": "2026-12-20T20:31:00+00:00"
+},
+{
+"t": "Rosja mówi o ataku na Moskwę przerobionymi pociskami. Jej wersja budzi poważne wątpliwości",
+"l": "https://wiadomosci.onet.pl/swiat/ukraina-miala-zaatakowac-moskwe-przerobionymi-pociskami-s-200/rf7t80r",
+"z": "Onet",
+"d": "2026-12-20T20:16:36+00:00"
+},
+{
+"t": "Mieszkańcy mają zostać w domach. Obława na niedźwiedzia polarnego na Islandii",
+"l": "https://www.rmf24.pl/fakty/swiat/news-mieszkancy-maja-zostac-w-domach-oblawa-na-niedzwiedzia-polar,nIdn,1031160",
+"z": "RMF24",
+"d": "2026-12-20T19:48:00+00:00"
+},
+{
+"t": "Oszuści na rynku nieruchomości. \"Blokują\" mieszkanie i zmuszają właścicieli do ostrego zejścia z ceny. Siedem porad, jak się przed tym chronić",
+"l": "https://wiadomosci.onet.pl/swiat/oszusci-blokuja-mieszkania-ekspert-siedem-rad-jak-nie-dac-sie-oszukac/442kbbw",
+"z": "Onet",
+"d": "2026-12-20T19:10:00+00:00"
+},
+{
+"t": "Polska może na tym skorzystać. Ważna ustawa w USA zablokowana",
+"l": "https://wiadomosci.onet.pl/swiat/kluczowa-ustawa-w-usa-utknela-polska-czeka-na-ruch-w-styczniu/bwkqm4z",
+"z": "Onet",
+"d": "2026-12-20T18:37:36+00:00"
+},
 {
 "t": "Władimir Putin ostrzegł Donalda Trumpa przed G20. \"Sytuacja stanie się niewygodna\"",
 "l": "https://wiadomosci.onet.pl/swiat/wladimir-putin-ostrzegl-donalda-trumpa-przed-g20-dmitrij-pieskow-ujawnia/bdv11x5",
@@ -220,79 +286,19 @@
 "d": "2026-12-20T15:06:59+00:00"
 },
 {
-"t": "Marco Rubio: Rosja i Ukraina nie są jeszcze gotowe na ostateczny pokój",
-"l": "https://wiadomosci.onet.pl/swiat/marco-rubio-rosja-i-ukraina-nie-sa-jeszcze-gotowe-na-ostateczny-pokoj/1me0k0k",
-"z": "Onet",
-"d": "2026-12-20T14:05:39+00:00"
-},
-{
 "t": "GTA 6 zakazane w Iranie. Władze wskazują na przemoc i nagość",
 "l": "https://www.rmf24.pl/fakty/swiat/news-iran-zakazal-sprzedazy-i-dystrybucji-gry-gta-6,nIdn,1031130",
 "z": "RMF24",
 "d": "2026-12-20T13:52:00+00:00"
-},
-{
-"t": "„WSJ”: Europejskie wywiady ograniczyły przekazywanie USA informacji o ukraińskich atakach",
-"l": "https://www.rmf24.pl/fakty/swiat/news-wsj-europejskie-wywiady-ograniczyly-przekazywanie-usa-inform,nIdn,1031128",
-"z": "RMF24",
-"d": "2026-12-20T13:18:00+00:00"
-},
-{
-"t": "\"Skuteczność trafienia wynosi niemal 100 proc.\". Kulisy tajnych operacji Ukraińców. Tak torpedują plany Putina [REPORTAŻ]",
-"l": "https://wiadomosci.onet.pl/swiat/to-oni-daja-rosjanom-popalic-zagladamy-do-tajnej-kwatery-reportaz/5vmykj5",
-"z": "Onet",
-"d": "2026-12-20T13:03:02+00:00"
-},
-{
-"t": "Leon XIV z nadzieją przyjął zapowiedź rozejmu Rosji i Ukrainy. \"Modlę się o trwały pokój\"",
-"l": "https://wiadomosci.onet.pl/swiat/leon-xiv-z-nadzieja-przyjal-zapowiedz-rozejmu-rosji-i-ukrainy-modle-sie-o-trwaly/4nrkh1k",
-"z": "Onet",
-"d": "2026-12-20T12:58:46+00:00"
-},
-{
-"t": "Rosyjski dron uderzył w jadące auto w Ukrainie. Nie żyją dwie osoby",
-"l": "https://wiadomosci.onet.pl/swiat/rosyjski-dron-uderzyl-w-jadace-auto-w-ukrainie-nie-zyja-dwie-osoby/1p5vbz4",
-"z": "Onet",
-"d": "2026-12-20T12:14:02+00:00"
-},
-{
-"t": "Niewiarygodne sceny podczas telewizyjnej relacji. Reporterka okradziona na wizji",
-"l": "https://www.rmf24.pl/fakty/swiat/news-niewiarygodne-sceny-podczas-telewizyjnej-relacji-reporterka-,nIdn,1031118",
-"z": "RMF24",
-"d": "2026-12-20T11:48:00+00:00"
-},
-{
-"t": "\"Piekło na ziemi\". Trump idzie na zwarcie z Kubą. Grozi powtórką scenariusza. \"Wydarzy się coś bardzo gwałtownego\"",
-"l": "https://wiadomosci.onet.pl/swiat/trump-idzie-na-zwarcie-z-kuba-wydarzy-sie-cos-bardzo-gwaltownego/em7zgf8",
-"z": "Onet",
-"d": "2026-12-20T11:20:42+00:00"
-},
-{
-"t": "\"Być może Putin uważa się za człowieka świętego\". W co wierzą Rosjanie",
-"l": "https://wiadomosci.onet.pl/swiat/cerkiew-na-uslugach-kremla-rosyjskiemu-prawoslawiu-nie-przeszkadza-mordowanie-ludzi/lgw3whw",
-"z": "Onet",
-"d": "2026-12-20T11:17:02+00:00"
-},
-{
-"t": "„Syndrom świątecznej choinki”. Eksperci ostrzegają przed popularną dolegliwością",
-"l": "https://www.rmf24.pl/fakty/swiat/news-syndrom-swiatecznej-choinki-eksperci-ostrzegaja-przed-popula,nIdn,1031104",
-"z": "RMF24",
-"d": "2026-12-20T08:49:00+00:00"
-},
-{
-"t": "Nawet 70 łodzi wokół grupy wielorybów. Norwegia chce uregulować popularną atrakcję turystyczną",
-"l": "https://www.rmf24.pl/fakty/swiat/news-nawet-70-lodzi-wokol-grupy-wielorybow-norwegia-chce-uregulow,nIdn,1030926",
-"z": "RMF24",
-"d": "2026-12-20T08:16:00+00:00"
-},
-{
-"t": "Gwałtowne zamieszki w Tel Awiwie. Największa demonstracja od objęcia władzy przez Ajsenkota",
-"l": "https://www.rmf24.pl/fakty/swiat/news-gwaltowne-zamieszki-w-tel-awiwie-najwieksza-demonstracja-od-,nIdn,1031098",
-"z": "RMF24",
-"d": "2026-12-20T07:27:00+00:00"
 }
 ],
 "religia": [
+{
+"t": "Sercanie reagują na słowa ministra Żurka o ks. Olszewskim. „Poniżające i znieważające”",
+"l": "https://stacja7.pl/z-kraju/sercanie-reaguja-na-slowa-ministra-zurka-o-ks-olszewskim-ponizajace-i-zniewazajace/",
+"z": "Stacja7",
+"d": "2026-12-20T19:29:04+00:00"
+},
 {
 "t": "Leon XIV do dzieci – dzielcie się radością Bożego Narodzenia",
 "l": "https://www.vaticannews.va/pl/papiez/news/2026-12/papiez-do-dzieci-w-rzymskiej-parafii-o-radosci.html",
@@ -436,15 +442,33 @@
 "l": "https://stacja7.pl/z-kraju/zamach-w-krakowie-wiemy-kim-jest-mezczyzna-ktory-uratowal-mlodego-brytyjczyka/",
 "z": "Stacja7",
 "d": "2026-12-18T10:07:28+00:00"
-},
-{
-"t": "Stypendia fundacji Dzieło Nowego Tysiąclecia – nabór wniosków 2027",
-"l": "https://archidiecezjalubelska.pl/blog/stypendia-fundacji-dzielo-nowego-tysiaclecia-nabor-wnioskow-2027/",
-"z": "Archidiecezja Lubelska",
-"d": "2026-12-17T20:04:00+00:00"
 }
 ],
 "rolnicze": [
+{
+"t": "23 rolników, nawet sześć ciężarówek pieczarek dziennie. To, za co kiedyś płacili innym, dziś sprzedają konkurencji",
+"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-w-polsce/23-rolnikow-nawet-szesc-ciezarowek-pieczarek-dziennie-to-za-co-kiedys-placili-innym-dzis-sprzedaja-konkurencji-2697699",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-20T20:36:00+00:00"
+},
+{
+"t": "KOWR spłacił 2,24 mln zł długu gospodarstwa. Kto może skorzystać z oddłużenia?",
+"l": "https://www.agrofakt.pl/kowr-splacil-224-mln-zl-dlugu-gospodarstwa-kto-moze-skorzystac-z-oddluzenia/",
+"z": "Agrofakt",
+"d": "2026-12-20T19:51:59+00:00"
+},
+{
+"t": "Błędy w zasuszeniu krów mogą kosztować hodowcę tysiące złotych",
+"l": "https://www.agrofakt.pl/zasuszenie-krow-bledy/",
+"z": "Agrofakt",
+"d": "2026-12-20T19:30:47+00:00"
+},
+{
+"t": "Nawozy nawet o 61 proc. droższe niż na początku roku. Ile rolnicy zapłacą przed sezonem 2027?",
+"l": "https://www.agrofakt.pl/ceny-nawozow-2026-podsumowanie-roku/",
+"z": "Agrofakt",
+"d": "2026-12-20T19:03:39+00:00"
+},
 {
 "t": "Polskie orzechy włoskie na święta. Ile kosztują i co zrobić z jednego kilograma?",
 "l": "https://www.agrofakt.pl/orzechy-wloskie-luskane-ceny-swieta-przepisy/",
@@ -542,12 +566,6 @@
 "d": "2026-12-20T10:47:00+00:00"
 },
 {
-"t": "12 ha ziemi ornej, 100 opasów i dwa lata bez padnięcia. Za ostatnie byki dostał po około 14,4 tys. zł",
-"l": "https://www.tygodnik-rolniczy.pl/zwierzeta/opasy/ma-12-ha-i-100-opasow-za-ostatnie-20-bykow-dostal-blisko-290-tys-zl-ale-sam-takich-cen-by-nie-uzyskal-2697682",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-20T10:08:00+00:00"
-},
-{
 "t": "Chwasty dwuliścienne w pszenicy wiosną. Zagrażają plonom i wiele mówią o glebie",
 "l": "https://www.agrofakt.pl/chwasty-dwuliscienne-w-pszenicy-wiosna-zagrazaja-plonom-i-wiele-mowia-o-glebie/",
 "z": "Agrofakt",
@@ -576,24 +594,6 @@
 "l": "https://www.agrofakt.pl/szkody-lowieckie-w-oziminach-zima/",
 "z": "Agrofakt",
 "d": "2026-12-19T21:48:48+00:00"
-},
-{
-"t": "Pszenica ozima żółknie w grudniu. Na polu jest 5°C, a stan liści daje do myślenia",
-"l": "https://www.agrofakt.pl/pszenica-ozima-w-grudniu-zolkniecie-lisci/",
-"z": "Agrofakt",
-"d": "2026-12-19T19:23:16+00:00"
-},
-{
-"t": "Duńskie stawki ubojowe bez zmian. Danish Crown ogranicza ubój przed świętami",
-"l": "https://www.agropolska.pl/hodowla/trzoda-chlewna/dunskie-stawki-ubojowe/",
-"z": "agroPolska",
-"d": "2026-12-19T15:30:00+00:00"
-},
-{
-"t": "Żywa choinka w 2026 r. kosztuje od 30 do 1 000 zł. A ile na plantacji zarobi rolnik?",
-"l": "https://www.agrofakt.pl/zywa-choinka-w-2026-r-kosztuje-od-30-do-1-000-zl-a-ile-na-plantacji-zarobi-rolnik/",
-"z": "Agrofakt",
-"d": "2026-12-19T14:06:21+00:00"
 }
 ]
 }
