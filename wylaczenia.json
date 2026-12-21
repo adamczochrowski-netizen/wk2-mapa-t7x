@@ -1,5 +1,5 @@
 {
-"zaktualizowano": "2026-12-21T07:49:52+00:00",
+"zaktualizowano": "2026-12-21T17:45:47+00:00",
 "prad": [
 {
 "od": "2026-12-28 07:15:00",
@@ -11,7 +11,7 @@
 "Zamość"
 ],
 "opis": "Zamość: ul. Ludwika Zamenhofa, ul. Solna, ul. Pereca, pl. Jana Jaroszewicza",
-"odwolane": false
+"odwolane": true
 },
 {
 "od": "2026-12-28 09:00:00",
@@ -24,7 +24,7 @@
 "Łapiguz"
 ],
 "opis": "Sitaniec-Kolonia; Łapiguz",
-"odwolane": false
+"odwolane": true
 },
 {
 "od": "2026-12-30 08:00:00",
