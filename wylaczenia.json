@@ -1,5 +1,5 @@
 {
-"zaktualizowano": "2026-12-23T07:44:59+00:00",
+"zaktualizowano": "2026-12-23T15:39:12+00:00",
 "prad": [
 {
 "od": "2026-12-28 07:15:00",
@@ -11,19 +11,6 @@
 "Zamość"
 ],
 "opis": "Zamość: ul. Ludwika Zamenhofa, ul. Solna, ul. Pereca, pl. Jana Jaroszewicza",
-"odwolane": true
-},
-{
-"od": "2026-12-28 09:00:00",
-"do": "2026-12-28 12:00:00",
-"gminy": [
-"Zamość"
-],
-"miejsca": [
-"Sitaniec-Kolonia",
-"Łapiguz"
-],
-"opis": "Sitaniec-Kolonia; Łapiguz",
 "odwolane": true
 },
 {
@@ -48,6 +35,19 @@
 "Nielisz"
 ],
 "opis": "Nielisz",
+"odwolane": false
+},
+{
+"od": "2027-01-04 09:00:00",
+"do": "2027-01-04 12:00:00",
+"gminy": [
+"Zamość"
+],
+"miejsca": [
+"Sitaniec-Kolonia",
+"Łapiguz"
+],
+"opis": "Sitaniec-Kolonia; Łapiguz",
 "odwolane": false
 }
 ],
