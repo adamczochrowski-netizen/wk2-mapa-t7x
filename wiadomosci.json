@@ -1,6 +1,18 @@
 {
-"zaktualizowano": "2026-12-22T20:44:43+00:00",
+"zaktualizowano": "2026-12-23T01:10:47+00:00",
 "polska": [
+{
+"t": "\"Z prezydenta wyszedł konfederata\". Hołownia krytycznie o Nawrockim",
+"l": "https://wiadomosci.onet.pl/kraj/z-prezydenta-wyszedl-konfederata-holownia-krytycznie-o-nawrockim/jbm48yc",
+"z": "Onet",
+"d": "2026-12-23T00:09:28+00:00"
+},
+{
+"t": "„Nie podjął działań”, „Nie miał możliwości pomocy”. Zwrot w sprawie ułaskawień",
+"l": "https://www.rmf24.pl/fakty/polska/news-nie-podjal-dzialan-nie-mial-mozliwosci-pomocy-zwrot-w-sprawi,nIdn,1031483",
+"z": "RMF24",
+"d": "2026-12-22T20:56:00+00:00"
+},
 {
 "t": "Prof. Dudek reaguje na decyzję prezydenta. \"To jest gwałcenie demokracji\"",
 "l": "https://wiadomosci.onet.pl/kraj/prof-dudek-ostro-reaguje-na-decyzje-prezydenta-chodzi-o-jego-weto/hwh3gkn",
@@ -38,7 +50,7 @@
 "d": "2026-12-22T19:05:32+00:00"
 },
 {
-"t": "Krzczonów: Pijany 22-latek potrącił trzy osoby. Nie żyją mężczyzna i dziecko",
+"t": "Krzczonów: Pijany 22-latek potrącił trzy osoby. Nie żyją mężczyzna i jego dzieci",
 "l": "https://www.rmf24.pl/regiony/krakow/news-krzczonow-pijany-22-latek-potracil-trzy-osoby-nie-zyja-mezcz,nIdn,1031469",
 "z": "RMF24",
 "d": "2026-12-22T18:59:00+00:00"
@@ -122,12 +134,6 @@
 "d": "2026-12-22T16:48:00+00:00"
 },
 {
-"t": "10 lat więzienia dla działacza piłkarskiego z Ostrołęki. Otrzymał też zakaz pracy z dziećmi",
-"l": "https://www.rmf24.pl/regiony/warszawa/news-10-lat-wiezienia-dla-dzialacza-pilkarskiego-z-ostroleki-otrz,nIdn,1031445",
-"z": "RMF24",
-"d": "2026-12-22T15:55:00+00:00"
-},
-{
 "t": "Waldemar Żurek o sprawie ułaskawień prezydenckich. \"Współpraca jest trudna\"",
 "l": "https://wiadomosci.onet.pl/kraj/waldemar-zurek-o-sprawie-ulaskawien-prezydenckich-wspolpraca-jest-trudna/5f00p67",
 "z": "Onet",
@@ -138,15 +144,57 @@
 "l": "https://wiadomosci.onet.pl/kraj/trzy-osoby-podejrzanie-w-sprawie-afery-zondacrypto-nowe-informacje/9sl2nzq",
 "z": "Onet",
 "d": "2026-12-22T15:38:09+00:00"
-},
-{
-"t": "Jerzy Owsiak już oficjalnie poza zarządem WOŚP. Ujawnia, co z nowym szefem fundacji",
-"l": "https://wiadomosci.onet.pl/kraj/jerzy-owsiak-juz-oficjalnie-poza-zarzadem-wosp-wyslalem-list/4blv0rr",
-"z": "Onet",
-"d": "2026-12-22T15:18:00+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Trump chwali Eisenkota.\"Wygląda na fajnego człowieka\".",
+"l": "https://wiadomosci.onet.pl/swiat/trump-chwali-eisenkotawyglada-na-fajnego-czlowieka/3zesq6s",
+"z": "Onet",
+"d": "2026-12-22T23:06:41+00:00"
+},
+{
+"t": "Rakiety nad Kijowem. Rosyjskie bombowce poderwane, możliwe są kolejne ataki",
+"l": "https://www.rmf24.pl/fakty/swiat/news-rakiety-nad-kijowem-rosyjskie-bombowce-poderwane-mozliwe-sa-,nIdn,1031487",
+"z": "RMF24",
+"d": "2026-12-22T22:39:00+00:00"
+},
+{
+"t": "Kolejny zastrzyk gotówki dla Ukrainy. 1,6 mld dolarów trafi do Kijowa",
+"l": "https://wiadomosci.onet.pl/swiat/kolejny-zastrzyk-gotowki-dla-ukrainy-16-mld-dolarow-trafi-do-kijowa/b4b577l",
+"z": "Onet",
+"d": "2026-12-22T22:35:22+00:00"
+},
+{
+"t": "Rosjanie poderwali bombowce. Ukraińskie wojsko alarmuje",
+"l": "https://wiadomosci.onet.pl/swiat/rosjanie-poderwali-bombowce-przenoszace-rakiety-ukrainskie-wojsko-alarmuje/rhr9w07",
+"z": "Onet",
+"d": "2026-12-22T21:26:08+00:00"
+},
+{
+"t": "Pierwszy taki lot w historii. SpaceX odzyskał Starshipa i rakietę",
+"l": "https://wiadomosci.onet.pl/swiat/pierwszy-taki-lot-w-historii-spacex-odzyskal-starshipa-i-rakiete/kn03csd",
+"z": "Onet",
+"d": "2026-12-22T21:02:23+00:00"
+},
+{
+"t": "Eksplozje w fabryce Serbii. Nowe informacje. Media w USA piszą o rosyjskich dronach",
+"l": "https://wiadomosci.onet.pl/swiat/media-w-usa-fabryka-amunicji-w-serbii-zostala-zaatakowana-dronami-na-zlecenie-rosji/3vfd51j",
+"z": "Onet",
+"d": "2026-12-22T21:02:08+00:00"
+},
+{
+"t": "Media: Uzbrojone drony mogły zaatakować fabrykę w Serbii na zlecenie Rosji",
+"l": "https://www.rmf24.pl/fakty/swiat/news-media-uzbrojone-drony-mogly-zaatakowac-fabryke-w-serbii-na-z,nIdn,1031485",
+"z": "RMF24",
+"d": "2026-12-22T20:57:00+00:00"
+},
+{
+"t": "Zapytał AI o atak na sędziów. Firma powiadomiła FBI, do akcji wkroczyła policja",
+"l": "https://www.rmf24.pl/fakty/swiat/news-zapytal-ai-o-atak-na-sedziow-firma-powiadomila-fbi-do-akcji-,nIdn,1031484",
+"z": "RMF24",
+"d": "2026-12-22T20:49:00+00:00"
+},
 {
 "t": "Nowy wpis Donalda Trumpa o Grenlandii. \"Zakup za 0 dolarów\"",
 "l": "https://wiadomosci.onet.pl/swiat/nowy-wpis-trumpa-o-grenlandii-zakup-za-0-dolarow/wvpvfky",
@@ -220,28 +268,10 @@
 "d": "2026-12-22T16:20:00+00:00"
 },
 {
-"t": "Za chwilę spotkanie Trumpa z Ajzenkotem. Tymczasem Netanjahu wzywa do uderzenia na Iran",
-"l": "https://www.rmf24.pl/fakty/swiat/news-za-chwile-spotkanie-trumpa-z-ajzenkotem-tymczasem-netanjahu-,nIdn,1031446",
-"z": "RMF24",
-"d": "2026-12-22T15:56:00+00:00"
-},
-{
 "t": "Putin wpada w coraz większą paranoję. Każe maskować bazy wojskowe na mapach",
 "l": "https://wiadomosci.onet.pl/swiat/putin-wpada-w-coraz-wieksza-paranoje-kaze-maskowac-bazy-wojskowe-na-mapach/v5x73vv",
 "z": "Onet",
 "d": "2026-12-22T15:11:41+00:00"
-},
-{
-"t": "Znaleźli diament w siedem minut. Szczęśliwy postój rodziny z Minnesoty",
-"l": "https://www.rmf24.pl/fakty/swiat/news-znalezli-diament-w-siedem-minut-szczesliwy-postoj-rodziny-z-,nIdn,1031438",
-"z": "RMF24",
-"d": "2026-12-22T15:01:00+00:00"
-},
-{
-"t": "Dymisja na szczycie w Ukrainie. Parlament odwołał szefa banku centralnego",
-"l": "https://www.rmf24.pl/fakty/swiat/news-dymisja-na-szczycie-w-ukrainie-parlament-odwolal-szefa-banku,nIdn,1031434",
-"z": "RMF24",
-"d": "2026-12-22T14:53:00+00:00"
 },
 {
 "t": "\"Najbardziej znaczące dokonanie Trumpa\". Te zmiany ugruntują jego wpływ na dekady",
@@ -260,39 +290,21 @@
 "l": "https://wiadomosci.onet.pl/swiat/republikanie-maja-problem-z-vanceem-rubio-ma-byc-dla-nich-politycznym-ozempikiem/zgsddkf",
 "z": "Onet",
 "d": "2026-12-22T13:16:34+00:00"
-},
-{
-"t": "\"Wszystko jest trudne\". Przemilczana wojna wyniszcza Sudan. \"Przyszli i mnie maltretowali\"",
-"l": "https://wiadomosci.onet.pl/swiat/wojna-wyniszcza-zapomniany-afrykanski-kraj-tutaj-nie-ma-bezpieczenstwa/vjn48bx",
-"z": "Onet",
-"d": "2026-12-22T12:35:19+00:00"
-},
-{
-"t": "Zmiany w ambasadzie Ukrainy w Polsce. Zełenski podjął decyzję. Nieoficjalne doniesienia mediów",
-"l": "https://wiadomosci.onet.pl/swiat/zmiany-w-ambasadzie-ukrainy-w-polsce-zelenski-podjal-decyzje-nieoficjalne-doniesienia/ekpb6et",
-"z": "Onet",
-"d": "2026-12-22T11:34:57+00:00"
-},
-{
-"t": "Ukraiński atak na lądową trasę z Rosji na Krym. Władze wstrzmują ruch",
-"l": "https://wiadomosci.onet.pl/swiat/drony-zaatakowaly-most-w-heniczesku-ukraina-uderza-w-trasy-na-krym/nv34rec",
-"z": "Onet",
-"d": "2026-12-22T11:26:06+00:00"
-},
-{
-"t": "Afera szpiegowska w Wielkiej Brytanii. Podejrzani uciekli odrzutowcem do Pekinu. Sensacyjne doniesienia [ŚLEDZTWO]",
-"l": "https://wiadomosci.onet.pl/swiat/afera-szpiegowska-w-wielkiej-brytanii-podejrzani-uciekli-odrzutowcem-do-pekinu/nd384l6",
-"z": "Onet",
-"d": "2026-12-22T11:11:52+00:00"
-},
-{
-"t": "Czy jesteśmy gotowi na świat bez pracy? Jeśli optymiści mają rację, czeka nas prawdziwa rewolucja",
-"l": "https://wiadomosci.onet.pl/swiat/czy-jestesmy-gotowi-na-swiat-bez-pracy-jesli-optymisci-maja-racje-czeka-nas-prawdziwa/8qylnp5",
-"z": "Onet",
-"d": "2026-12-22T10:46:45+00:00"
 }
 ],
 "religia": [
+{
+"t": "10. Wigilia Miłosierdzia Caritas Archidiecezji Lubelskiej 23-24.12.2026",
+"l": "https://archidiecezjalubelska.pl/blog/10-wigilia-milosierdzia-caritas-archidiecezji-lubelskiej-23-24-12-2026/",
+"z": "Archidiecezja Lubelska",
+"d": "2026-12-22T21:03:00+00:00"
+},
+{
+"t": "Bożonarodzeniowe spotkania w domu Metropolity Lubelskiego 2026",
+"l": "https://archidiecezjalubelska.pl/blog/bozonarodzeniowe-spotkania-w-domu-metropolity-lubelskiego-2026/",
+"z": "Archidiecezja Lubelska",
+"d": "2026-12-22T20:02:00+00:00"
+},
 {
 "t": "Tysiąc aniołków dla Watykanu: podziękowanie z Ukrainy",
 "l": "https://www.vaticannews.va/pl/swiat/news/2026-12/tysiac-aniolkow-dla-watykan-podziekowanie-ukraina-wojna-pokoj.html",
@@ -430,18 +442,6 @@
 "l": "https://archidiecezjalubelska.pl/blog/pierwsi-kandydaci-do-diakonatu-stalego-wyrazili-wole-przyjecia-swiecen/",
 "z": "Archidiecezja Lubelska",
 "d": "2026-12-21T13:04:00+00:00"
-},
-{
-"t": "„Wśród nocnej ciszy”. Znakomity serial. Po co jednak twórcy podkręcili wątek religijny?",
-"l": "https://stacja7.pl/felietony/wsrod-nocnej-ciszy-znakomity-serial-po-co-jednak-tworcy-podkrecili-watek-religijny/",
-"z": "Stacja7",
-"d": "2026-12-21T12:50:55+00:00"
-},
-{
-"t": "Bp Ważny ostro o słowach ministra Żurka: „Obraźliwe skróty myślowe i etykiety nigdy nie budują autorytetu”",
-"l": "https://stacja7.pl/z-kraju/bp-wazny-ostro-o-slowach-ministra-zurka-obrazliwe-skroty-myslowe-i-etykiety-nigdy-nie-buduja-autorytetu/",
-"z": "Stacja7",
-"d": "2026-12-21T11:15:44+00:00"
 }
 ],
 "rolnicze": [
