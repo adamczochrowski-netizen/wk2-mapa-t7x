@@ -1,6 +1,48 @@
 {
-"zaktualizowano": "2026-12-24T16:16:21+00:00",
+"zaktualizowano": "2026-12-24T21:24:26+00:00",
 "polska": [
+{
+"t": "Cyberatak na Urząd Miasta Krakowa. Część ważnych dla mieszkańców usług nie działa",
+"l": "https://www.rmf24.pl/regiony/krakow/news-cyberatak-na-urzad-miasta-krakowa-czesc-waznych-dla-mieszkan,nIdn,1031674",
+"z": "RMF24",
+"d": "2026-12-24T20:30:00+00:00"
+},
+{
+"t": "Wigilia na służbie. Strażacy, żołnierze i marynarze spędzają święta z dala od rodzin",
+"l": "https://wiadomosci.onet.pl/kraj/marynarze-i-zolnierze-spedzaja-wigilie-na-sluzbie-tak-wyglada-ich-swiateczny-dyzur/hzwerf6",
+"z": "Onet",
+"d": "2026-12-24T20:01:24+00:00"
+},
+{
+"t": "Eksplozja i pożar w bloku w Szczecinie. Ewakuowano mieszkańców",
+"l": "https://www.rmf24.pl/regiony/szczecin/news-eksplozja-i-pozar-w-bloku-w-szczecinie-ewakuowano-mieszkanco,nIdn,1031672",
+"z": "RMF24",
+"d": "2026-12-24T19:33:00+00:00"
+},
+{
+"t": "Masz 60, 70 lub 80 lat i dorosłe dzieci? Wciąż należy ci się Karta Dużej Rodziny i zniżki",
+"l": "https://www.rmf24.pl/fakty/polska/news-masz-60-70-lub-80-lat-i-dorosle-dzieci-wciaz-nalezy-ci-sie-k,nIdn,1031259",
+"z": "RMF24",
+"d": "2026-12-24T19:04:00+00:00"
+},
+{
+"t": "Po 233 latach znów stanie się miastem. Historyczna zmiana w Wielkopolsce",
+"l": "https://www.rmf24.pl/regiony/poznan/news-po-233-latach-znow-stanie-sie-miastem-historyczna-zmiana-w-w,nIdn,1031317",
+"z": "RMF24",
+"d": "2026-12-24T18:21:00+00:00"
+},
+{
+"t": "Covid-19 znów przyspiesza na Lubelszczyźnie. Wojewoda zwołał sztab kryzysowy",
+"l": "https://www.rmf24.pl/regiony/lublin/news-covid-19-znow-przyspiesza-na-lubelszczyznie-wojewoda-zwolal-,nIdn,1031664",
+"z": "RMF24",
+"d": "2026-12-24T17:22:00+00:00"
+},
+{
+"t": "Wigilia na dawnej polskiej wsi. Zwierzęta otrzymywały kolorowy opłatek",
+"l": "https://wiadomosci.onet.pl/kraj/wigilia-na-dawnej-polskiej-wsi-pod-stolem-umieszczano-siekiere-lub-sierp/ptt662g",
+"z": "Onet",
+"d": "2026-12-24T17:16:08+00:00"
+},
 {
 "t": "Trzy akcje TOPR w Tatrach tuż przed Wigilią. Ratownicy apelują",
 "l": "https://www.rmf24.pl/regiony/zakopane/news-trzy-akcje-topr-w-tatrach-tuz-przed-wigilia-ratownicy-apeluj,nIdn,1031652",
@@ -50,34 +92,10 @@
 "d": "2026-12-24T10:14:33+00:00"
 },
 {
-"t": "Wypadek w Tarnowie. Dwie kobiety potrącone",
-"l": "https://www.rmf24.pl/regiony/krakow/news-wypadek-w-tarnowie-dwie-kobiety-potracone,nIdn,1031633",
-"z": "RMF24",
-"d": "2026-12-24T09:55:00+00:00"
-},
-{
-"t": "Boże Narodzenie 2026. Transmisje mszy, pasterka z papieżem i Urbi et Orbi",
-"l": "https://www.rmf24.pl/fakty/polska/news-boze-narodzenie-2026-transmisje-mszy-pasterka-z-papiezem-i-u,nIdn,1031510",
-"z": "RMF24",
-"d": "2026-12-24T09:37:00+00:00"
-},
-{
-"t": "Pojechali po ryby na święta, wezwano policję. Trzy interwencje w Zakopanem",
-"l": "https://www.rmf24.pl/regiony/zakopane/news-pojechali-po-ryby-na-swieta-wezwano-policje-trzy-interwencje,nIdn,1031632",
-"z": "RMF24",
-"d": "2026-12-24T09:24:00+00:00"
-},
-{
 "t": "Świąteczne życzenia od redakcji Onetu. \"O tych z Was myślimy szczególnie ciepło\"",
 "l": "https://wiadomosci.onet.pl/kraj/boze-narodzenie-2026-zyczenia-swiateczne-od-redakcji-onetu/fp2ke1p",
 "z": "Onet",
 "d": "2026-12-24T08:54:00+00:00"
-},
-{
-"t": "„Intensywne opady śniegu”. Ostrzeżenia IMGW",
-"l": "https://www.rmf24.pl/fakty/pogoda/news-intensywne-opady-sniegu-ostrzezenia-imgw,nIdn,1031629",
-"z": "RMF24",
-"d": "2026-12-24T08:48:00+00:00"
 },
 {
 "t": "Odpoczynku, nadziei, spokoju i wiele więcej. Tego politycy życzą Polakom",
@@ -90,12 +108,6 @@
 "l": "https://wiadomosci.onet.pl/kraj/karol-nawrocki-oglada-kabarety-zwraca-uwage-na-aktora-grajacego-prezydenta/4q9zrjz",
 "z": "Onet",
 "d": "2026-12-24T08:19:45+00:00"
-},
-{
-"t": "Płoną hałdy elektrośmieci, „dym ścieli się nisko”. Pilny apel do mieszkańców Wschowy",
-"l": "https://www.rmf24.pl/regiony/news-plona-haldy-elektrosmieci-dym-scieli-sie-nisko-pilny-apel-do,nIdn,1031626",
-"z": "RMF24",
-"d": "2026-12-24T08:02:00+00:00"
 },
 {
 "t": "Wigilia a post. Wyjaśniamy, czy 24 grudnia katolicy mogą jeść mięso",
@@ -132,21 +144,93 @@
 "l": "https://wiadomosci.onet.pl/kraj/stala-baza-wojsk-usa-powstanie-w-ciagu-dwoch-lat-jest-nowy-sondaz/d7ynmsn",
 "z": "Onet",
 "d": "2026-12-24T04:10:00+00:00"
-},
-{
-"t": "Doniesienia na temat bazy USA w Polsce. Prezydencki minister zadał pytanie dotyczące Radosława Sikorskiego",
-"l": "https://wiadomosci.onet.pl/kraj/co-z-baza-usa-w-polsce-przydacz-dopytuje-rzad-dementuje-doniesienia/xpxdh22",
-"z": "Onet",
-"d": "2026-12-23T22:11:01+00:00"
-},
-{
-"t": "Awantura w okolicach TK. MSWiA zapowiada konsekwencje. \"Bezczelna manipulacja\"",
-"l": "https://wiadomosci.onet.pl/kraj/awantura-w-okolicach-tk-mswia-zapowiada-konsekwencje-bezczelna-manipulacja/wmzdq7j",
-"z": "Onet",
-"d": "2026-12-23T20:49:50+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Rząd Quebecu usuwa świeczniki chanukowe. Choinki pozostają",
+"l": "https://wiadomosci.onet.pl/swiat/rzad-quebecu-usuwa-swieczniki-chanukowe-choinki-pozostaja-na-miejscu/kr4h828",
+"z": "Onet",
+"d": "2026-12-24T21:06:52+00:00"
+},
+{
+"t": "Katastrofa w Peru. Rośnie liczba ofiar osunięcia ziemi",
+"l": "https://www.rmf24.pl/fakty/swiat/news-katastrofa-w-peru-rosnie-liczba-ofiar-osuniecia-ziemi,nIdn,1031675",
+"z": "RMF24",
+"d": "2026-12-24T21:05:00+00:00"
+},
+{
+"t": "Kreml traci klientów i wpływy. Rosyjski eksport broni spadł dramatycznie",
+"l": "https://www.rmf24.pl/fakty/swiat/news-kreml-traci-klientow-i-wplywy-rosyjski-eksport-broni-spadl-d,nIdn,1031673",
+"z": "RMF24",
+"d": "2026-12-24T20:18:00+00:00"
+},
+{
+"t": "500 lotów uziemionych, 250 tys. ludzi bez prądu. Niespokojne święta w USA",
+"l": "https://wiadomosci.onet.pl/swiat/500-lotow-uziemionych-250-tysiecy-ludzi-bez-pradu-niespokojne-swieta-w-usa/4x2cysc",
+"z": "Onet",
+"d": "2026-12-24T19:41:37+00:00"
+},
+{
+"t": "Chaos pogodowy w USA. Setki tysięcy osób bez prądu, tysiące lotów opóźnionych",
+"l": "https://www.rmf24.pl/fakty/swiat/news-chaos-pogodowy-w-usa-setki-tysiecy-osob-bez-pradu-tysiace-lo,nIdn,1031671",
+"z": "RMF24",
+"d": "2026-12-24T19:21:00+00:00"
+},
+{
+"t": "Betlejem świętuje Boże Narodzenie. Mieszkańcy modlą się o pokój",
+"l": "https://wiadomosci.onet.pl/swiat/betlejem-rozpoczyna-swieta-bozego-narodzenia-mieszkancy-modla-sie-o-pokoj/wb588gb",
+"z": "Onet",
+"d": "2026-12-24T19:06:26+00:00"
+},
+{
+"t": "Świąteczne orędzie Zełenskiego. „Jesteśmy silniejsi i bardziej ludzcy od Rosji”",
+"l": "https://www.rmf24.pl/fakty/swiat/news-swiateczne-oredzie-zelenskiego-jestesmy-silniejsi-i-bardziej,nIdn,1031670",
+"z": "RMF24",
+"d": "2026-12-24T19:06:00+00:00"
+},
+{
+"t": "Kolejny kraj rezygnuje z Eurowizji. Tym razem nie z powodu Izraela",
+"l": "https://www.rmf24.pl/fakty/kultura/news-kolejny-kraj-rezygnuje-z-eurowizji-tym-razem-nie-z-powodu-iz,nIdn,1031669",
+"z": "RMF24",
+"d": "2026-12-24T18:51:00+00:00"
+},
+{
+"t": "Działa nie milkną, choć obowiązuje rozejm. Rosjanie notorycznie go naruszają",
+"l": "https://wiadomosci.onet.pl/swiat/dziala-nie-milkna-choc-obowiazuje-rozejm-rosjanie-notorycznie-go-naruszaja/1ge9w1p",
+"z": "Onet",
+"d": "2026-12-24T18:48:07+00:00"
+},
+{
+"t": "„Lasy” zamiast wyrzutni i baz. Próba ukrycia rosyjskich obiektów przyniosła odwrotny skutek",
+"l": "https://www.rmf24.pl/fakty/swiat/news-lasy-zamiast-wyrzutni-i-baz-proba-ukrycia-rosyjskich-obiekto,nIdn,1031667",
+"z": "RMF24",
+"d": "2026-12-24T18:11:00+00:00"
+},
+{
+"t": "Tragiczna powódź w Kinszasie. Ponad 100 ofiar śmiertelnych po ulewnych deszczach",
+"l": "https://www.rmf24.pl/fakty/swiat/news-tragiczna-powodz-w-kinszasie-ponad-100-ofiar-smiertelnych-po,nIdn,1031668",
+"z": "RMF24",
+"d": "2026-12-24T17:56:00+00:00"
+},
+{
+"t": "Polak pokieruje gigantem AGD. Mienik obejmuje fotel prezesa",
+"l": "https://www.rmf24.pl/fakty/ekonomia/news-polak-pokieruje-gigantem-agd-mienik-obejmuje-fotel-prezesa,nIdn,1031665",
+"z": "RMF24",
+"d": "2026-12-24T16:52:00+00:00"
+},
+{
+"t": "Wołodymyr Zełenski złożył życzenia. Mówił o przewadze Ukrainy nad Rosją",
+"l": "https://wiadomosci.onet.pl/swiat/wolodymyr-zelenski-zlozyl-zyczenia-mowil-o-przewadze-ukrainy-nad-rosja/bvm5t0c",
+"z": "Onet",
+"d": "2026-12-24T16:49:34+00:00"
+},
+{
+"t": "Były prezydent Niemiec ostrzega po sukcesie AfD. „Mam nadzieję, że unikniemy sytuacji, jak w Polsce”",
+"l": "https://www.rmf24.pl/fakty/swiat/news-byly-prezydent-niemiec-ostrzega-po-sukcesie-afd-mam-nadzieje,nIdn,1031661",
+"z": "RMF24",
+"d": "2026-12-24T16:42:00+00:00"
+},
 {
 "t": "Emmanuel Macron rozmawiał z prezydentem Iranu. Potępił działania Teheranu",
 "l": "https://wiadomosci.onet.pl/swiat/emmanuel-macron-rozmawial-z-prezydentem-iranu-potepil-dzialania-teheranu/cbqdk8w",
@@ -184,12 +268,6 @@
 "d": "2026-12-24T15:10:00+00:00"
 },
 {
-"t": "Zginął w wybuchu samochodu pod Teheranem. Śledztwo łączy go z tajnymi programami Iranu",
-"l": "https://www.rmf24.pl/fakty/swiat/news-zginal-w-wybuchu-samochodu-pod-teheranem-sledztwo-laczy-go-z,nIdn,1031650",
-"z": "RMF24",
-"d": "2026-12-24T14:27:00+00:00"
-},
-{
 "t": "Masakra w Burkina Faso. Nieznani sprawcy zamordowali co najmniej 30 osób",
 "l": "https://wiadomosci.onet.pl/swiat/masakra-w-burkina-faso-nieznani-sprawcy-zamordowali-ponad-30-osob/4xhm7b4",
 "z": "Onet",
@@ -202,18 +280,6 @@
 "d": "2026-12-24T14:01:14+00:00"
 },
 {
-"t": "Pęknięcie na linii Rosja–Korea Północna? Zdjęcia satelitarne ujawniają nagły zwrot",
-"l": "https://www.rmf24.pl/fakty/swiat/news-pekniecie-na-linii-rosja-korea-polnocna-zdjecia-satelitarne-,nIdn,1031647",
-"z": "RMF24",
-"d": "2026-12-24T13:26:00+00:00"
-},
-{
-"t": "Pierwszy dzień rozejmu, Kramatorsk pogrążony w ciemności, drony nad Zaporożem",
-"l": "https://www.rmf24.pl/fakty/swiat/news-pierwszy-dzien-rozejmu-kramatorsk-pograzony-w-ciemnosci-dron,nIdn,1031646",
-"z": "RMF24",
-"d": "2026-12-24T13:21:00+00:00"
-},
-{
 "t": "Rosja łamie świąteczne ustalenia? Prezydent Ukrainy wskazuje i prosi USA o pomoc",
 "l": "https://wiadomosci.onet.pl/swiat/ukraina-zglasza-naruszenia-rozejmu-przez-rosje-prosi-usa-o-monitoring/yh04wv6",
 "z": "Onet",
@@ -224,72 +290,6 @@
 "l": "https://wiadomosci.onet.pl/swiat/korea-pln-wstrzymala-transporty-uzbrojenia-do-rosji-wszystko-widac-na-zdjeciach/l027b1f",
 "z": "Onet",
 "d": "2026-12-24T12:47:46+00:00"
-},
-{
-"t": "Przełomowy wyrok w Europie. Sąd zakazał Mecie sprzedaży inteligentnych okularów",
-"l": "https://www.rmf24.pl/fakty/swiat/news-przelomowy-wyrok-w-europie-sad-zakazal-mecie-sprzedazy-intel,nIdn,1031645",
-"z": "RMF24",
-"d": "2026-12-24T12:36:00+00:00"
-},
-{
-"t": "Części zestrzelonego drona lub pocisku znalezione. To był ukraiński obiekt?",
-"l": "https://www.rmf24.pl/fakty/swiat/news-czesci-zestrzelonego-drona-lub-pocisku-znalezione-to-byl-ukr,nIdn,1031644",
-"z": "RMF24",
-"d": "2026-12-24T12:34:00+00:00"
-},
-{
-"t": "Finowie odnaleźli obiekt na swoim terytorium. Wciąż nie wiadomo, kto go wysłał",
-"l": "https://wiadomosci.onet.pl/swiat/finlandia-zestrzelila-obiekt-latajacy-sluzby-badaja-jego-pochodzenie/dy504s1",
-"z": "Onet",
-"d": "2026-12-24T12:29:32+00:00"
-},
-{
-"t": "Muszą topić śnieg, by pozyskać wodę. Wielka awaria w rosyjskiej Dudince. Mieszkańcy oburzeni na władze. \"Gdzie tak wychwalany system?\"",
-"l": "https://wiadomosci.onet.pl/swiat/wielka-awaria-w-rosyjskiej-dudince-mieszkancy-oburzeni-nikt-nie-wyjasnial-sytuacji/vl9h60v",
-"z": "Onet",
-"d": "2026-12-24T12:23:15+00:00"
-},
-{
-"t": "Tragiczny wypadek autokaru na Węgrzech. Jest decyzja w sprawie kierowcy",
-"l": "https://wiadomosci.onet.pl/swiat/tragiczny-wypadek-polskiego-autokaru-wegry-zdecydowaly-w-sprawie-kierowcy/skn3xnx",
-"z": "Onet",
-"d": "2026-12-24T12:15:57+00:00"
-},
-{
-"t": "Brytyjskie wojsko nie będzie już pytać policji. Powstało 150 stref do walki z dronami",
-"l": "https://www.rmf24.pl/fakty/swiat/news-brytyjskie-wojsko-nie-bedzie-juz-pytac-policji-powstalo-150-,nIdn,1031643",
-"z": "RMF24",
-"d": "2026-12-24T12:05:00+00:00"
-},
-{
-"t": "Ambasador USA naciska na Belgię. Padły groźby wobec sojusznika",
-"l": "https://wiadomosci.onet.pl/swiat/bezczelnie-grozi-ostre-reakcje-po-slowach-ambasadora-usa-w-belgii/xcl5mq4",
-"z": "Onet",
-"d": "2026-12-24T11:53:38+00:00"
-},
-{
-"t": "Kreml odpowiada na propozycję Wołodymyra Zełenskiego. Jasne stanowisko",
-"l": "https://wiadomosci.onet.pl/swiat/wolodymyr-zelenski-chcial-przedluzenia-rozejmu-z-rosja-jest-reakcja-kremla/57rrb9l",
-"z": "Onet",
-"d": "2026-12-24T11:20:35+00:00"
-},
-{
-"t": "Zawieszenie broni w Ukrainie. Zełenski: Nie ma ataków, są naruszenia",
-"l": "https://www.rmf24.pl/fakty/swiat/news-zawieszenie-broni-w-ukrainie-zelenski-nie-ma-atakow-sa-narus,nIdn,1031636",
-"z": "RMF24",
-"d": "2026-12-24T10:47:00+00:00"
-},
-{
-"t": "Eksplozja podczas pogrzebu. 27 osób nie żyje",
-"l": "https://www.rmf24.pl/fakty/swiat/news-eksplozja-podczas-pogrzebu-27-osob-nie-zyje,nIdn,1031631",
-"z": "RMF24",
-"d": "2026-12-24T09:23:00+00:00"
-},
-{
-"t": "Europa popiera plan Trumpa i idzie o krok dalej. Apel o rozejm w Ukrainie do 8 stycznia",
-"l": "https://www.rmf24.pl/fakty/swiat/news-europa-popiera-plan-trumpa-i-idzie-o-krok-dalej-apel-o-rozej,nIdn,1031630",
-"z": "RMF24",
-"d": "2026-12-24T08:47:00+00:00"
 }
 ],
 "religia": [
@@ -446,6 +446,12 @@
 ],
 "rolnicze": [
 {
+"t": "Kury w mieście. Korzyści czy problemy dla sąsiadów?",
+"l": "https://www.agrofakt.pl/kury-w-miescie/",
+"z": "Agrofakt",
+"d": "2026-12-24T19:00:38+00:00"
+},
+{
 "t": "Krowom kupili wodne materace, a oborę wydłużyli o 42 metry. Sami nie chcą pracować ani godziny dłużej",
 "l": "https://www.tygodnik-rolniczy.pl/mleko/gospodarstwo-mleczne/obore-przedluzyli-o-42-metry-krowom-kupili-wodne-materace-a-sami-nie-chca-pracowac-dluzej-2696229",
 "z": "Tygodnik Poradnik Rolniczy",
@@ -530,7 +536,7 @@
 "d": "2026-12-24T07:59:46+00:00"
 },
 {
-"t": "Zamykasz zielononóżki na całą zimę? Kury mogą wydziobywać sobie pióra, a jaj nadal może być mało",
+"t": "Kury na śniegu czy w kurniku? Zielononóżkom ciepło nie wystarczy",
 "l": "https://www.agrofakt.pl/zielononozki-zima-niesnosc-wybieg/",
 "z": "Agrofakt",
 "d": "2026-12-24T07:38:42+00:00"
@@ -588,12 +594,6 @@
 "l": "https://www.agropolska.pl/aktualnosci/polska/tragiczne-zderzenie-ciagnika-z-maluchem-zginal-18-latek/",
 "z": "agroPolska",
 "d": "2026-12-23T16:23:47+00:00"
-},
-{
-"t": "Co na chabra w pszenicy? Program ochrony na 2027 r.",
-"l": "https://www.agrofakt.pl/co-na-chabra-w-pszenicy-wiosna/",
-"z": "Agrofakt",
-"d": "2026-12-23T14:25:01+00:00"
 }
 ]
 }
