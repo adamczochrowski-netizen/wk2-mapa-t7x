@@ -1,6 +1,24 @@
 {
-"zaktualizowano": "2026-12-23T21:10:53+00:00",
+"zaktualizowano": "2026-12-24T01:44:36+00:00",
 "polska": [
+{
+"t": "„Wszystko, czego chcemy na święta, to mówić po polsku”. Ambasada USA publikuje życzenia",
+"l": "https://www.rmf24.pl/fakty/polska/news-wszystko-czego-chcemy-na-swieta-to-mowic-po-polsku-ambasada-,nIdn,1031617",
+"z": "RMF24",
+"d": "2026-12-23T22:27:00+00:00"
+},
+{
+"t": "Doniesienia na temat bazy USA w Polsce. Prezydencki minister zadał pytanie dotyczące Radosława Sikorskiego",
+"l": "https://wiadomosci.onet.pl/kraj/co-z-baza-usa-w-polsce-przydacz-dopytuje-rzad-dementuje-doniesienia/xpxdh22",
+"z": "Onet",
+"d": "2026-12-23T22:11:01+00:00"
+},
+{
+"t": "Katastrofa autokaru z pielgrzymami. Węgry wydadzą kierowcę Polsce",
+"l": "https://www.rmf24.pl/regiony/rzeszow/news-katastrofa-autokaru-z-pielgrzymami-wegry-wydadza-kierowce-po,nIdn,1031614",
+"z": "RMF24",
+"d": "2026-12-23T21:35:00+00:00"
+},
 {
 "t": "Awantura w okolicach TK. MSWiA zapowiada konsekwencje. \"Bezczelna manipulacja\"",
 "l": "https://wiadomosci.onet.pl/kraj/awantura-w-okolicach-tk-mswia-zapowiada-konsekwencje-bezczelna-manipulacja/wmzdq7j",
@@ -126,27 +144,57 @@
 "l": "https://www.rmf24.pl/regiony/krakow/news-przyznal-sie-do-winy-sa-zarzuty-po-tragedii-w-krzczonowie,nIdn,1031588",
 "z": "RMF24",
 "d": "2026-12-23T16:32:00+00:00"
-},
-{
-"t": "Starcie w okolicach TK. Policja podjęła działania wobec kontenerów. Krzyki i przepychanki",
-"l": "https://wiadomosci.onet.pl/kraj/goraco-w-okolicach-tk-policja-podjela-dzialania-wobec-kontenerow/6xf6w5x",
-"z": "Onet",
-"d": "2026-12-23T16:28:09+00:00"
-},
-{
-"t": "Mimo alarmu autobusy pojadą dalej. Rzeszowskie MPK zmienia procedury",
-"l": "https://www.rmf24.pl/regiony/rzeszow/news-mimo-alarmu-autobusy-pojada-dalej-rzeszowskie-mpk-zmienia-pr,nIdn,1031586",
-"z": "RMF24",
-"d": "2026-12-23T16:11:00+00:00"
-},
-{
-"t": "Usłyszysz przy stole „kiedy ślub?” albo „po co tyle nagotowałaś?”. Zobacz, jak odpowiedzieć, by nie zepsuć świąt",
-"l": "https://www.rmf24.pl/fakty/polska/news-uslyszysz-przy-stole-kiedy-slub-albo-po-co-tyle-nagotowalas-,nIdn,1031527",
-"z": "RMF24",
-"d": "2026-12-23T16:00:00+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Donald Trump stawia warunki sojusznikom. \"Nie chcemy już być głupcami\"",
+"l": "https://wiadomosci.onet.pl/swiat/trump-stawia-zadania-jesli-mamy-ich-chronic-musza-kupowac-nasze-produkty/hlq3f6f",
+"z": "Onet",
+"d": "2026-12-24T00:55:18+00:00"
+},
+{
+"t": "Donald Trump komentuje zawieszenie broni między Rosją a Ukrainą. \"Wspaniały prezent bożonarodzeniowy\"",
+"l": "https://wiadomosci.onet.pl/swiat/zawieszenie-broni-miedzy-rosja-i-ukraina-donald-trump-zabral-glos/zx09wnj",
+"z": "Onet",
+"d": "2026-12-24T00:24:43+00:00"
+},
+{
+"t": "Ten lot śledzą dziesiątki tysięcy osób. Pojawia się raz do roku",
+"l": "https://wiadomosci.onet.pl/swiat/swiety-mikolaj-ruszyl-w-trase-przelot-jego-san-przyciaga-tysiace/dedh5f7",
+"z": "Onet",
+"d": "2026-12-24T00:01:45+00:00"
+},
+{
+"t": "SpaceX przyznaje, że ogranicza prędkość Starlinków w Ukrainie. Tak się tłumaczy",
+"l": "https://wiadomosci.onet.pl/swiat/spacex-przyznaje-sie-do-ograniczen-starlinka-w-ukrainie-zapowiada-zmiany/jqb1k85",
+"z": "Onet",
+"d": "2026-12-23T23:21:27+00:00"
+},
+{
+"t": "Wołodymyr Zełenski rozmawiał z Donaldem Trumpem. Wskazał szczegóły",
+"l": "https://wiadomosci.onet.pl/swiat/zelenski-ujawnil-o-co-prosil-trumpa-przed-swiatecznym-rozejmem/m8m61en",
+"z": "Onet",
+"d": "2026-12-23T22:52:08+00:00"
+},
+{
+"t": "Zgoda przez kolejne pół roku. Przedłużono chińsko-amerykańskie porozumienie z Pusan",
+"l": "https://www.rmf24.pl/fakty/swiat/news-zgoda-przez-kolejne-pol-roku-przedluzono-chinsko-amerykanski,nIdn,1031618",
+"z": "RMF24",
+"d": "2026-12-23T22:47:00+00:00"
+},
+{
+"t": "Dwa miesiące na czele ONZ. Pollard tymczasową szefową",
+"l": "https://www.rmf24.pl/fakty/swiat/news-dwa-miesiace-na-czele-onz-pollard-tymczasowa-szefowa,nIdn,1031616",
+"z": "RMF24",
+"d": "2026-12-23T21:58:00+00:00"
+},
+{
+"t": "Pierwszy etap rozejmu świątecznego w Ukrainie rozpoczęty. Tuż przed nim Rosja przeprowadziła ataki",
+"l": "https://wiadomosci.onet.pl/swiat/ukraina-zabrala-glos-po-rozpoczeciu-rozejmu-pada-deklaracja/1rdfhg4",
+"z": "Onet",
+"d": "2026-12-23T21:25:17+00:00"
+},
 {
 "t": "Sekretarz generalna ONZ zaprzysiężona. Urząd obejmuje tymczasowo",
 "l": "https://wiadomosci.onet.pl/swiat/sekretarz-generalna-onz-zaprzysiezona-urzad-obejmuje-tymczasowo/x72e045",
@@ -232,67 +280,31 @@
 "d": "2026-12-23T18:35:04+00:00"
 },
 {
-"t": "Donald Trump żegna Clinta Eastwooda. Zwrócił uwagę na jego poglądy",
-"l": "https://wiadomosci.onet.pl/swiat/donald-trump-zegna-clinta-eastwooda-zwrocil-uwage-na-jego-poglady/6txvd95",
-"z": "Onet",
-"d": "2026-12-23T17:46:54+00:00"
-},
-{
 "t": "Zmiana daty wyborów we Francji. Obawiano się zamieszek",
 "l": "https://www.rmf24.pl/fakty/swiat/news-zmiana-daty-wyborow-we-francji-obawiano-sie-zamieszek,nIdn,1031595",
 "z": "RMF24",
 "d": "2026-12-23T17:40:00+00:00"
 },
 {
-"t": "Incydent nad Bałtykiem. Polskie myśliwce w akcji",
-"l": "https://wiadomosci.onet.pl/swiat/incydent-nad-baltykiem-polskie-mysliwce-w-akcji/mt2zk7s",
-"z": "Onet",
-"d": "2026-12-23T17:33:04+00:00"
-},
-{
 "t": "Finlandia po raz pierwszy od II wojny światowej zestrzeliła obiekt na swoim niebie",
 "l": "https://www.rmf24.pl/fakty/swiat/news-finlandia-po-raz-pierwszy-od-ii-wojny-swiatowej-zestrzelila-,nIdn,1031593",
 "z": "RMF24",
 "d": "2026-12-23T17:01:00+00:00"
-},
-{
-"t": "Dlaczego Trump powiela narrację Putina? Łączy ich to, że obaj uważają się za ofiary [OPINIA]",
-"l": "https://wiadomosci.onet.pl/swiat/dlaczego-trump-powiela-narracje-putina-obaj-uwazaja-sie-za-ofiary-opinia/z3k5870",
-"z": "Onet",
-"d": "2026-12-23T16:34:14+00:00"
-},
-{
-"t": "Wojsko Finlandii pokazało zdjęcia z miejsca zestrzelenia obiektu. \"Słup ognia\"",
-"l": "https://wiadomosci.onet.pl/swiat/wojsko-finlandii-pokazalo-zdjecia-z-miejsca-zestrzelenia-obiektu-slup-ognia/3ekfzmc",
-"z": "Onet",
-"d": "2026-12-23T16:19:10+00:00"
-},
-{
-"t": "GRU rewiduje swoje plany ws. Europy. „Wojna hybrydowa wkracza na nowy poziom”",
-"l": "https://www.rmf24.pl/fakty/swiat/news-gru-rewiduje-swoje-plany-ws-europy-wojna-hybrydowa-wkracza-n,nIdn,1031580",
-"z": "RMF24",
-"d": "2026-12-23T16:07:00+00:00"
-},
-{
-"t": "W tym niemieckim bloku mieszkają przede wszystkim Polacy",
-"l": "https://wiadomosci.onet.pl/swiat/w-tym-niemieckim-bloku-mieszkaja-przede-wszystkim-polacy-oto-dlaczego/0c2cw9d",
-"z": "Onet",
-"d": "2026-12-23T16:01:00+00:00"
-},
-{
-"t": "W tej restauracji Polacy nie dostaną rachunku. \"Wasz rodak zapłacił już sto lat temu\"",
-"l": "https://wiadomosci.onet.pl/swiat/polacy-nie-moga-tu-zaplacic-wlasciciel-lokalu-tak-splaca-dlug-sprzed-lat/zqenl5j",
-"z": "Onet",
-"d": "2026-12-23T14:52:28+00:00"
-},
-{
-"t": "Saksonia-Anhalt w rękach ekstremistów. Szokujące nominacje dla ludzi z AfD",
-"l": "https://www.rmf24.pl/fakty/swiat/news-saksonia-anhalt-w-rekach-ekstremistow-szokujace-nominacje-dl,nIdn,1031574",
-"z": "RMF24",
-"d": "2026-12-23T14:24:00+00:00"
 }
 ],
 "religia": [
+{
+"t": "„Dzieciątko Boże, uczyń cud raz jeszcze”. Pełnych pokoju Świąt Bożego Narodzenia!",
+"l": "https://stacja7.pl/redakcja/dzieciatko-boze-uczyn-cud-raz-jeszcze-pelnych-pokoju-swiat-bozego-narodzenia/",
+"z": "Stacja7",
+"d": "2026-12-24T00:30:37+00:00"
+},
+{
+"t": "Życzenia Metropolity Lubelskiego na Boże Narodzenie 2026",
+"l": "https://archidiecezjalubelska.pl/blog/zyczenia-metropolity-lubelskiego-na-boze-narodzenie-2026/",
+"z": "Archidiecezja Lubelska",
+"d": "2026-12-23T21:03:00+00:00"
+},
 {
 "t": "Tysiące uczestników Europejskiego Spotkania Młodych Taizé w Łodzi",
 "l": "https://www.vaticannews.va/pl/swiat/news/2026-12/mlodzi-kosciol-wiara-europejskie-spotkani-mlodych-taize-lodz.html",
@@ -420,28 +432,16 @@
 "d": "2026-12-22T20:02:00+00:00"
 },
 {
+"t": "Kolędnicy misyjni 2026/27 dzieciom w Ziemi Świętej",
+"l": "https://archidiecezjalubelska.pl/blog/kolednicy-misyjni-2026-27-dzieciom-w-ziemi-swietej/",
+"z": "Archidiecezja Lubelska",
+"d": "2026-12-22T18:05:00+00:00"
+},
+{
 "t": "„Co dzień od nowa”. Już jest teledysk do pierwszej piosenki z widowiska „Blachnicki. Człowiek Nowej Kultury”",
 "l": "https://stacja7.pl/wydarzenia/co-dzien-od-nowa-juz-jest-teledysk-do-pierwszej-piosenki-z-widowiska-blachnicki-czlowiek-nowej-kultury/",
 "z": "Stacja7",
 "d": "2026-12-22T14:56:14+00:00"
-},
-{
-"t": "Tuż przed porodem stracili dach nad głową. Pomoc znaleźli na komisariacie",
-"l": "https://stacja7.pl/z-kraju/tuz-przed-porodem-stracili-dach-nad-glowa-pomoc-znalezli-na-komisariacie/",
-"z": "Stacja7",
-"d": "2026-12-22T14:35:19+00:00"
-},
-{
-"t": "Ponad 73 tysiące osób zaśpiewało razem „Cichą noc”! Wyjątkowe kolędowanie na stadionie w Dortmundzie [ZOBACZ]",
-"l": "https://stacja7.pl/ze-swiata/ponad-73-tysiace-osob-zaspiewalo-razem-cicha-noc-wyjatkowe-koledowanie-na-stadionie-w-dortmundzie-zobacz/",
-"z": "Stacja7",
-"d": "2026-12-22T12:44:45+00:00"
-},
-{
-"t": "Matka Boża z nakrytą głową karmi Dzieciątko Jezus. W Watykanie będzie można zobaczyć wyjątkową ikonę",
-"l": "https://stacja7.pl/news/matka-boza-z-nakryta-glowa-karmi-dzieciatko-jezus-w-watykanie-bedzie-mozna-zobaczyc-wyjatkowa-ikone/",
-"z": "Stacja7",
-"d": "2026-12-22T10:57:14+00:00"
 }
 ],
 "rolnicze": [
