@@ -1,6 +1,12 @@
 {
-"zaktualizowano": "2026-12-24T21:24:26+00:00",
+"zaktualizowano": "2026-12-25T01:39:05+00:00",
 "polska": [
+{
+"t": "Wigilijna noc bez prądu. Groźny wypadek pod Tarnowem",
+"l": "https://wiadomosci.onet.pl/kraj/wypadek-w-lukowej-kilkanascie-gospodarstw-bez-pradu-w-wigilijna-noc/6lndsp0",
+"z": "Onet",
+"d": "2026-12-24T23:09:07+00:00"
+},
 {
 "t": "Cyberatak na Urząd Miasta Krakowa. Część ważnych dla mieszkańców usług nie działa",
 "l": "https://www.rmf24.pl/regiony/krakow/news-cyberatak-na-urzad-miasta-krakowa-czesc-waznych-dla-mieszkan,nIdn,1031674",
@@ -138,15 +144,57 @@
 "l": "https://wiadomosci.onet.pl/kraj/sprawa-fundacji-marty-nawrockiej-marek-siwiec-apeluje-do-zony-prezydenta/q11wnc2",
 "z": "Onet",
 "d": "2026-12-24T04:46:38+00:00"
-},
-{
-"t": "Polacy o stałej bazie USA w naszym kraju. Jest ostrożny optymizm [SONDAŻ]",
-"l": "https://wiadomosci.onet.pl/kraj/stala-baza-wojsk-usa-powstanie-w-ciagu-dwoch-lat-jest-nowy-sondaz/d7ynmsn",
-"z": "Onet",
-"d": "2026-12-24T04:10:00+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Dmitrij Miedwiediew składa życzenia \"cierpiącym narodom Europy\". \"Stosy Świętej Inkwizycji muszą znów płonąć\"",
+"l": "https://wiadomosci.onet.pl/swiat/swiateczne-grozby-dmitrija-miedwiediewa-przywolal-inkwizycje/dwp5ttm",
+"z": "Onet",
+"d": "2026-12-25T00:38:03+00:00"
+},
+{
+"t": "Donald Trump komentuje zawieszenie broni w Ukrainie. \"Byłoby fantastycznie\"",
+"l": "https://wiadomosci.onet.pl/swiat/donald-trump-o-rozejmie-w-ukrainie-mam-nadzieje-ze-nie-zostanie-zlamany/wgqptx9",
+"z": "Onet",
+"d": "2026-12-25T00:03:36+00:00"
+},
+{
+"t": "Wigilijna msza w Watykanie. Papież Leon XIV mówi o sile Bożego Narodzenia",
+"l": "https://wiadomosci.onet.pl/swiat/papiez-leon-xiv-wyglosil-homilie-wigilijna-nie-jestesmy-juz-sami/wln7ely",
+"z": "Onet",
+"d": "2026-12-24T23:34:03+00:00"
+},
+{
+"t": "Rosja nie zamierza wycofywać się z Ukrainy. Władimir Putin zapowiada dalsze walki",
+"l": "https://wiadomosci.onet.pl/swiat/wladimir-putin-o-planach-wobec-ukrainy-bedziemy-wyzwalac-kolejne-tereny/59jdkns",
+"z": "Onet",
+"d": "2026-12-24T22:37:04+00:00"
+},
+{
+"t": "Donald Trump zapowiada podpis pod ustawą o chipach. Jest reakcja Pekinu",
+"l": "https://wiadomosci.onet.pl/swiat/donald-trump-podpisze-ustawe-o-chipach-ai-chiny-groza-odwetem/7zb5jmb",
+"z": "Onet",
+"d": "2026-12-24T22:08:22+00:00"
+},
+{
+"t": "Donald Trump rozważa działania wobec Kuby. Pentagon analizuje scenariusze",
+"l": "https://wiadomosci.onet.pl/swiat/donald-trump-oceni-sytuacje-na-kubie-mowi-o-kilku-tygodniach/t20k282",
+"z": "Onet",
+"d": "2026-12-24T21:36:16+00:00"
+},
+{
+"t": "Dojdzie do interwencji militarnej na Kubie? Trump: w ciągu kilku tygodni ustalimy",
+"l": "https://www.rmf24.pl/fakty/swiat/news-dojdzie-do-interwencji-militarnej-na-kubie-trump-w-ciagu-kil,nIdn,1031676",
+"z": "RMF24",
+"d": "2026-12-24T21:32:00+00:00"
+},
+{
+"t": "Kuba, Iran, Ukraina. Co Donald Trump może zrobić w najbliższych miesiącach",
+"l": "https://wiadomosci.onet.pl/swiat/kuba-iran-ukraina-co-donald-trump-moze-zrobic-w-najblizszych-miesiacach/vqlv6gp",
+"z": "Onet",
+"d": "2026-12-24T21:30:14+00:00"
+},
 {
 "t": "Rząd Quebecu usuwa świeczniki chanukowe. Choinki pozostają",
 "l": "https://wiadomosci.onet.pl/swiat/rzad-quebecu-usuwa-swieczniki-chanukowe-choinki-pozostaja-na-miejscu/kr4h828",
@@ -232,12 +280,6 @@
 "d": "2026-12-24T16:42:00+00:00"
 },
 {
-"t": "Emmanuel Macron rozmawiał z prezydentem Iranu. Potępił działania Teheranu",
-"l": "https://wiadomosci.onet.pl/swiat/emmanuel-macron-rozmawial-z-prezydentem-iranu-potepil-dzialania-teheranu/cbqdk8w",
-"z": "Onet",
-"d": "2026-12-24T16:08:35+00:00"
-},
-{
 "t": "Transfer sprzętu wojskowego. Belgia przekazuje Ukrainie 10 myśliwców",
 "l": "https://www.rmf24.pl/fakty/swiat/news-transfer-sprzetu-wojskowego-belgia-przekazuje-ukrainie-10-my,nIdn,1031658",
 "z": "RMF24",
@@ -248,51 +290,21 @@
 "l": "https://www.rmf24.pl/fakty/swiat/news-wladimir-putin-wsciekly-na-sytuacje-w-dudince-gdzie-pieniadz,nIdn,1031656",
 "z": "RMF24",
 "d": "2026-12-24T15:38:00+00:00"
-},
-{
-"t": "Święty Mikołaj \"namierzony\" przez radary. Amerykanie śledzą jego tor lotu",
-"l": "https://wiadomosci.onet.pl/swiat/swiety-mikolaj-namierzony-przez-rakiety-amerykanie-sledza-jego-tor-lotu/24775fw",
-"z": "Onet",
-"d": "2026-12-24T15:32:54+00:00"
-},
-{
-"t": "Ukraina dostanie F-16 z Belgii. Minister obrony zdradza szczegóły operacji",
-"l": "https://wiadomosci.onet.pl/swiat/ukraina-dostanie-f-16-z-belgii-minister-obrony-zdradza-szczegoly-operacji/zk332fc",
-"z": "Onet",
-"d": "2026-12-24T15:13:19+00:00"
-},
-{
-"t": "Dzisiaj w Betlejem: Wojna, przemoc osadników i kryzys turystyki, ale tli się nadzieja",
-"l": "https://www.rmf24.pl/fakty/swiat/news-dzisiaj-w-betlejem-wojna-przemoc-osadnikow-i-kryzys-turystyk,nIdn,1031654",
-"z": "RMF24",
-"d": "2026-12-24T15:10:00+00:00"
-},
-{
-"t": "Masakra w Burkina Faso. Nieznani sprawcy zamordowali co najmniej 30 osób",
-"l": "https://wiadomosci.onet.pl/swiat/masakra-w-burkina-faso-nieznani-sprawcy-zamordowali-ponad-30-osob/4xhm7b4",
-"z": "Onet",
-"d": "2026-12-24T14:17:03+00:00"
-},
-{
-"t": "Niemal dwa lata temu Trump wrócił do władzy. \"Najgorszy scenariusz nie stał się rzeczywistością\"",
-"l": "https://wiadomosci.onet.pl/swiat/putin-mial-dostac-prezent-od-trumpa-media-okno-znow-sie-zamyka/rhvgtg3",
-"z": "Onet",
-"d": "2026-12-24T14:01:14+00:00"
-},
-{
-"t": "Rosja łamie świąteczne ustalenia? Prezydent Ukrainy wskazuje i prosi USA o pomoc",
-"l": "https://wiadomosci.onet.pl/swiat/ukraina-zglasza-naruszenia-rozejmu-przez-rosje-prosi-usa-o-monitoring/yh04wv6",
-"z": "Onet",
-"d": "2026-12-24T13:14:34+00:00"
-},
-{
-"t": "Spór między Rosją a Koreą Płn.? Dostawy amunicji miały niemal ustać",
-"l": "https://wiadomosci.onet.pl/swiat/korea-pln-wstrzymala-transporty-uzbrojenia-do-rosji-wszystko-widac-na-zdjeciach/l027b1f",
-"z": "Onet",
-"d": "2026-12-24T12:47:46+00:00"
 }
 ],
 "religia": [
+{
+"t": "„A przecież właśnie tam, choć nikt o tym nie wiedział, Bóg dał odpowiedź…”",
+"l": "https://stacja7.pl/zwatykanu/a-przeciez-wlasnie-tam-choc-nikt-o-tym-nie-wiedzial-bog-dal-odpowiedz/",
+"z": "Stacja7",
+"d": "2026-12-24T22:07:08+00:00"
+},
+{
+"t": "Leon XIV na Pasterce: nie jesteśmy już sami",
+"l": "https://www.vaticannews.va/pl/papiez/news/2026-12/homilia-leona-xiv-podczas-pasterki-bog-jest-z-nami.html",
+"z": "Vatican News",
+"d": "2026-12-24T21:52:47+00:00"
+},
 {
 "t": "Kalenda zabrzmi na Pasterce w Watykanie. Transmisja o 21.55",
 "l": "https://www.vaticannews.va/pl/watykan/news/2026-12/zaproszenie-na-pasterke-z-papiezem.html",
@@ -358,12 +370,6 @@
 "l": "https://www.vaticannews.va/pl/watykan/news/2026-12/polskie-koledy-sw-jan-pawel-ii-boze-narodzenie-wigilia.html",
 "z": "Vatican News",
 "d": "2026-12-24T07:47:00+00:00"
-},
-{
-"t": "Zachodni Brzeg: chrześcijanie nie tracą wiary i nadziei",
-"l": "https://www.vaticannews.va/pl/kosciol/news/2026-12/zachodni-brzeg-chrzescijanie-wiara-nadzieja-boze-narodzenie.html",
-"z": "Vatican News",
-"d": "2026-12-24T06:54:00+00:00"
 },
 {
 "t": "„Dzieciątko Boże, uczyń cud raz jeszcze”. Pełnych pokoju Świąt Bożego Narodzenia!",
@@ -436,12 +442,6 @@
 "l": "https://archidiecezjalubelska.pl/blog/kolednicy-misyjni-2026-27-dzieciom-w-ziemi-swietej/",
 "z": "Archidiecezja Lubelska",
 "d": "2026-12-22T18:05:00+00:00"
-},
-{
-"t": "„Co dzień od nowa”. Już jest teledysk do pierwszej piosenki z widowiska „Blachnicki. Człowiek Nowej Kultury”",
-"l": "https://stacja7.pl/wydarzenia/co-dzien-od-nowa-juz-jest-teledysk-do-pierwszej-piosenki-z-widowiska-blachnicki-czlowiek-nowej-kultury/",
-"z": "Stacja7",
-"d": "2026-12-22T14:56:14+00:00"
 }
 ],
 "rolnicze": [
