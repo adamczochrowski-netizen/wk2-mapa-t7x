@@ -1,6 +1,60 @@
 {
-"zaktualizowano": "2026-12-25T01:39:05+00:00",
+"zaktualizowano": "2026-12-25T08:49:33+00:00",
 "polska": [
+{
+"t": "Pożar w wigilijną noc w Złocieńcu. Mieszkańcy budynku byli wtedy na pasterce",
+"l": "https://www.rmf24.pl/regiony/szczecin/news-pozar-w-wigilijna-noc-w-zlociencu-mieszkancy-budynku-byli-wt,nIdn,1031688",
+"z": "RMF24",
+"d": "2026-12-25T08:23:00+00:00"
+},
+{
+"t": "Nowe miasto na Podlasiu. Wraca na mapę Polski po 157 latach przerwy",
+"l": "https://www.rmf24.pl/regiony/bialystok/news-nowe-miasto-na-podlasiu-wraca-na-mape-polski-po-157-latach-p,nIdn,1031319",
+"z": "RMF24",
+"d": "2026-12-25T08:18:00+00:00"
+},
+{
+"t": "Mniej potu, więcej spokoju. Oto najważniejszy trend zdrowotny na 2027 rok",
+"l": "https://www.rmf24.pl/ciekawostki-rmf24/news-mniej-potu-wiecej-spokoju-oto-najwazniejszy-trend-zdrowotny-,nIdn,1031686",
+"z": "RMF24",
+"d": "2026-12-25T07:42:00+00:00"
+},
+{
+"t": "Osobówka uderzyła w sygnalizację świetlną na DK94. Nie żyje dwóch mężczyzn",
+"l": "https://www.rmf24.pl/regiony/krakow/news-osobowka-uderzyla-w-sygnalizacje-swietlna-na-dk94-nie-zyje-d,nIdn,1031683",
+"z": "RMF24",
+"d": "2026-12-25T06:57:00+00:00"
+},
+{
+"t": "Ewa Kopacz ujawniła swój majątek. Tyle wynosi jej emerytura",
+"l": "https://wiadomosci.onet.pl/kraj/ewa-kopacz-trzyma-oszczednosci-w-trzech-walutach-tyle-ma-pieniedzy-i-nieruchomosci/fzjtpy0",
+"z": "Onet",
+"d": "2026-12-25T06:45:00+00:00"
+},
+{
+"t": "Duży pożar w Bochni. Płonie hala magazynowa",
+"l": "https://www.rmf24.pl/regiony/krakow/news-duzy-pozar-w-bochni-plonie-hala-magazynowa,nIdn,1031682",
+"z": "RMF24",
+"d": "2026-12-25T06:42:00+00:00"
+},
+{
+"t": "Oto najpiękniejszy dom na świecie. Znajdziecie go pod Krakowem",
+"l": "https://www.rmf24.pl/regiony/krakow/news-oto-najpiekniejszy-dom-na-swiecie-znajdziecie-go-pod-krakowe,nIdn,1031462",
+"z": "RMF24",
+"d": "2026-12-25T05:00:00+00:00"
+},
+{
+"t": "Trwa walka z pożarem w Bochni. Na miejscu działa ponad 140 strażaków",
+"l": "https://wiadomosci.onet.pl/kraj/pozar-hali-w-bochni-strazacy-na-miejscu/zm9bd52",
+"z": "Onet",
+"d": "2026-12-25T04:20:10+00:00"
+},
+{
+"t": "Radosław Sikorski kontruje słowa Władimira Putina. Wystarczyło jedno pytanie",
+"l": "https://wiadomosci.onet.pl/kraj/putin-znow-podwazyl-legalnosc-wladz-w-kijowie-radoslaw-sikorski-odpowiada/3bt4209",
+"z": "Onet",
+"d": "2026-12-25T03:15:05+00:00"
+},
 {
 "t": "Wigilijna noc bez prądu. Groźny wypadek pod Tarnowem",
 "l": "https://wiadomosci.onet.pl/kraj/wypadek-w-lukowej-kilkanascie-gospodarstw-bez-pradu-w-wigilijna-noc/6lndsp0",
@@ -56,42 +110,6 @@
 "d": "2026-12-24T14:35:00+00:00"
 },
 {
-"t": "Strzały w Świnoujściu. Ranny mężczyzna i zatrzymanie",
-"l": "https://www.rmf24.pl/regiony/szczecin/news-strzaly-w-swinoujsciu-ranny-mezczyzna-i-zatrzymanie,nIdn,1031648",
-"z": "RMF24",
-"d": "2026-12-24T13:40:00+00:00"
-},
-{
-"t": "Świąteczna bomba transferowa. Bartosz Kurek wraca do polskiej ligi",
-"l": "https://www.rmf24.pl/fakty/sport/news-swiateczna-bomba-transferowa-bartosz-kurek-wraca-do-polskiej,nIdn,1031642",
-"z": "RMF24",
-"d": "2026-12-24T12:06:00+00:00"
-},
-{
-"t": "Tragiczny wypadek w Krzczonowie. Jest decyzja ws. aresztu 22-latka",
-"l": "https://www.rmf24.pl/regiony/krakow/news-tragiczny-wypadek-w-krzczonowie-jest-decyzja-ws-aresztu-22-l,nIdn,1031640",
-"z": "RMF24",
-"d": "2026-12-24T11:36:00+00:00"
-},
-{
-"t": "16-latki bohaterkami. Po wypadku pomogły poszkodowanej",
-"l": "https://www.rmf24.pl/regiony/olsztyn/news-16-latki-bohaterkami-po-wypadku-pomogly-poszkodowanej,nIdn,1031638",
-"z": "RMF24",
-"d": "2026-12-24T11:27:00+00:00"
-},
-{
-"t": "Tragedia w Wigilię. Nie żyje 40-latek, zatrzymano pijanego mężczyznę",
-"l": "https://www.rmf24.pl/regiony/poznan/news-tragedia-w-wigilie-nie-zyje-40-latek-zatrzymano-pijanego-mez,nIdn,1031637",
-"z": "RMF24",
-"d": "2026-12-24T11:10:00+00:00"
-},
-{
-"t": "Cenne złoża pod Górami Świętokrzyskimi? Geolodzy będą szukać surowców krytycznych",
-"l": "https://www.rmf24.pl/regiony/kielce/news-cenne-zloza-pod-gorami-swietokrzyskimi-geolodzy-beda-szukac-,nIdn,1031635",
-"z": "RMF24",
-"d": "2026-12-24T10:24:00+00:00"
-},
-{
 "t": "Sławomir Mentzen bez upragnionego resortu? W Konfederacji mówią wprost: Kaczyński nie będzie decydował",
 "l": "https://wiadomosci.onet.pl/kraj/mentzen-nie-zostanie-ministerem-finansow-kaczynski-nie-bedzie-decydowal/y944fl9",
 "z": "Onet",
@@ -126,27 +144,105 @@
 "l": "https://wiadomosci.onet.pl/kraj/lista-wigilijnych-potraw-ich-znaczenie-i-symbolika/chsn6xn",
 "z": "Onet",
 "d": "2026-12-24T06:15:00+00:00"
-},
-{
-"t": "Stawy, wanna i Hilary Minc. Jak karp został niekwestionowanym królem Wigilii",
-"l": "https://wiadomosci.onet.pl/kraj/stawy-wanna-i-hilary-minc-jak-karp-zostal-niekwestionowanym-krolem-wigilii/rrfssm7",
-"z": "Onet",
-"d": "2026-12-24T05:25:00+00:00"
-},
-{
-"t": "Cztery dni bez handlu w święta. Sklepy zamknięte od Wigilii do niedzieli",
-"l": "https://wiadomosci.onet.pl/kraj/takich-swiat-jeszcze-nie-bylo-cztery-dni-z-rzedu-z-zamknietymi-sklepami/neq5edv",
-"z": "Onet",
-"d": "2026-12-24T05:00:00+00:00"
-},
-{
-"t": "Marek Siwiec apeluje do Marty Nawrockiej. \"Powinna udostępniać wszystkie wyciągi bankowe\"",
-"l": "https://wiadomosci.onet.pl/kraj/sprawa-fundacji-marty-nawrockiej-marek-siwiec-apeluje-do-zony-prezydenta/q11wnc2",
-"z": "Onet",
-"d": "2026-12-24T04:46:38+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Ponad 100 starć mimo rozejmu. Ukraina oskarża: Rosja nie zaprzestała działań szturmowych",
+"l": "https://wiadomosci.onet.pl/swiat/putin-prowadzi-ataki-mimo-rozejmu-ukraina-101-starc-i-4-tys-dronow/34r9b8f",
+"z": "Onet",
+"d": "2026-12-25T08:46:39+00:00"
+},
+{
+"t": "Były brytyjski minister wezwany do Moskwy. Rosja stawia mu zarzuty",
+"l": "https://www.rmf24.pl/fakty/swiat/news-byly-brytyjski-minister-wezwany-do-moskwy-rosja-stawia-mu-za,nIdn,1031687",
+"z": "RMF24",
+"d": "2026-12-25T08:23:00+00:00"
+},
+{
+"t": "Najczęściej czytane książki na świecie. Zaskakujące starcie w czołówce",
+"l": "https://www.rmf24.pl/ciekawostki-rmf24/news-najczesciej-czytane-ksiazki-na-swiecie-zaskakujace-starcie-w,nIdn,1031473",
+"z": "RMF24",
+"d": "2026-12-25T07:43:00+00:00"
+},
+{
+"t": "Rząd zalecił posiadanie gotówki, w części banków jej zabrakło",
+"l": "https://www.rmf24.pl/fakty/swiat/news-rzad-zalecil-posiadanie-gotowki-w-czesci-bankow-jej-zabraklo,nIdn,1031685",
+"z": "RMF24",
+"d": "2026-12-25T07:42:00+00:00"
+},
+{
+"t": "„To rekordowe ciepło” . Majowa temperatura w Alpach",
+"l": "https://www.rmf24.pl/fakty/swiat/news-to-rekordowe-cieplo-majowa-temperatura-w-alpach,nIdn,1031684",
+"z": "RMF24",
+"d": "2026-12-25T07:14:00+00:00"
+},
+{
+"t": "Japonia zapłaci USA ponad 10 mld dolarów. Trump chciał niemal dwa razy więcej",
+"l": "https://www.rmf24.pl/fakty/swiat/news-japonia-zaplaci-usa-ponad-10-mld-dolarow-trump-chcial-niemal,nIdn,1031681",
+"z": "RMF24",
+"d": "2026-12-25T06:41:00+00:00"
+},
+{
+"t": "Japonia słono zapłaci za bezpieczeństwo. Rekordowa suma dla USA",
+"l": "https://wiadomosci.onet.pl/swiat/japonia-slono-zaplaci-za-bezpieczenstwo-rekordowa-suma-dla-usa/krydfmv",
+"z": "Onet",
+"d": "2026-12-25T06:35:42+00:00"
+},
+{
+"t": "Fedorow: Cztery osoby ranne na południu Ukrainy",
+"l": "https://www.rmf24.pl/fakty/swiat/news-fedorow-cztery-osoby-ranne-na-poludniu-ukrainy,nIdn,1031680",
+"z": "RMF24",
+"d": "2026-12-25T06:08:00+00:00"
+},
+{
+"t": "Trwa rozejm w Ukrainie, ale lokalne ataki Rosji nie ustają. Cztery osoby zostały ranne",
+"l": "https://wiadomosci.onet.pl/swiat/trwa-rozejm-w-ukrainie-ale-lokalne-ataki-rosji-nie-ustaja-cztery-osoby-zostaly-ranne/p6yz55c",
+"z": "Onet",
+"d": "2026-12-25T06:00:52+00:00"
+},
+{
+"t": "Enigmatyczna zapowiedź Trumpa na temat eksplozji w Serbii. \"W ciągu 24 godzin\"",
+"l": "https://wiadomosci.onet.pl/swiat/enigmatyczna-zapowiedz-trumpa-na-temat-eksplozji-w-serbii-w-ciagu-24-godzin/wqhq999",
+"z": "Onet",
+"d": "2026-12-25T05:48:21+00:00"
+},
+{
+"t": "Bożonarodzeniowe przesłanie Trumpa: Kuba państwem upadłym, Iran nie przetrwa długo",
+"l": "https://www.rmf24.pl/fakty/swiat/news-bozonarodzeniowe-przeslanie-trumpa-kuba-panstwem-upadlym-ira,nIdn,1031679",
+"z": "RMF24",
+"d": "2026-12-25T05:47:00+00:00"
+},
+{
+"t": "„Nie jesteśmy już sami, Pan jest z nami”. Papież o nadziei i „pokoju Bożego Narodzenia”",
+"l": "https://www.rmf24.pl/fakty/swiat/news-nie-jestesmy-juz-sami-pan-jest-z-nami-papiez-o-nadziei-i-pok,nIdn,1031678",
+"z": "RMF24",
+"d": "2026-12-25T05:32:00+00:00"
+},
+{
+"t": "Putin zapowiada działania w Ukrainie a Trump dostawy dla Kijowa. Podsumowanie nocy",
+"l": "https://wiadomosci.onet.pl/swiat/putin-ujawnia-plany-trump-zapowiada-wsparcie-dla-kijowa-podsumowanie-nocy/k5ld1rf",
+"z": "Onet",
+"d": "2026-12-25T05:02:09+00:00"
+},
+{
+"t": "Ukraina otrzyma \"pewną liczbę\" pocisków do Patriotów. Donald Trump dał zielone światło",
+"l": "https://wiadomosci.onet.pl/swiat/donald-trump-mowi-o-pociskach-patriot-dla-ukrainy-pewna-ilosc/wz1ww0r",
+"z": "Onet",
+"d": "2026-12-25T03:46:44+00:00"
+},
+{
+"t": "Model AI stworzył \"córkę\" i zorganizował \"ślub\". Raport opisuje szczegóły incydentu",
+"l": "https://wiadomosci.onet.pl/swiat/openai-ujawnia-kulisy-incydentu-pracownik-wylaczyl-zabezpieczenia/xhrvvgk",
+"z": "Onet",
+"d": "2026-12-25T02:29:16+00:00"
+},
+{
+"t": "Donald Trump mówi o planach wobec Kuby i sytuacji Iranu. \"Straszne słowa jak na okres Bożego Narodzenia\"",
+"l": "https://wiadomosci.onet.pl/swiat/donald-trump-grozi-iranowi-i-ostrzega-kube-padly-mocne-slowa/nb12y4m",
+"z": "Onet",
+"d": "2026-12-25T01:46:53+00:00"
+},
 {
 "t": "Dmitrij Miedwiediew składa życzenia \"cierpiącym narodom Europy\". \"Stosy Świętej Inkwizycji muszą znów płonąć\"",
 "l": "https://wiadomosci.onet.pl/swiat/swiateczne-grozby-dmitrija-miedwiediewa-przywolal-inkwizycje/dwp5ttm",
@@ -172,34 +268,10 @@
 "d": "2026-12-24T22:37:04+00:00"
 },
 {
-"t": "Donald Trump zapowiada podpis pod ustawą o chipach. Jest reakcja Pekinu",
-"l": "https://wiadomosci.onet.pl/swiat/donald-trump-podpisze-ustawe-o-chipach-ai-chiny-groza-odwetem/7zb5jmb",
-"z": "Onet",
-"d": "2026-12-24T22:08:22+00:00"
-},
-{
-"t": "Donald Trump rozważa działania wobec Kuby. Pentagon analizuje scenariusze",
-"l": "https://wiadomosci.onet.pl/swiat/donald-trump-oceni-sytuacje-na-kubie-mowi-o-kilku-tygodniach/t20k282",
-"z": "Onet",
-"d": "2026-12-24T21:36:16+00:00"
-},
-{
 "t": "Dojdzie do interwencji militarnej na Kubie? Trump: w ciągu kilku tygodni ustalimy",
 "l": "https://www.rmf24.pl/fakty/swiat/news-dojdzie-do-interwencji-militarnej-na-kubie-trump-w-ciagu-kil,nIdn,1031676",
 "z": "RMF24",
 "d": "2026-12-24T21:32:00+00:00"
-},
-{
-"t": "Kuba, Iran, Ukraina. Co Donald Trump może zrobić w najbliższych miesiącach",
-"l": "https://wiadomosci.onet.pl/swiat/kuba-iran-ukraina-co-donald-trump-moze-zrobic-w-najblizszych-miesiacach/vqlv6gp",
-"z": "Onet",
-"d": "2026-12-24T21:30:14+00:00"
-},
-{
-"t": "Rząd Quebecu usuwa świeczniki chanukowe. Choinki pozostają",
-"l": "https://wiadomosci.onet.pl/swiat/rzad-quebecu-usuwa-swieczniki-chanukowe-choinki-pozostaja-na-miejscu/kr4h828",
-"z": "Onet",
-"d": "2026-12-24T21:06:52+00:00"
 },
 {
 "t": "Katastrofa w Peru. Rośnie liczba ofiar osunięcia ziemi",
@@ -214,85 +286,31 @@
 "d": "2026-12-24T20:18:00+00:00"
 },
 {
-"t": "500 lotów uziemionych, 250 tys. ludzi bez prądu. Niespokojne święta w USA",
-"l": "https://wiadomosci.onet.pl/swiat/500-lotow-uziemionych-250-tysiecy-ludzi-bez-pradu-niespokojne-swieta-w-usa/4x2cysc",
-"z": "Onet",
-"d": "2026-12-24T19:41:37+00:00"
-},
-{
 "t": "Chaos pogodowy w USA. Setki tysięcy osób bez prądu, tysiące lotów opóźnionych",
 "l": "https://www.rmf24.pl/fakty/swiat/news-chaos-pogodowy-w-usa-setki-tysiecy-osob-bez-pradu-tysiace-lo,nIdn,1031671",
 "z": "RMF24",
 "d": "2026-12-24T19:21:00+00:00"
-},
-{
-"t": "Betlejem świętuje Boże Narodzenie. Mieszkańcy modlą się o pokój",
-"l": "https://wiadomosci.onet.pl/swiat/betlejem-rozpoczyna-swieta-bozego-narodzenia-mieszkancy-modla-sie-o-pokoj/wb588gb",
-"z": "Onet",
-"d": "2026-12-24T19:06:26+00:00"
-},
-{
-"t": "Świąteczne orędzie Zełenskiego. „Jesteśmy silniejsi i bardziej ludzcy od Rosji”",
-"l": "https://www.rmf24.pl/fakty/swiat/news-swiateczne-oredzie-zelenskiego-jestesmy-silniejsi-i-bardziej,nIdn,1031670",
-"z": "RMF24",
-"d": "2026-12-24T19:06:00+00:00"
-},
-{
-"t": "Kolejny kraj rezygnuje z Eurowizji. Tym razem nie z powodu Izraela",
-"l": "https://www.rmf24.pl/fakty/kultura/news-kolejny-kraj-rezygnuje-z-eurowizji-tym-razem-nie-z-powodu-iz,nIdn,1031669",
-"z": "RMF24",
-"d": "2026-12-24T18:51:00+00:00"
-},
-{
-"t": "Działa nie milkną, choć obowiązuje rozejm. Rosjanie notorycznie go naruszają",
-"l": "https://wiadomosci.onet.pl/swiat/dziala-nie-milkna-choc-obowiazuje-rozejm-rosjanie-notorycznie-go-naruszaja/1ge9w1p",
-"z": "Onet",
-"d": "2026-12-24T18:48:07+00:00"
-},
-{
-"t": "„Lasy” zamiast wyrzutni i baz. Próba ukrycia rosyjskich obiektów przyniosła odwrotny skutek",
-"l": "https://www.rmf24.pl/fakty/swiat/news-lasy-zamiast-wyrzutni-i-baz-proba-ukrycia-rosyjskich-obiekto,nIdn,1031667",
-"z": "RMF24",
-"d": "2026-12-24T18:11:00+00:00"
-},
-{
-"t": "Tragiczna powódź w Kinszasie. Ponad 100 ofiar śmiertelnych po ulewnych deszczach",
-"l": "https://www.rmf24.pl/fakty/swiat/news-tragiczna-powodz-w-kinszasie-ponad-100-ofiar-smiertelnych-po,nIdn,1031668",
-"z": "RMF24",
-"d": "2026-12-24T17:56:00+00:00"
-},
-{
-"t": "Polak pokieruje gigantem AGD. Mienik obejmuje fotel prezesa",
-"l": "https://www.rmf24.pl/fakty/ekonomia/news-polak-pokieruje-gigantem-agd-mienik-obejmuje-fotel-prezesa,nIdn,1031665",
-"z": "RMF24",
-"d": "2026-12-24T16:52:00+00:00"
-},
-{
-"t": "Wołodymyr Zełenski złożył życzenia. Mówił o przewadze Ukrainy nad Rosją",
-"l": "https://wiadomosci.onet.pl/swiat/wolodymyr-zelenski-zlozyl-zyczenia-mowil-o-przewadze-ukrainy-nad-rosja/bvm5t0c",
-"z": "Onet",
-"d": "2026-12-24T16:49:34+00:00"
-},
-{
-"t": "Były prezydent Niemiec ostrzega po sukcesie AfD. „Mam nadzieję, że unikniemy sytuacji, jak w Polsce”",
-"l": "https://www.rmf24.pl/fakty/swiat/news-byly-prezydent-niemiec-ostrzega-po-sukcesie-afd-mam-nadzieje,nIdn,1031661",
-"z": "RMF24",
-"d": "2026-12-24T16:42:00+00:00"
-},
-{
-"t": "Transfer sprzętu wojskowego. Belgia przekazuje Ukrainie 10 myśliwców",
-"l": "https://www.rmf24.pl/fakty/swiat/news-transfer-sprzetu-wojskowego-belgia-przekazuje-ukrainie-10-my,nIdn,1031658",
-"z": "RMF24",
-"d": "2026-12-24T15:41:00+00:00"
-},
-{
-"t": "Władimir Putin wściekły na sytuację w Dudince. „Gdzie pieniądze? Gdzie wyniki?”",
-"l": "https://www.rmf24.pl/fakty/swiat/news-wladimir-putin-wsciekly-na-sytuacje-w-dudince-gdzie-pieniadz,nIdn,1031656",
-"z": "RMF24",
-"d": "2026-12-24T15:38:00+00:00"
 }
 ],
 "religia": [
+{
+"t": "W Święta szpital staje się rodziną. O Bożym Narodzeniu przy łóżku chorego",
+"l": "https://www.vaticannews.va/pl/kosciol/news/2026-12/boze-narodzenie-w-szpitalu-ks-sebastian-kondzior-kapelan.html",
+"z": "Vatican News",
+"d": "2026-12-25T08:36:14+00:00"
+},
+{
+"t": "Boże Narodzenie przy 45 stopniach Celsjusza. Tak świętuje Argentyna",
+"l": "https://www.vaticannews.va/pl/kosciol/news/2026-12/o-marcin-zubik-o-swietach-w-argentynie.html",
+"z": "Vatican News",
+"d": "2026-12-25T07:41:20+00:00"
+},
+{
+"t": "Najstarsze świadectwa obchodów Bożego Narodzenia",
+"l": "https://www.vaticannews.va/pl/swiat/news/2026-12/najstarsze-swiadectwa-obchodow-boze-narodzenie.html",
+"z": "Vatican News",
+"d": "2026-12-25T06:44:56+00:00"
+},
 {
 "t": "„A przecież właśnie tam, choć nikt o tym nie wiedział, Bóg dał odpowiedź…”",
 "l": "https://stacja7.pl/zwatykanu/a-przeciez-wlasnie-tam-choc-nikt-o-tym-nie-wiedzial-bog-dal-odpowiedz/",
@@ -352,24 +370,6 @@
 "l": "https://www.vaticannews.va/pl/swiat/news/2026-12/jasna-gora-watykan-oplatek-wigilia-boze-narodzenie-jan-pawel-ii.html",
 "z": "Vatican News",
 "d": "2026-12-24T10:11:00+00:00"
-},
-{
-"t": "Ruszyły przygotowania do procesu beatyfikacyjnego abp. Dąbrowskiego",
-"l": "https://www.vaticannews.va/pl/kosciol/news/2026-12/ruszyly-przygotowania-proces-beatyfikacyjny-abp-dabrowski.html",
-"z": "Vatican News",
-"d": "2026-12-24T09:38:00+00:00"
-},
-{
-"t": "Bożonarodzeniowe życzenia z sanktuarium Jana Pawła II w Kamerunie",
-"l": "https://www.vaticannews.va/pl/kosciol/news/2026-12/boze-narodzenie-zyczenia-sanktuarium-jan-pawel-ii-kamerun-misje.html",
-"z": "Vatican News",
-"d": "2026-12-24T08:58:00+00:00"
-},
-{
-"t": "Polskie kolędy zabrzmiały przy grobie św. Jana Pawła II",
-"l": "https://www.vaticannews.va/pl/watykan/news/2026-12/polskie-koledy-sw-jan-pawel-ii-boze-narodzenie-wigilia.html",
-"z": "Vatican News",
-"d": "2026-12-24T07:47:00+00:00"
 },
 {
 "t": "„Dzieciątko Boże, uczyń cud raz jeszcze”. Pełnych pokoju Świąt Bożego Narodzenia!",
@@ -445,6 +445,30 @@
 }
 ],
 "rolnicze": [
+{
+"t": "Rolnik nie wie, jak rozliczyć podatek. Za 40 zł może uzyskać indywidualną interpretację fiskusa",
+"l": "https://www.tygodnik-rolniczy.pl/prawo/porady-prawne/rolnik-nie-wie-jak-rozliczyc-podatek-za-40-zl-moze-uzyskac-indywidualna-interpretacje-fiskusa-2697278",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-25T08:00:00+00:00"
+},
+{
+"t": "Zebrał ponad 39 ton kukurydzy z hektara. Wcześniej trzy razy poprawiał światowy rekord",
+"l": "https://www.tygodnik-rolniczy.pl/uprawa/kukurydza/zebral-ponad-39-ton-kukurydzy-z-hektara-wczesniej-trzy-razy-poprawial-swiatowy-rekord-2697428",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-25T07:00:00+00:00"
+},
+{
+"t": "Nowoczesne stado pod lupą. Zdrowie cieląt i krów decyduje o wynikach",
+"l": "https://www.agropolska.pl/hodowla/bydlo/nowoczesne-stado-pod-lupa-zdrowie-cielat-i-krow-decyduje-o-wynikach/",
+"z": "agroPolska",
+"d": "2026-12-25T07:00:00+00:00"
+},
+{
+"t": "Mikrobiota a wykorzystanie paszy. Jak mikroorganizmy wpływają na wydajność zwierząt?",
+"l": "https://www.agropolska.pl/hodowla/inne/mikrobiota-a-wykorzystanie-paszy/",
+"z": "agroPolska",
+"d": "2026-12-25T07:00:00+00:00"
+},
 {
 "t": "Kury w mieście. Korzyści czy problemy dla sąsiadów?",
 "l": "https://www.agrofakt.pl/kury-w-miescie/",
@@ -560,12 +584,6 @@
 "d": "2026-12-24T07:00:55+00:00"
 },
 {
-"t": "Zebrał 18 ton pszenicy z hektara. I nie jest to jego jedyny rekord świata",
-"l": "https://www.tygodnik-rolniczy.pl/uprawa/rzepak-rosliny-oleiste/zebral-18-ton-pszenicy-z-hektara-i-nie-jest-to-jego-jedyny-rekord-swiata-2697425",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-24T07:00:00+00:00"
-},
-{
 "t": "Substraty do produkcji biogazu. Ile hektarów potrzeba do zasilania biogazowni o mocy 1 MW?",
 "l": "https://www.agropolska.pl/oze/substraty-do-produkcji-biogazu/",
 "z": "agroPolska",
@@ -576,24 +594,6 @@
 "l": "https://www.agropolska.pl/hodowla/bydlo/mleko-drozeje-ceny-w-polsce-rosna-ale-europa-nadal-odczuwa-spadki/",
 "z": "agroPolska",
 "d": "2026-12-24T07:00:00+00:00"
-},
-{
-"t": "Wesołych Świąt, drodzy Rolnicy! Najserdeczniejsze życzenia od „Tygodnika Poradnika Rolniczego”",
-"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-w-polsce/wesolych-swiat-drodzy-rolnicy-najserdeczniejsze-zyczenia-od-tygodnika-poradnika-rolniczego-2697887",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-24T06:30:00+00:00"
-},
-{
-"t": "Upały trafią do ustawowego katalogu ubezpieczenia upraw?",
-"l": "https://www.agropolska.pl/prawo-i-pieniadze/upaly-trafia-do-ustawowego-katalogu-ubezpieczenia-upraw/",
-"z": "agroPolska",
-"d": "2026-12-24T06:30:00+00:00"
-},
-{
-"t": "Tragiczne zderzenie ciągnika z „maluchem”. Zginął 18-latek",
-"l": "https://www.agropolska.pl/aktualnosci/polska/tragiczne-zderzenie-ciagnika-z-maluchem-zginal-18-latek/",
-"z": "agroPolska",
-"d": "2026-12-23T16:23:47+00:00"
 }
 ]
 }
