@@ -1,6 +1,18 @@
 {
-"zaktualizowano": "2026-12-25T21:28:53+00:00",
+"zaktualizowano": "2026-12-26T01:39:36+00:00",
 "polska": [
+{
+"t": "Incydent z rosyjską rakietą nad Finlandią. Polski minister obrony reaguje",
+"l": "https://wiadomosci.onet.pl/kraj/incydent-z-rosyjska-rakieta-nad-finlandia-polski-minister-obrony-reaguje/y50j8rn",
+"z": "Onet",
+"d": "2026-12-25T22:54:57+00:00"
+},
+{
+"t": "Awaria na stoku. 24 osoby utknęły na wyciągu krzesełkowym w Białce Tatrzańskiej",
+"l": "https://www.rmf24.pl/regiony/zakopane/news-awaria-na-stoku-24-osoby-utknely-na-wyciagu-krzeselkowym-w-b,nIdn,1031733",
+"z": "RMF24",
+"d": "2026-12-25T21:36:00+00:00"
+},
 {
 "t": "Karol Nawrocki reaguje na incydent w Finlandii. \"Wyrażamy pełną solidarność\"",
 "l": "https://wiadomosci.onet.pl/kraj/nawrocki-reaguje-na-incydent-w-finlandii-wyrazamy-pelna-solidarnosc/wr7vqm1",
@@ -14,8 +26,8 @@
 "d": "2026-12-25T19:06:27+00:00"
 },
 {
-"t": "Tragiczny wypadek na A1 koło Torunia. Zginęła kobieta i 8-letni chłopiec",
-"l": "https://www.rmf24.pl/fakty/polska/news-tragiczny-wypadek-na-a1-kolo-torunia-zginela-kobieta-i-8-let,nIdn,1031726",
+"t": "Tragiczny wypadek na A1 koło Torunia. Zginęła kobieta i 10-letni chłopiec",
+"l": "https://www.rmf24.pl/fakty/polska/news-tragiczny-wypadek-na-a1-kolo-torunia-zginela-kobieta-i-10-le,nIdn,1031726",
 "z": "RMF24",
 "d": "2026-12-25T18:50:00+00:00"
 },
@@ -110,12 +122,6 @@
 "d": "2026-12-25T08:18:00+00:00"
 },
 {
-"t": "Mniej potu, więcej spokoju. Oto najważniejszy trend zdrowotny na 2027 rok",
-"l": "https://www.rmf24.pl/ciekawostki-rmf24/news-mniej-potu-wiecej-spokoju-oto-najwazniejszy-trend-zdrowotny-,nIdn,1031686",
-"z": "RMF24",
-"d": "2026-12-25T07:42:00+00:00"
-},
-{
 "t": "Ewa Kopacz ujawniła swój majątek. Tyle wynosi jej emerytura",
 "l": "https://wiadomosci.onet.pl/kraj/ewa-kopacz-trzyma-oszczednosci-w-trzech-walutach-tyle-ma-pieniedzy-i-nieruchomosci/fzjtpy0",
 "z": "Onet",
@@ -138,15 +144,39 @@
 "l": "https://wiadomosci.onet.pl/kraj/wypadek-w-lukowej-kilkanascie-gospodarstw-bez-pradu-w-wigilijna-noc/6lndsp0",
 "z": "Onet",
 "d": "2026-12-24T23:09:07+00:00"
-},
-{
-"t": "Wigilia na służbie. Strażacy, żołnierze i marynarze spędzają święta z dala od rodzin",
-"l": "https://wiadomosci.onet.pl/kraj/marynarze-i-zolnierze-spedzaja-wigilie-na-sluzbie-tak-wyglada-ich-swiateczny-dyzur/hzwerf6",
-"z": "Onet",
-"d": "2026-12-24T20:01:24+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Byli izraelscy premierzy potępili pogromy na Arabach. Nie tylko oni",
+"l": "https://wiadomosci.onet.pl/swiat/byli-izraelscy-premierzy-potepili-pogromy-na-arabach-nie-tylko-oni/shwd4cd",
+"z": "Onet",
+"d": "2026-12-26T01:19:53+00:00"
+},
+{
+"t": "Węgierskie MSZ reaguje na incydent w Finlandii. Budapeszt potępia Rosjan",
+"l": "https://wiadomosci.onet.pl/swiat/wegierskie-msz-reaguje-na-incydent-w-finlandii-budapeszt-potepia-rosjan/mfm9zwv",
+"z": "Onet",
+"d": "2026-12-26T00:19:13+00:00"
+},
+{
+"t": "Syreny w Kijowie niedługo po wygaśnięciu rozejmu. Rosjanie zaatakowali",
+"l": "https://wiadomosci.onet.pl/swiat/syreny-w-kijowie-niedlugo-po-wygasnieciu-rozejmu-rosjanie-zaatakowali/tgp4fxl",
+"z": "Onet",
+"d": "2026-12-25T23:48:04+00:00"
+},
+{
+"t": "Zakończyło się zawieszenie broni w Ukrainie. Nie było spokojne",
+"l": "https://wiadomosci.onet.pl/swiat/zakonczylo-sie-zawieszenie-broni-w-ukrainie-nie-bylo-spokojne/pyrze7x",
+"z": "Onet",
+"d": "2026-12-25T22:19:54+00:00"
+},
+{
+"t": "Świąteczny rozejm między Rosją a Ukrainą dobiegł końca",
+"l": "https://www.rmf24.pl/fakty/swiat/news-swiateczny-rozejm-miedzy-rosja-a-ukraina-dobiegl-konca,nIdn,1031734",
+"z": "RMF24",
+"d": "2026-12-25T21:48:00+00:00"
+},
 {
 "t": "Rosyjski samolot naruszył fińską przestrzeń powietrzną? Oświadczenie resortu",
 "l": "https://www.rmf24.pl/fakty/swiat/news-rosyjski-samolot-naruszyl-finska-przestrzen-powietrzna-oswia,nIdn,1031732",
@@ -238,12 +268,6 @@
 "d": "2026-12-25T15:22:43+00:00"
 },
 {
-"t": "Trzymają światowy handel w garści. Zachód nie umie znaleźć wyjścia. \"Dysponują pociskiem o zasięgu 2000 km\"",
-"l": "https://wiadomosci.onet.pl/swiat/trzymaja-swiatowy-handel-w-garsci-zachod-nie-umie-znalezc-wyjscia-dysponuja-pociskiem/238fp15",
-"z": "Onet",
-"d": "2026-12-25T14:55:47+00:00"
-},
-{
 "t": "Błysk w Kosmosie. AI dostrzegło coś, czego nie zauważano przez sześć dekad",
 "l": "https://www.rmf24.pl/fakty/swiat/news-blysk-w-kosmosie-ai-dostrzeglo-cos-czego-nie-zauwazano-przez,nIdn,1031715",
 "z": "RMF24",
@@ -256,40 +280,16 @@
 "d": "2026-12-25T14:29:00+00:00"
 },
 {
-"t": "Rodzina Trumpa straciła ponad miliard dolarów. Jedna inwestycja okazała się wyjątkowo nietrafiona. Kolejne problemy w drodze",
-"l": "https://wiadomosci.onet.pl/swiat/rodzina-trumpa-stracila-ponad-miliard-dolarow-jedna-inwestycja-okazala-sie-wyjatkowo/3fzkkgy",
-"z": "Onet",
-"d": "2026-12-25T14:01:25+00:00"
-},
-{
 "t": "Śmierć gwiazdy sprintu. Clarence Munyai zmarł w wieku 28 lat",
 "l": "https://www.rmf24.pl/fakty/swiat/news-smierc-gwiazdy-sprintu-clarence-munyai-zmarl-w-wieku-28-lat,nIdn,1031714",
 "z": "RMF24",
 "d": "2026-12-25T13:57:00+00:00"
 },
 {
-"t": "Władimir Putin zwiększa liczbę rekrutów do wojska. Podpisał ważny dokument",
-"l": "https://wiadomosci.onet.pl/swiat/wladimir-putin-zwieksza-ilosc-rekrutow-do-wojska-podpisal-wazny-dokument/8gf9vgk",
-"z": "Onet",
-"d": "2026-12-25T13:50:17+00:00"
-},
-{
 "t": "Będą przynajmniej kolejne dwa lata wojny? Putin pozbawia złudzeń oligarchów",
 "l": "https://www.rmf24.pl/fakty/swiat/news-beda-przynajmniej-kolejne-dwa-lata-wojny-putin-pozbawia-zlud,nIdn,1031713",
 "z": "RMF24",
 "d": "2026-12-25T13:39:00+00:00"
-},
-{
-"t": "Polska solidarna z Finlandią. MSZ ostrzega przed rosyjskim zagrożeniem",
-"l": "https://wiadomosci.onet.pl/swiat/polska-solidarna-z-finlandia-msz-ostrzega-przed-rosyjskim-zagrozeniem/lbc64wq",
-"z": "Onet",
-"d": "2026-12-25T13:31:11+00:00"
-},
-{
-"t": "Papież udzielił błogosławieństwa Urbi et Orbi. O czym mówił w orędziu?",
-"l": "https://www.rmf24.pl/fakty/swiat/news-papiez-udzielil-blogoslawienstwa-urbi-et-orbi-o-czym-mowil-w,nIdn,1031709",
-"z": "RMF24",
-"d": "2026-12-25T12:34:00+00:00"
 }
 ],
 "religia": [
