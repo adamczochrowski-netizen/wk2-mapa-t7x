@@ -1,5 +1,5 @@
 {
-"zaktualizowano": "2026-12-26T23:29:27+00:00",
+"zaktualizowano": "2026-12-27T02:48:26+00:00",
 "polska": [
 {
 "t": "Upadek drona w rejonie wsi Miętkie-Kolonia. Prokuratura rozpoczęła czynności procesowe",
@@ -148,6 +148,18 @@
 ],
 "swiat": [
 {
+"t": "Izrael uderzył pod Bejrutem. W ataku miał zginąć dowódca Hezbollahu",
+"l": "https://wiadomosci.onet.pl/swiat/izrael-uderzyl-pod-bejrutem-celem-mial-byc-szef-sztabu-hezbollahu/t6vszkz",
+"z": "Onet",
+"d": "2026-12-27T01:28:55+00:00"
+},
+{
+"t": "Protest w Tel Awiwie przerodził się w zamieszki. Ranni wśród uczestników i policji",
+"l": "https://wiadomosci.onet.pl/swiat/starcia-z-policja-w-tel-awiwie-protestujacy-rzucali-kamieniami/rgzg74x",
+"z": "Onet",
+"d": "2026-12-27T00:25:52+00:00"
+},
+{
 "t": "Nietypowe ostrzeżenie przed incydentem w Finlandii. „Możliwe, że Rosja celowo skierowała pocisk”",
 "l": "https://www.rmf24.pl/fakty/swiat/news-nietypowe-ostrzezenie-przed-incydentem-w-finlandii-mozliwe-z,nIdn,1031807",
 "z": "RMF24",
@@ -278,18 +290,6 @@
 "l": "https://wiadomosci.onet.pl/swiat/czy-usa-uderza-w-kube-republikanie-bija-na-alarm-to-nie-skonczy-sie-dobrze/txswl4s",
 "z": "Onet",
 "d": "2026-12-26T09:58:31+00:00"
-},
-{
-"t": "Od lat analizuje to, co dzieje się w Rosji. Ma mroczną prognozę dla Moskwy. \"Bajka się skończyła\" [OPINIA]",
-"l": "https://wiadomosci.onet.pl/swiat/rosja-dotarla-do-decydujacego-momentu-nie-mozna-oczekiwac-cudu-opinia/n0kn8tw",
-"z": "Onet",
-"d": "2026-12-26T08:26:19+00:00"
-},
-{
-"t": "Serbowie w niedzielę wybiorą prezydenta. Jest wyraźny faworyt",
-"l": "https://wiadomosci.onet.pl/swiat/serbowie-w-niedziele-wybiora-prezydenta-jest-wyrazny-faworyt/lqkznb3",
-"z": "Onet",
-"d": "2026-12-26T06:36:55+00:00"
 }
 ],
 "religia": [
