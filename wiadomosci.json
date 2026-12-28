@@ -1,6 +1,18 @@
 {
-"zaktualizowano": "2026-12-27T21:19:47+00:00",
+"zaktualizowano": "2026-12-28T01:32:56+00:00",
 "polska": [
+{
+"t": "Polska w Davos: konkurencyjność Europy, innowacje i bezpieczeństwo w centrum debat Leaders Forum Poland 2027",
+"l": "https://wiadomosci.onet.pl/kraj/leaders-forum-poland-2027-w-davos-polska-wzmacnia-glos-w-europie/vqgw2f3",
+"z": "Onet",
+"d": "2026-12-27T23:00:00+00:00"
+},
+{
+"t": "Doniesienia o kłótni między ministrami. Radosław Sikorski reaguje",
+"l": "https://wiadomosci.onet.pl/kraj/radoslaw-sikorski-o-rzekomej-klotni-z-kosiniakiem-kamyszem-falszywe-informacje/wkhj1e0",
+"z": "Onet",
+"d": "2026-12-27T21:39:47+00:00"
+},
 {
 "t": "„Wiemy, że jesteśmy celem tych ataków”. Sikorski zapowiada interwencję po upadku drona",
 "l": "https://www.rmf24.pl/fakty/polityka/news-wiemy-ze-jestesmy-celem-tych-atakow-sikorski-zapowiada-inter,nIdn,1031880",
@@ -132,21 +144,39 @@
 "l": "https://wiadomosci.onet.pl/kraj/fala-dezinformacji-po-incydencie-z-rosyjskim-dronem-polskie-sluzby-dementuja-plotki/nj29stl",
 "z": "Onet",
 "d": "2026-12-27T13:41:59+00:00"
-},
-{
-"t": "Karol Nawrocki czy Donald Tusk? Polacy wskazali, kogo oceniają lepiej [SONDAŻ]",
-"l": "https://wiadomosci.onet.pl/kraj/karol-nawrocki-czy-donald-tusk-polacy-wskazali-kogo-oceniaja-lepiej/c4j7xt9",
-"z": "Onet",
-"d": "2026-12-27T10:24:06+00:00"
-},
-{
-"t": "\"Ręce mi opadły z fotela\". Generał krytykuje reakcję wojska po wtargnięciu rosyjskiego drona",
-"l": "https://wiadomosci.onet.pl/kraj/rosyjski-dron-wlecial-do-polski-general-o-reakcji-wojska-rece-mi-opadly/900tqkr",
-"z": "Onet",
-"d": "2026-12-27T09:32:45+00:00"
 }
 ],
 "swiat": [
+{
+"t": "USA zaatakują Kubę? Donald Trump zapowiada \"wyzwolenie\" kraju",
+"l": "https://wiadomosci.onet.pl/swiat/donald-trump-mowi-o-wyzwoleniu-kuby-usa-rozwazaja-uderzenie/4t692l0",
+"z": "Onet",
+"d": "2026-12-28T01:12:37+00:00"
+},
+{
+"t": "Pocisk uderzył w tankowiec u wybrzeży Omanu. Nieznany sprawca",
+"l": "https://wiadomosci.onet.pl/swiat/tankowiec-trafiony-u-wybrzezy-omanu-wiadomo-co-z-zaloga/bq03m22",
+"z": "Onet",
+"d": "2026-12-28T00:33:45+00:00"
+},
+{
+"t": "Donald Trump grzmi o rozłamie stosunków z Chinami. \"Wszystko zostało zaprzepaszczone!\"",
+"l": "https://wiadomosci.onet.pl/swiat/trump-nie-zawetuje-ustawy-o-chipach-sam-ostrzega-przed-ciosem-dla-usa/necgq0g",
+"z": "Onet",
+"d": "2026-12-27T23:26:05+00:00"
+},
+{
+"t": "Nowy prezydent Serbii przemówił po wyborach. Przedstawił strategię na sprawowanie władzy",
+"l": "https://wiadomosci.onet.pl/swiat/saiczic-wygral-w-pierwszej-turze-obiecuje-serbii-nowy-jezyk-wobec-sasiadow/jgyqxqy",
+"z": "Onet",
+"d": "2026-12-27T22:25:20+00:00"
+},
+{
+"t": "Trump zapowiedział, że zakaże przesyłania pieniędzy do Somalii",
+"l": "https://www.rmf24.pl/fakty/swiat/news-trump-zapowiedzial-ze-zakaze-przesylania-pieniedzy-do-somali,nIdn,1031882",
+"z": "RMF24",
+"d": "2026-12-27T21:41:00+00:00"
+},
 {
 "t": "J.D. Vance chce rozmawiać z władzami Iranu. Wysłał swój numer w WhatsApp",
 "l": "https://www.rmf24.pl/fakty/swiat/news-jd-vance-chce-rozmawiac-z-wladzami-iranu-wyslal-swoj-numer-w,nIdn,1031881",
@@ -154,8 +184,8 @@
 "d": "2026-12-27T21:09:00+00:00"
 },
 {
-"t": "Profesor chemii prezydentem Serbii? To może być miażdżące zwycięstwo",
-"l": "https://www.rmf24.pl/fakty/swiat/news-profesor-chemii-prezydentem-serbii-to-moze-byc-miazdzace-zwy,nIdn,1031879",
+"t": "Radomir Saiczić prezydentem Serbii. Zwycięstwa pogratulował mu już Aleksandar Vuczić.",
+"l": "https://www.rmf24.pl/fakty/swiat/news-radomir-saiczic-prezydentem-serbii-zwyciestwa-pogratulowal-m,nIdn,1031879",
 "z": "RMF24",
 "d": "2026-12-27T20:29:00+00:00"
 },
@@ -256,40 +286,10 @@
 "d": "2026-12-27T11:32:49+00:00"
 },
 {
-"t": "Potężne uderzenie Rosji na Ukrainę. Są ofiary śmiertelne i uszkodzenia w wielu regionach",
-"l": "https://wiadomosci.onet.pl/swiat/potezne-uderzenie-rosji-na-ukraine-sa-ofiary-i-uszkodzenia-w-wielu-regionach/rjl4dh7",
-"z": "Onet",
-"d": "2026-12-27T11:01:47+00:00"
-},
-{
-"t": "Donald Trump już zbiera haki na przeciwników. Tak w 2027 r. może zemścić się za porażkę [OPINIA]",
-"l": "https://wiadomosci.onet.pl/swiat/2027-r-rokiem-zemsty-trump-juz-zbiera-haki-na-przeciwnikow-opinia/eczxrc1",
-"z": "Onet",
-"d": "2026-12-27T10:50:13+00:00"
-},
-{
 "t": "Trzy drony w ciągu kilku godzin naruszyły przestrzeń powietrzną Mołdawii",
 "l": "https://www.rmf24.pl/fakty/swiat/news-trzy-drony-w-ciagu-kilku-godzin-naruszyly-przestrzen-powietr,nIdn,1031836",
 "z": "RMF24",
 "d": "2026-12-27T10:50:00+00:00"
-},
-{
-"t": "Zimowanie w krainie zórz i białych niedźwiedzi",
-"l": "https://www.rmf24.pl/fakty/nauka/news-zimowanie-w-krainie-zorz-i-bialych-niedzwiedzi,nIdn,1031745",
-"z": "RMF24",
-"d": "2026-12-27T09:50:00+00:00"
-},
-{
-"t": "Na razie rządzi słynnym Cannes. A chciałby całą Francją. I może dopiąć swego [ANALIZA]",
-"l": "https://wiadomosci.onet.pl/swiat/david-lisnard-ten-kandydat-moze-namieszac-w-wyborach-prezydenckich-we-francji/ykwm7eb",
-"z": "Onet",
-"d": "2026-12-27T09:38:22+00:00"
-},
-{
-"t": "Kulisy rozmowy z Putinem. Prezydent Finlandii: byliśmy niemal na krawędzi przepaści",
-"l": "https://wiadomosci.onet.pl/swiat/kulisy-rozmowy-z-putinem-prezydent-finlandii-bylismy-na-krawedzi-przepasci/blymvqr",
-"z": "Onet",
-"d": "2026-12-27T09:19:08+00:00"
 }
 ],
 "religia": [
