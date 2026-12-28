@@ -1,5 +1,5 @@
 {
-"zaktualizowano": "2026-12-28T01:33:08+00:00",
+"zaktualizowano": "2026-12-28T09:35:55+00:00",
 "prad": [
 {
 "od": "2026-12-28 07:15:00",
@@ -48,6 +48,19 @@
 "Łapiguz"
 ],
 "opis": "Sitaniec-Kolonia; Łapiguz",
+"odwolane": false
+},
+{
+"od": "2027-01-05 08:00:00",
+"do": "2027-01-05 15:00:00",
+"gminy": [
+"Siennica Różana"
+],
+"miejsca": [
+"Siennica Różana",
+"Wola Siennicka"
+],
+"opis": "Wola Siennicka; Siennica Różana",
 "odwolane": false
 }
 ],
