@@ -1,6 +1,24 @@
 {
-"zaktualizowano": "2026-12-28T20:42:05+00:00",
+"zaktualizowano": "2026-12-29T03:32:55+00:00",
 "polska": [
+{
+"t": "Wicemarszałek Sejmu mówi o wspólnym \"projekcie\" na wybory. Lider Konfederacji pisze o \"sianie zamiast mózgu\"",
+"l": "https://wiadomosci.onet.pl/kraj/mentzen-o-koalicji-po-wyborach-nie-ma-znaczenia-kto-stworzy-wiekszosc/nf9l3x4",
+"z": "Onet",
+"d": "2026-12-29T02:36:05+00:00"
+},
+{
+"t": "Cyberatak u dostawcy Instytutu Łączności. Dane mogły zostać odczytane lub skopiowane",
+"l": "https://www.rmf24.pl/fakty/polska/news-cyberatak-u-dostawcy-instytutu-lacznosci-dane-mogly-zostac-o,nIdn,1032028",
+"z": "RMF24",
+"d": "2026-12-28T21:57:00+00:00"
+},
+{
+"t": "Szef MSZ Ukrainy rozmawiał z Radosławem Sikorskim. \"Jestem wdzięczny\"",
+"l": "https://wiadomosci.onet.pl/kraj/andrij-sybiha-rozmawial-z-radoslawem-sikorskim-padly-podziekowania/04frgk0",
+"z": "Onet",
+"d": "2026-12-28T21:46:49+00:00"
+},
 {
 "t": "Rosyjski wywiad grozi Polsce i Rumunii. \"W przypadku agresji NATO\"",
 "l": "https://wiadomosci.onet.pl/kraj/rosyjski-wywiad-grozi-polsce-i-rumunii-w-przypadku-agresji-nato/7e5cr6j",
@@ -104,12 +122,6 @@
 "d": "2026-12-28T12:49:00+00:00"
 },
 {
-"t": "Pijany kierowca Volvo staranował klub w Lublinie. Poszło o numerek",
-"l": "https://www.rmf24.pl/regiony/lublin/news-pijany-kierowca-volvo-staranowal-klub-w-lublinie-poszlo-o-nu,nIdn,1031973",
-"z": "RMF24",
-"d": "2026-12-28T12:44:00+00:00"
-},
-{
 "t": "Platforma „Dbaj o finanse” już dostępna - kolejny ważny krok dla rozwoju edukacji finansowej w Polsce",
 "l": "https://wiadomosci.onet.pl/kraj/platforma-dbaj-o-finanse-zmienia-edukacje-finansowa-w-polsce-sprawdz-co-oferuje/2fm8xxm",
 "z": "Onet",
@@ -132,21 +144,63 @@
 "l": "https://wiadomosci.onet.pl/kraj/anna-lewandowska-wspiera-grajmyrazem-sport-burzy-stereotypy-o-niepelnosprawnosci/z3836y1",
 "z": "Onet",
 "d": "2026-12-28T10:45:00+00:00"
-},
-{
-"t": "Fala komentarzy po ataku USA. \"Przywódcy Kuby popełnili poważny błąd\"",
-"l": "https://wiadomosci.onet.pl/kraj/fala-komentarzy-po-ataku-usa-przywodcy-kuby-popelnili-powazny-blad/hk2171s",
-"z": "Onet",
-"d": "2026-12-28T09:22:44+00:00"
-},
-{
-"t": "Stany Zjednoczone uderzyły w Kubę. Polskie MSZ zabrało głos",
-"l": "https://wiadomosci.onet.pl/kraj/stany-zjednoczone-uderzyly-na-kube-polskie-msz-zabralo-glos/6gj7cc7",
-"z": "Onet",
-"d": "2026-12-28T09:10:36+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Tysiące protestujących na ulicach Europy. Amerykanie ostrzegają przed demonstracjami",
+"l": "https://wiadomosci.onet.pl/swiat/protesty-po-ataku-usa-na-kube-departament-stanu-ostrzega-amerykanow/knc7vy2",
+"z": "Onet",
+"d": "2026-12-29T03:20:12+00:00"
+},
+{
+"t": "\"Prymitywne konstrukcje\". Źródła amerykańskiej stacji kwestionują zagrożenie kubańskich dronów",
+"l": "https://wiadomosci.onet.pl/swiat/atak-usa-na-kube-budzi-watpliwosci-media-drony-to-prymitywne-konstrukcje/8xv5xbk",
+"z": "Onet",
+"d": "2026-12-29T01:05:19+00:00"
+},
+{
+"t": "USA uderzają nie tylko na Kubie. Wojsko publikuje nagranie z cieśniny Ormuz",
+"l": "https://wiadomosci.onet.pl/swiat/usa-uderzyly-na-bliskim-wschodzie-celem-iranski-dron-morski-wideo/v2ed6pp",
+"z": "Onet",
+"d": "2026-12-29T00:31:23+00:00"
+},
+{
+"t": "Nie wszyscy krytykują atak USA na Kubę. \"Świat nie może dłużej tolerować tej zabójczej dyktatury\"",
+"l": "https://wiadomosci.onet.pl/swiat/atak-usa-na-kube-kolumbia-stanela-po-stronie-donalda-trumpa/sm2rx85",
+"z": "Onet",
+"d": "2026-12-28T23:38:12+00:00"
+},
+{
+"t": "\"Śmiechu wart\". Demokraci wątpią w twierdzenia Trumpa i żądają wyjaśnień po ataku USA na Kubie",
+"l": "https://wiadomosci.onet.pl/swiat/administracja-trumpa-pod-presja-demokratow-zadaja-wyjasnien-po-ataku-na-kube/0ecgxbg",
+"z": "Onet",
+"d": "2026-12-28T22:59:25+00:00"
+},
+{
+"t": "Wall Streat reaguje na atak na Kubę. „Trump chce odwrócić uwagę od Iranu”",
+"l": "https://www.rmf24.pl/fakty/ekonomia/news-wall-streat-reaguje-na-atak-na-kube-trump-chce-odwrocic-uwag,nIdn,1032030",
+"z": "RMF24",
+"d": "2026-12-28T22:56:00+00:00"
+},
+{
+"t": "Donald Tusk krytykuje spotkanie premiera Słowacji z Władimirem Putinem. Jest odpowiedź z Kremla",
+"l": "https://wiadomosci.onet.pl/swiat/kiryll-dmitrijew-reaguje-na-slowa-donalda-tuska-zamiescil-wpis/ntlydtb",
+"z": "Onet",
+"d": "2026-12-28T22:18:22+00:00"
+},
+{
+"t": "Kongresmeni chcą zablokować działania Donalda Trumpa na Kubie. Głosowanie w przyszłym tygodniu",
+"l": "https://wiadomosci.onet.pl/swiat/demokraci-chca-zablokowac-operacje-na-kubie-zapowiadaja-glosowanie/yw7cc3s",
+"z": "Onet",
+"d": "2026-12-28T21:22:30+00:00"
+},
+{
+"t": "„Nie potrzebujemy agresji na Kubę”. Demokraci chcą zatrzymać ataki USA",
+"l": "https://www.rmf24.pl/fakty/swiat/news-nie-potrzebujemy-agresji-na-kube-demokraci-chca-zatrzymac-at,nIdn,1032026",
+"z": "RMF24",
+"d": "2026-12-28T21:16:00+00:00"
+},
 {
 "t": "Bella Dawidowicz odeszła we śnie. Jej zwycięstwo w Konkursie Chopinowskim przeszło do historii",
 "l": "https://www.rmf24.pl/fakty/kultura/news-bella-dawidowicz-odeszla-we-snie-jej-zwyciestwo-w-konkursie-,nIdn,1032020",
@@ -214,30 +268,6 @@
 "d": "2026-12-28T18:35:16+00:00"
 },
 {
-"t": "Prezydent Kuby grzmi. Padła odpowiedź na groźby Trumpa [RELACJA NA ŻYWO]",
-"l": "https://wiadomosci.onet.pl/swiat/usa-uderzyly-na-kube-donald-trump-stawia-ultimatum-relacja-na-zywo/q6f7y9e",
-"z": "Onet",
-"d": "2026-12-28T18:27:51+00:00"
-},
-{
-"t": "Lekcja z amerykańskiej napaści na Kubę dla świata: tylko bomba atomowa gwarantuje bezpieczeństwo",
-"l": "https://wiadomosci.onet.pl/swiat/atak-usa-na-kube-jurasz-ostrzega-przed-skutkami-dla-polski/fz9lvhw",
-"z": "Onet",
-"d": "2026-12-28T18:20:49+00:00"
-},
-{
-"t": "Donald Trump mógł powtórzyć jedną z największych porażek w historii USA. Uderzające podobieństwa [OPINIA]",
-"l": "https://wiadomosci.onet.pl/swiat/trump-moze-popelnic-blad-z-przeszlosci-stal-sie-ofiara-wlasnej-pychy-opinia/1wxrvts",
-"z": "Onet",
-"d": "2026-12-28T18:06:17+00:00"
-},
-{
-"t": "Premier Słowacji gościł w Moskwie. Ujawnia kulisy rozmowy z Putinem",
-"l": "https://wiadomosci.onet.pl/swiat/premier-slowacji-goscil-w-moskwie-ujawnia-kulisy-rozmowy-z-putinem/lz1r96v",
-"z": "Onet",
-"d": "2026-12-28T18:02:03+00:00"
-},
-{
 "t": "Dymisja w rządzie Ukrainy. Minister idzie do wojska",
 "l": "https://www.rmf24.pl/fakty/swiat/news-dymisja-w-rzadzie-ukrainy-minister-idzie-do-wojska,nIdn,1032006",
 "z": "RMF24",
@@ -250,18 +280,6 @@
 "d": "2026-12-28T17:35:00+00:00"
 },
 {
-"t": "Władimir Putin zarzuca Polsce nieprawdę. Chodzi o rosyjskiego drona",
-"l": "https://wiadomosci.onet.pl/swiat/wladimir-putin-zarzuca-polsce-nieprawde-chodzi-o-rosyjskiego-drona/jzw4wzs",
-"z": "Onet",
-"d": "2026-12-28T17:28:52+00:00"
-},
-{
-"t": "Prezydent Finlandii rozmawiał z Putinem. Rosyjski prezydent przeprosił. \"Rzadka okoliczność\"",
-"l": "https://wiadomosci.onet.pl/swiat/prezydent-finlandii-rozmawial-z-putinem-rosyjski-prezydent-przeprosil/y9d6rnw",
-"z": "Onet",
-"d": "2026-12-28T17:20:12+00:00"
-},
-{
 "t": "Wołodymyr Zełenski wskazał najbliższy cel Putina. „Atak w ciągu 48 godzin”",
 "l": "https://www.rmf24.pl/fakty/swiat/news-wolodymyr-zelenski-wskazal-najblizszy-cel-putina-atak-w-ciag,nIdn,1031999",
 "z": "RMF24",
@@ -272,24 +290,6 @@
 "l": "https://www.rmf24.pl/fakty/swiat/news-putina-mozna-sledzic-przez-sportowa-aplikacje-le-monde-opisu,nIdn,1032000",
 "z": "RMF24",
 "d": "2026-12-28T16:39:00+00:00"
-},
-{
-"t": "Fico ma propozycje po spotkaniu z Putinem. Tusk odpowiada",
-"l": "https://www.rmf24.pl/fakty/swiat/news-fico-ma-propozycje-po-spotkaniu-z-putinem-tusk-odpowiada,nIdn,1032002",
-"z": "RMF24",
-"d": "2026-12-28T16:34:00+00:00"
-},
-{
-"t": "Donald Tusk zwrócił się do premiera Słowacji. \"To wyłącznie twoja opinia\"",
-"l": "https://wiadomosci.onet.pl/swiat/donald-tusk-zwrocil-sie-do-roberta-fico-to-wylacznie-twoja-opinia/shxqcec",
-"z": "Onet",
-"d": "2026-12-28T16:06:07+00:00"
-},
-{
-"t": "„Najgłupszą rzeczą, jaką można zrobić”. Trump zwrócił się do Kuby",
-"l": "https://www.rmf24.pl/fakty/swiat/news-najglupsza-rzecza-jaka-mozna-zrobic-trump-zwrocil-sie-do-kub,nIdn,1031994",
-"z": "RMF24",
-"d": "2026-12-28T15:05:00+00:00"
 }
 ],
 "religia": [
@@ -310,6 +310,12 @@
 "l": "https://www.vaticannews.va/pl/kosciol/news/2026-12/biskupi-kuby-i-usa-apeluja-o-pokoj-dobro-narodu-ponad-wszelkimi.html",
 "z": "Vatican News",
 "d": "2026-12-28T17:14:00+00:00"
+},
+{
+"t": "Kościół jubileuszowy w Roku Jakubowym w Łańcuchowie",
+"l": "https://archidiecezjalubelska.pl/blog/kosciol-jubileuszowy-w-roku-jakubowym-w-lancuchowie/",
+"z": "Archidiecezja Lubelska",
+"d": "2026-12-28T17:05:00+00:00"
 },
 {
 "t": "Nekrologi: śp. Andrzej Rybak",
@@ -436,12 +442,6 @@
 "l": "https://archidiecezjalubelska.pl/blog/list-pasterski-konferencji-episkopatu-polski-na-swieto-swietej-rodziny-2026/",
 "z": "Archidiecezja Lubelska",
 "d": "2026-12-26T17:00:08+00:00"
-},
-{
-"t": "Wspaniała Mała Armia Janosika na Pasterce w Łagiewnikach. Bazylika wypełniona po brzegi",
-"l": "https://stacja7.pl/z-kraju/wspaniala-mala-armia-janosika-na-pasterce-w-lagiewnikach-bazylika-wypelniona-po-brzegi/",
-"z": "Stacja7",
-"d": "2026-12-26T13:13:13+00:00"
 }
 ],
 "rolnicze": [
