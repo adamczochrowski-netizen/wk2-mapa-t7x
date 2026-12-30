@@ -1,6 +1,24 @@
 {
-"zaktualizowano": "2026-12-29T20:21:18+00:00",
+"zaktualizowano": "2026-12-30T01:29:26+00:00",
 "polska": [
+{
+"t": "Poznań w 2026 roku. Rozwój miasta z myślą o mieszkańcach",
+"l": "https://wiadomosci.onet.pl/kraj/poznan-zmienia-sie-na-plus-przeglad-najwazniejszych-inwestycji-roku/b1cdzyg",
+"z": "Onet",
+"d": "2026-12-29T23:00:00+00:00"
+},
+{
+"t": "Covid i grypa uderzą jednocześnie. Wirusolog wskazuje, kiedy",
+"l": "https://www.rmf24.pl/fakty/polska/news-covid-i-grypa-uderza-jednoczesnie-wirusolog-wskazuje-kiedy,nIdn,1032187",
+"z": "RMF24",
+"d": "2026-12-29T20:48:00+00:00"
+},
+{
+"t": "Polski rząd odpowiada na groźby Rosji. „My będziemy decydować”",
+"l": "https://www.rmf24.pl/fakty/polska/news-polski-rzad-odpowiada-na-grozby-rosji-my-bedziemy-decydowac,nIdn,1032184",
+"z": "RMF24",
+"d": "2026-12-29T20:39:00+00:00"
+},
 {
 "t": "Kłopoty I prezesa SN. Jest zawiadomienie. \"Jak komuś pasuje rola »kapciowego«, to jego wybór\"",
 "l": "https://wiadomosci.onet.pl/kraj/klopoty-i-prezesa-sn-jest-zawiadomienie-w-sprawie-zbigniewa-kapinskiego/3x4z2tp",
@@ -110,18 +128,6 @@
 "d": "2026-12-29T13:56:00+00:00"
 },
 {
-"t": "Nietypowi lokatorzy na warszawskim Bródnie. Strażnicy rozmontowali szafę i oniemieli",
-"l": "https://www.rmf24.pl/regiony/warszawa/news-nietypowi-lokatorzy-na-warszawskim-brodnie-straznicy-rozmont,nIdn,1032126",
-"z": "RMF24",
-"d": "2026-12-29T13:37:00+00:00"
-},
-{
-"t": "Andrzej Pilecki nie żyje. „Kustosz pamięci o legendarnym ojcu”",
-"l": "https://www.rmf24.pl/fakty/polska/news-andrzej-pilecki-nie-zyje-kustosz-pamieci-o-legendarnym-ojcu,nIdn,1032123",
-"z": "RMF24",
-"d": "2026-12-29T13:26:00+00:00"
-},
-{
 "t": "Zamieszanie po słowach posła Konfederacji. Bronią go partyjni koledzy",
 "l": "https://wiadomosci.onet.pl/kraj/zamieszanie-po-slowach-posla-konfederacji-bronia-go-partyjni-koledzy/4zqgt7f",
 "z": "Onet",
@@ -138,15 +144,63 @@
 "l": "https://wiadomosci.onet.pl/kraj/posel-konfederacji-tlumaczy-slowa-o-koalicji-z-tuskiem-nie-chcemy/8lwnpjn",
 "z": "Onet",
 "d": "2026-12-29T12:02:51+00:00"
-},
-{
-"t": "Premier zabrał głos w sprawie ataku USA. \"Nie jest naszą rolą oceniać\"",
-"l": "https://wiadomosci.onet.pl/kraj/premier-zabral-glos-w-sprawie-ataku-usa-nie-jest-nasza-rola-oceniac/qt9dmed",
-"z": "Onet",
-"d": "2026-12-29T11:32:04+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Tajne narady w Białym Domu. Trump usłyszał o możliwym ataku z Kuby na jego rezydencję",
+"l": "https://wiadomosci.onet.pl/swiat/donald-trump-mial-dostac-ostrzezenie-jednym-z-celow-jego-rezydencja/89xx13t",
+"z": "Onet",
+"d": "2026-12-30T00:21:42+00:00"
+},
+{
+"t": "Partia Viktora Orbana żąda wyjaśnień od Brukseli. Chodzi o kulisy wyborów",
+"l": "https://wiadomosci.onet.pl/swiat/burza-na-wegrzech-z-bruksela-w-tle-partia-viktora-orbana-pyta-o-wybory/n7f6xl8",
+"z": "Onet",
+"d": "2026-12-29T23:05:56+00:00"
+},
+{
+"t": "Kim Dzong Un ma „nadal pozytywne uczucia” wobec Donalda Trumpa",
+"l": "https://www.rmf24.pl/fakty/swiat/news-kim-dzong-un-ma-nadal-pozytywne-uczucia-wobec-donalda-trumpa,nIdn,1032191",
+"z": "RMF24",
+"d": "2026-12-29T22:49:00+00:00"
+},
+{
+"t": "Zderzenie myśliwców F-16 na lotnisku w USA. Maszyny stanęły w ogniu",
+"l": "https://wiadomosci.onet.pl/swiat/zderzenie-mysliwcow-f-16-na-lotnisku-w-usa-maszyny-stanely-w-ogniu/gg6qbmj",
+"z": "Onet",
+"d": "2026-12-29T22:16:31+00:00"
+},
+{
+"t": "USA: Dwa myśliwce F-16 zderzyły się na lotnisku",
+"l": "https://www.rmf24.pl/fakty/swiat/news-usa-dwa-mysliwce-f-16-zderzyly-sie-na-lotnisku,nIdn,1032190",
+"z": "RMF24",
+"d": "2026-12-29T22:00:00+00:00"
+},
+{
+"t": "Dudinka na Syberii zamarza, ale dzieci pojadą do Soczi na ferie",
+"l": "https://www.rmf24.pl/fakty/swiat/news-dudinka-na-syberii-zamarza-ale-dzieci-pojada-do-soczi-na-fer,nIdn,1032189",
+"z": "RMF24",
+"d": "2026-12-29T21:45:00+00:00"
+},
+{
+"t": "Pierwszy taki wyciek w historii AI. Ktoś włamał się do modeli Google’a",
+"l": "https://wiadomosci.onet.pl/swiat/wlamanie-do-modeli-ai-od-googlea-jest-komunikat-dla-uzytkownikow/mm3ytkq",
+"z": "Onet",
+"d": "2026-12-29T21:44:58+00:00"
+},
+{
+"t": "Prezydent Finlandii proponuje zmianę w sprawie Putina. \"Musimy porzucić to przekonanie\"",
+"l": "https://wiadomosci.onet.pl/swiat/prezydent-finlandii-proponuje-zmiane-w-sprawie-putina-musimy-porzucic-to-przekonanie/fjftx2x",
+"z": "Onet",
+"d": "2026-12-29T20:52:01+00:00"
+},
+{
+"t": "Wołodymyr Zełenski ostrzega przed planem Rosji. \"Potwierdzają się informacje wywiadu\"",
+"l": "https://wiadomosci.onet.pl/swiat/zelenski-ostrzega-przed-planem-rosji-potwierdzaja-sie-informacje-wywiadu/x26xj0r",
+"z": "Onet",
+"d": "2026-12-29T20:36:40+00:00"
+},
 {
 "t": "Noworoczny koncert w Wiedniu poprowadzi Rosjanin. „Muzyka nas łączy”",
 "l": "https://www.rmf24.pl/fakty/swiat/news-noworoczny-koncert-w-wiedniu-poprowadzi-rosjanin-muzyka-nas-,nIdn,1032176",
@@ -236,60 +290,6 @@
 "l": "https://wiadomosci.onet.pl/swiat/powstrzymac-nieobliczalnego-prezydenta-amerykanski-senator-uderza-w-trumpa/bgh3dgq",
 "z": "Onet",
 "d": "2026-12-29T16:54:46+00:00"
-},
-{
-"t": "Robert \"Madziar\" Brovdi: broń oparta na AI może wymknąć się spod kontroli człowieka i sama decydować, kto jest wrogiem",
-"l": "https://wiadomosci.onet.pl/swiat/ukrainski-dowodca-ostrzega-przed-ai-bedzie-sama-decydowac-kto-jest-celem/bpq0rzc",
-"z": "Onet",
-"d": "2026-12-29T16:45:31+00:00"
-},
-{
-"t": "Miażdżący sondaż dla Trumpa po ataku na Kubę. Wynik dobija do 90 procent",
-"l": "https://wiadomosci.onet.pl/swiat/miazdzacy-sondaz-dla-trumpa-po-ataku-na-kube-wynik-dobija-do-90-procent/9l1plm9",
-"z": "Onet",
-"d": "2026-12-29T16:18:53+00:00"
-},
-{
-"t": "Atak USA na Kubę: Putin odbył rozmowę z prezydentem Miguelem Díaz-Canelem",
-"l": "https://www.rmf24.pl/fakty/swiat/news-atak-usa-na-kube-putin-odbyl-rozmowe-z-prezydentem-miguelem-,nIdn,1032148",
-"z": "RMF24",
-"d": "2026-12-29T16:07:00+00:00"
-},
-{
-"t": "Władimir Putin zadzwonił do prezydenta Kuby. \"Wyraził fundamentalną ocenę\"",
-"l": "https://wiadomosci.onet.pl/swiat/wladimir-putin-zadzwonil-do-prezydenta-kuby-wyrazil-fundamentalna-ocene/dkg1ms2",
-"z": "Onet",
-"d": "2026-12-29T15:40:13+00:00"
-},
-{
-"t": "Trump straszy umową o chipach, która wejdzie w życie 1 stycznia: doprowadzi do III wojny światowej",
-"l": "https://wiadomosci.onet.pl/swiat/dlaczego-chcemy-wszczac-konflikt-z-chinami-niepokojaca-wiadomosc-trumpa/3xjwdrj",
-"z": "Onet",
-"d": "2026-12-29T15:34:47+00:00"
-},
-{
-"t": "Kradli oszczędności Polaków dzięki deepfake’om. Ukraińskie służby rozbiły groźną grupę",
-"l": "https://www.rmf24.pl/fakty/swiat/news-kradli-oszczednosci-polakow-dzieki-deepfakeom-ukrainskie-slu,nIdn,1032147",
-"z": "RMF24",
-"d": "2026-12-29T15:33:00+00:00"
-},
-{
-"t": "Putin sprawdza, jak daleko jest w stanie się posunąć. Były brytyjski oficer: Europa może popełnić swój najpoważniejszy błąd [OPINIA]",
-"l": "https://wiadomosci.onet.pl/swiat/mroczna-prognoza-na-2027-r-brytyjski-oficer-tak-rosja-nas-testuje/vetc2lq",
-"z": "Onet",
-"d": "2026-12-29T15:23:46+00:00"
-},
-{
-"t": "Ukraina ma propozycję dla NATO. Mówi o \"pięciu krokach\"",
-"l": "https://wiadomosci.onet.pl/swiat/ukraina-ma-propozycje-dla-nato-mowi-o-pieciu-krokach/kn8hzyb",
-"z": "Onet",
-"d": "2026-12-29T15:19:04+00:00"
-},
-{
-"t": "Trump dziękuje sobie, Łukaszence, Putinowi i Zełenskiemu. Padły ważne daty",
-"l": "https://www.rmf24.pl/fakty/swiat/news-trump-dziekuje-sobie-lukaszence-putinowi-i-zelenskiemu-padly,nIdn,1032136",
-"z": "RMF24",
-"d": "2026-12-29T15:13:00+00:00"
 }
 ],
 "religia": [
@@ -542,12 +542,6 @@
 "d": "2026-12-29T10:00:00+00:00"
 },
 {
-"t": "Od 30 do 150 tys. zł dotacji dla KGW. Pieniądze można wydać na stroje ludowe",
-"l": "https://www.agrofakt.pl/od-30-do-150-tys-zl-dotacji-dla-kgw-pieniadze-mozna-wydac-na-stroje-ludowe/",
-"z": "Agrofakt",
-"d": "2026-12-29T09:47:18+00:00"
-},
-{
 "t": "Dzieci nie chcą gospodarstwa. Jak przepisać je obcej osobie i zabezpieczyć się na starość?",
 "l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-w-polsce/dzieci-nie-chca-gospodarstwa-jak-przepisac-je-obcej-osobie-i-zabezpieczyc-sie-na-starosc-2698054",
 "z": "Tygodnik Poradnik Rolniczy",
@@ -560,40 +554,28 @@
 "d": "2026-12-29T09:00:00+00:00"
 },
 {
-"t": "Ceny skupu w dół o 12,2%. Rolnicy chcą w 2027 roku zarabiać na plonach",
-"l": "https://www.agrofakt.pl/podsumowanie-rolnictwa-2026-oczekiwania-2027/",
-"z": "Agrofakt",
-"d": "2026-12-29T08:23:29+00:00"
-},
-{
-"t": "Rolnik ma gaśnice 4 i 6 kg. Skąd przekonanie o minimum 2 kg w ciągniku?",
-"l": "https://www.agrofakt.pl/wyposazenie-ciagnika-gasnica-apteczka-trojkat/",
-"z": "Agrofakt",
-"d": "2026-12-29T07:11:17+00:00"
-},
-{
-"t": "Ursus z turbo od Audi, BMW i Mercedesa. Tak rolnicy oceniali przeróbki",
-"l": "https://www.agrofakt.pl/ursus-z-turbo-opinie-rolnikow/",
-"z": "Agrofakt",
-"d": "2026-12-28T17:07:42+00:00"
-},
-{
-"t": "C-330 przy turze ma zaraz tył w górze. Jedna rzecz zmieni Ursusa",
-"l": "https://www.agrofakt.pl/ursus-c-330-tur-przeciwwaga-tuz/",
-"z": "Agrofakt",
-"d": "2026-12-28T16:52:35+00:00"
-},
-{
 "t": "Interwencyjny odbiór zwierząt – „wytyczne” z resortu dla policji",
 "l": "https://www.agropolska.pl/aktualnosci/polska/interwencyjny-odbior-zwierzat-wytyczne-z-resortu-dla-policji/",
 "z": "agroPolska",
 "d": "2026-12-28T15:22:23+00:00"
 },
 {
-"t": "3 000 zł mandatu za zimowy kurs Ursusem C-360. Rolnicy wciąż wpadają w tę pułapkę",
-"l": "https://www.agrofakt.pl/transport-bel-ursus-c-360-mandat-3000-zl-ile-moze-ciagnac/",
-"z": "Agrofakt",
-"d": "2026-12-28T13:56:24+00:00"
+"t": "Ratowali byki – pod zwierzętami zawaliła się podłoga",
+"l": "https://www.agropolska.pl/aktualnosci/polska/ratowali-byki-pod-zwierzetami-zawalila-sie-podloga/",
+"z": "agroPolska",
+"d": "2026-12-28T11:16:46+00:00"
+},
+{
+"t": "Zrównoważona produkcja mleka. Kto zapłaci rolnikom za ograniczenie emisji?",
+"l": "https://www.agropolska.pl/hodowla/bydlo/zrownowazona-produkcja-mleka-kto-zaplaci-rolnikom-za-ograniczenie-emisji/",
+"z": "agroPolska",
+"d": "2026-12-28T11:11:00+00:00"
+},
+{
+"t": "Dopłaty do stada podstawowego. ARiMR zmienia zasady w trakcie gry?",
+"l": "https://www.agropolska.pl/hodowla/trzoda-chlewna/doplaty-do-stada-podstawowego-arimr-zmienia-zasady-w-trakcie-gry/",
+"z": "agroPolska",
+"d": "2026-12-28T10:30:00+00:00"
 }
 ]
 }
