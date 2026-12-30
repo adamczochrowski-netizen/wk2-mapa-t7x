@@ -1,6 +1,102 @@
 {
-"zaktualizowano": "2026-12-30T16:54:38+00:00",
+"zaktualizowano": "2026-12-30T22:42:54+00:00",
 "polska": [
+{
+"t": "Zmarła Luiza Latkowska. Powstanka Warszawska miała 102 lata",
+"l": "https://www.rmf24.pl/fakty/polska/news-zmarla-luiza-latkowska-powstanka-warszawska-miala-102-lata,nIdn,1032327",
+"z": "RMF24",
+"d": "2026-12-30T22:16:00+00:00"
+},
+{
+"t": "Nawet 9900 zł kary za brak OC. Od stycznia kierowców czekają wyższe opłaty",
+"l": "https://www.rmf24.pl/fakty/ekonomia/news-nawet-9900-zl-kary-za-brak-oc-od-stycznia-kierowcow-czekaja-,nIdn,1032321",
+"z": "RMF24",
+"d": "2026-12-30T20:44:00+00:00"
+},
+{
+"t": "Ukraińcy uderzyli w lotniczą bazę w Rosji. Zniszczyli bombowiec",
+"l": "https://wiadomosci.onet.pl/kraj/ukraincy-uderzyli-w-baze-w-rosji-zniszczyli-bombowiec-su-34/m3zbefz",
+"z": "Onet",
+"d": "2026-12-30T20:22:01+00:00"
+},
+{
+"t": "Zapytali Polaków, z kim chcieliby spędzić sylwestra. Padły nazwiska polityków [SONDAŻ]",
+"l": "https://wiadomosci.onet.pl/kraj/zapytali-polakow-z-kim-chcieliby-spedzic-sylwestra-padly-nazwiska-politykow-sondaz/s6mj0j8",
+"z": "Onet",
+"d": "2026-12-30T20:06:18+00:00"
+},
+{
+"t": "Tragedia w gospodarstwie na Mazowszu. Wstępne ustalenia wskazują na atak byka",
+"l": "https://www.rmf24.pl/regiony/warszawa/news-tragedia-w-gospodarstwie-na-mazowszu-wstepne-ustalenia-wskaz,nIdn,1032318",
+"z": "RMF24",
+"d": "2026-12-30T20:05:00+00:00"
+},
+{
+"t": "Bogdan Święczkowski skierował pismo do Anny Korwin-Piotrowskiej. Uderzył w Donalda Tuska",
+"l": "https://wiadomosci.onet.pl/kraj/spor-o-tk-bogdan-swieczkowski-domaga-sie-przekazania-dokumentow/nw7q319",
+"z": "Onet",
+"d": "2026-12-30T19:25:31+00:00"
+},
+{
+"t": "Sylwester z Nawrockim czy Tuskiem? Polacy wskazali swojego faworyta",
+"l": "https://www.rmf24.pl/fakty/polityka/news-sylwester-z-nawrockim-czy-tuskiem-polacy-wskazali-swojego-fa,nIdn,1032311",
+"z": "RMF24",
+"d": "2026-12-30T19:05:00+00:00"
+},
+{
+"t": "Kreml przypomniał żądania dotyczące granic NATO. Radosław Sikorski ma inną propozycję",
+"l": "https://wiadomosci.onet.pl/kraj/lawrow-chce-powrotu-nato-do-granic-z-1997-r-sikorski-wskazal-inna-date/kqtzz87",
+"z": "Onet",
+"d": "2026-12-30T18:12:13+00:00"
+},
+{
+"t": "Góralski fasiąg z turystami wpadł do potoku. Siedem osób w szpitalu",
+"l": "https://www.rmf24.pl/regiony/zakopane/news-goralski-fasiag-z-turystami-wpadl-do-potoku-siedem-osob-w-sz,nIdn,1032307",
+"z": "RMF24",
+"d": "2026-12-30T18:10:00+00:00"
+},
+{
+"t": "Spółki Agory pozywają Metę. Żądają zapłaty 181 mln zł",
+"l": "https://wiadomosci.onet.pl/kraj/agora-pozywa-mete-za-reklamy-twierdzi-ze-stracila-na-tym-rynek/q9382mg",
+"z": "Onet",
+"d": "2026-12-30T18:09:39+00:00"
+},
+{
+"t": "Zmarł prof. Jerzy Strzelczyk, światowej rangi mediewista",
+"l": "https://www.rmf24.pl/regiony/poznan/news-zmarl-prof-jerzy-strzelczyk-swiatowej-rangi-mediewista,nIdn,1032305",
+"z": "RMF24",
+"d": "2026-12-30T18:01:00+00:00"
+},
+{
+"t": "Prezydent Karol Nawrocki powołał nowego członka RPP",
+"l": "https://www.rmf24.pl/fakty/ekonomia/news-prezydent-karol-nawrocki-powolal-nowego-czlonka-rpp,nIdn,1032303",
+"z": "RMF24",
+"d": "2026-12-30T17:49:00+00:00"
+},
+{
+"t": "Ponad 3 promile u kierowcy ciężarówki na S7. „Zabrakło skali”, policja pokazała nagranie",
+"l": "https://www.rmf24.pl/regiony/warszawa/news-ponad-3-promile-u-kierowcy-ciezarowki-na-s7-zabraklo-skali-p,nIdn,1032301",
+"z": "RMF24",
+"d": "2026-12-30T17:27:00+00:00"
+},
+{
+"t": "Duża część Polski nowy rok przywita w deszczu. Najnowsze prognozy na sylwestrową noc",
+"l": "https://wiadomosci.onet.pl/kraj/prognoza-na-sylwestrowa-noc-deszcz-obejmie-wiekszosc-wojewodztw-mapa/msb3mxz",
+"z": "Onet",
+"d": "2026-12-30T17:25:18+00:00"
+},
+{
+"t": "10-latek ranny w Wolsztynie. Chłopiec znalazł i podniósł petardę",
+"l": "https://www.rmf24.pl/regiony/news-10-latek-ranny-w-wolsztynie-chlopiec-znalazl-i-podniosl-peta,nIdn,1032299",
+"z": "RMF24",
+"d": "2026-12-30T17:05:00+00:00"
+},
+{
+"t": "Nowa decyzja prezydenta. Chodzi o skład Rady Polityki Pieniężnej",
+"l": "https://wiadomosci.onet.pl/kraj/karol-nawrocki-powolal-nowego-czlonka-rady-polityki-pienieznej/j75550d",
+"z": "Onet",
+"d": "2026-12-30T17:03:15+00:00"
+},
 {
 "t": "Po przerwie i katastrofie. „Katarzyna” znów będzie drążyć tunel pod Łodzią",
 "l": "https://www.rmf24.pl/regiony/lodz/news-po-przerwie-i-katastrofie-katarzyna-znow-bedzie-drazyc-tunel,nIdn,1032294",
@@ -20,18 +116,6 @@
 "d": "2026-12-30T15:44:00+00:00"
 },
 {
-"t": "Potrącił nastolatków w Czarnym Dunajcu i odjechał. Policja szuka kierowcy",
-"l": "https://www.rmf24.pl/regiony/zakopane/news-potracil-nastolatkow-w-czarnym-dunajcu-i-odjechal-policja-sz,nIdn,1032284",
-"z": "RMF24",
-"d": "2026-12-30T15:20:00+00:00"
-},
-{
-"t": "Zadowolony jak Polak? Nowy sondaż CBOS",
-"l": "https://www.rmf24.pl/fakty/polska/news-zadowolony-jak-polak-nowy-sondaz-cbos,nIdn,1032282",
-"z": "RMF24",
-"d": "2026-12-30T14:44:00+00:00"
-},
-{
 "t": "Janusz Korwin-Mikke puścił fajerwerki przy psie. Radna KO zawiadomi prokuraturę",
 "l": "https://wiadomosci.onet.pl/kraj/janusz-korwin-mikke-puscil-fajerwerki-przy-psie-radna-ko-zawiadamia-prokurature/1yxe83k",
 "z": "Onet",
@@ -44,28 +128,10 @@
 "d": "2026-12-30T14:05:00+00:00"
 },
 {
-"t": "Zwłoki dwójki małych dzieci znalezione w mieszkaniu. Makabra w Pyskowicach",
-"l": "https://www.rmf24.pl/regiony/slaskie/news-pyskowice-w-mieszkaniu-policja-znalazla-ciala-dwojki-malych-,nIdn,1032275",
-"z": "RMF24",
-"d": "2026-12-30T13:56:00+00:00"
-},
-{
-"t": "Tu kierowcy wpadają jeden po drugim. Najbardziej „zapracowane” odcinkowe pomiary prędkości",
-"l": "https://www.rmf24.pl/fakty/polska/news-tu-kierowcy-wpadaja-jeden-po-drugim-najbardziej-zapracowane-,nIdn,1032277",
-"z": "RMF24",
-"d": "2026-12-30T13:52:00+00:00"
-},
-{
 "t": "Polityk z otoczenia Mentzena ujawnia kulisy odejścia Berkowicza. \"Postanowił się ratować\"",
 "l": "https://wiadomosci.onet.pl/kraj/konrad-berkowicz-przechodzi-do-janusza-korwin-mikkego-znamy-kulisy/lmee429",
 "z": "Onet",
 "d": "2026-12-30T13:46:19+00:00"
-},
-{
-"t": "Rozpoznanie zażalenia ws. listu żelaznego dla Romanowskiego. Sędzia Turek wyłączona",
-"l": "https://www.rmf24.pl/fakty/polska/news-rozpoznanie-zazalenia-ws-listu-zelaznego-dla-romanowskiego-s,nIdn,1032274",
-"z": "RMF24",
-"d": "2026-12-30T13:26:00+00:00"
 },
 {
 "t": "Tak wyglądałby Sejm, gdyby wybory odbywały się w niedzielę. Kłopoty rządzącej koalicji [SONDAŻ]",
@@ -74,79 +140,127 @@
 "d": "2026-12-30T13:03:24+00:00"
 },
 {
-"t": "Były prezydent Ostrowca Świętokrzyskiego oskarżony. Korupcja i ukryte złote monety",
-"l": "https://www.rmf24.pl/regiony/kielce/news-byly-prezydent-ostrowca-swietokrzyskiego-oskarzony-korupcja-,nIdn,1032267",
-"z": "RMF24",
-"d": "2026-12-30T12:46:00+00:00"
-},
-{
-"t": "Ceny paliw w sylwestra. Oto najnowsze maksymalne stawki",
-"l": "https://www.rmf24.pl/fakty/ekonomia/news-ceny-paliw-w-sylwestra-oto-najnowsze-maksymalne-stawki,nIdn,1032268",
-"z": "RMF24",
-"d": "2026-12-30T12:44:00+00:00"
-},
-{
-"t": "Ministerstwo Finansów wyemitowało obligacje dla CPK",
-"l": "https://www.rmf24.pl/fakty/ekonomia/news-ministerstwo-finansow-wyemitowalo-obligacje-dla-cpk,nIdn,1032266",
-"z": "RMF24",
-"d": "2026-12-30T12:38:00+00:00"
-},
-{
 "t": "Rosja atakowała Ukrainę. RCB wydało nowy alert",
 "l": "https://wiadomosci.onet.pl/kraj/rosja-atakuje-ukraine-nowy-alert-rcb/1fbtx3k",
 "z": "Onet",
 "d": "2026-12-30T12:37:11+00:00"
-},
-{
-"t": "Prokuratura zdecydowała w sprawie śledztwa dotyczącego Daniela Obajtka. Chodzi o mieszkanie",
-"l": "https://wiadomosci.onet.pl/kraj/wraca-sprawa-mieszkania-daniela-obajtka-nowa-decyzja-prokuratury/sl8r6nb",
-"z": "Onet",
-"d": "2026-12-30T12:21:32+00:00"
-},
-{
-"t": "Śledztwo ws. mieszkania Daniela Obajtka umorzone. Nie wykazano powiązań",
-"l": "https://www.rmf24.pl/regiony/warszawa/news-sledztwo-ws-mieszkania-daniela-obajtka-umorzone-nie-wykazano,nIdn,1032262",
-"z": "RMF24",
-"d": "2026-12-30T12:09:00+00:00"
-},
-{
-"t": "Ksiądz ostro krytykuje kandydaturę Szymona Hołowni na ambasadora. Wskazał powody",
-"l": "https://wiadomosci.onet.pl/kraj/szymon-holownia-ambasadorem-w-watykanie-znany-ksiadz-ostro-krytykuje/nng731e",
-"z": "Onet",
-"d": "2026-12-30T11:58:19+00:00"
-},
-{
-"t": "Kulisy zmiany partyjnych barw przez Konrada Berkowicza. \"Taki to może być układ\"",
-"l": "https://wiadomosci.onet.pl/kraj/kulisy-zmiany-partyjnych-barw-przez-konrada-berkowicza-taki-to-moze-byc-uklad/87stcqj",
-"z": "Onet",
-"d": "2026-12-30T11:53:16+00:00"
-},
-{
-"t": "Sędzia kieruje pytania do Anny Korwin-Piotrowskiej. Żąda trzech rzeczy",
-"l": "https://wiadomosci.onet.pl/kraj/sedzia-kieruje-pytania-do-anny-korwin-piotrowskiej-zada-trzech-rzeczy/s6s99q8",
-"z": "Onet",
-"d": "2026-12-30T11:00:04+00:00"
-},
-{
-"t": "\"Oni się ciągle uczą\". Radosław Sikorski uderza w Pałac Prezydencki",
-"l": "https://wiadomosci.onet.pl/kraj/radoslaw-sikorski-o-ludziach-prezydenta-oni-sie-ciagle-ucza/wbxl26l",
-"z": "Onet",
-"d": "2026-12-30T10:56:08+00:00"
-},
-{
-"t": "Zapadła decyzja. Dymisja w rządzie po wyroku sądu",
-"l": "https://wiadomosci.onet.pl/kraj/zapadla-decyzja-dymisja-w-rzadzie-po-wyroku-sadu/l446xxl",
-"z": "Onet",
-"d": "2026-12-30T10:44:46+00:00"
-},
-{
-"t": "Rosjanie masowo przyjeżdżali do Polski. Dziennikarz: to było dla mnie sporym zaskoczeniem",
-"l": "https://wiadomosci.onet.pl/kraj/tak-rosjanie-mowia-na-polakow-zaskoczylo-mnie-to/xllh93c",
-"z": "Onet",
-"d": "2026-12-30T10:34:00+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Ponowne uderzenia na Iran możliwe w ciągu dni? Trump ściąga ludzi na naradę",
+"l": "https://www.rmf24.pl/fakty/swiat/news-ponowne-uderzenia-na-iran-mozliwe-w-ciagu-dni-trump-sciaga-l,nIdn,1032328",
+"z": "RMF24",
+"d": "2026-12-30T22:37:00+00:00"
+},
+{
+"t": "Vance milczy w sprawie Kuby. Wojny Trumpa mogą go kosztować Biały Dom",
+"l": "https://wiadomosci.onet.pl/swiat/wojny-trumpa-moga-kosztowac-j-d-vancea-bialy-dom/0rd04f3",
+"z": "Onet",
+"d": "2026-12-30T22:24:54+00:00"
+},
+{
+"t": "Atak bez celu? Ekspertka ostrzega ws. konsekwencji amerykańskiej polityki wobec Kuby",
+"l": "https://www.rmf24.pl/fakty/swiat/news-atak-bez-celu-ekspertka-ostrzega-ws-konsekwencji-amerykanski,nIdn,1032325",
+"z": "RMF24",
+"d": "2026-12-30T21:47:00+00:00"
+},
+{
+"t": "Rozpoczyna się noworoczne zawieszenie broni w Ukrainie",
+"l": "https://wiadomosci.onet.pl/swiat/rozpoczyna-sie-noworoczne-zawieszenie-broni-w-ukrainie/krzrep4",
+"z": "Onet",
+"d": "2026-12-30T21:28:39+00:00"
+},
+{
+"t": "Postępowiec z Doliny Krzemowej i gubernator z bastionu Republikanów. Zaczyna się wyścig o Biały Dom",
+"l": "https://wiadomosci.onet.pl/swiat/usa-demokraci-zaczynaja-wyscig-do-bialego-domu/ge16kbg",
+"z": "Onet",
+"d": "2026-12-30T21:09:47+00:00"
+},
+{
+"t": "Rozejm: Czas start. Putin szykuje przemówienie, ukraińskie wojsko apeluje do swoich obywateli",
+"l": "https://www.rmf24.pl/fakty/swiat/news-rozejm-czas-start-putin-szykuje-przemowienie-ukrainskie-wojs,nIdn,1032319",
+"z": "RMF24",
+"d": "2026-12-30T20:59:00+00:00"
+},
+{
+"t": "Prawniczka miała uwodzić dyplomatów USA. Trop prowadzi do Chin",
+"l": "https://wiadomosci.onet.pl/swiat/tingting-liu-uwodzila-dyplomatow-usa-miala-dzialac-dla-chrl/pnpmcph",
+"z": "Onet",
+"d": "2026-12-30T20:46:06+00:00"
+},
+{
+"t": "Szwedzi zamawiają fajerwerki w Polsce. W ich kraju to nielegalne",
+"l": "https://www.rmf24.pl/fakty/swiat/news-szwedzi-zamawiaja-fajerwerki-w-polsce-w-ich-kraju-to-nielega,nIdn,1032320",
+"z": "RMF24",
+"d": "2026-12-30T20:43:00+00:00"
+},
+{
+"t": "Muzycznej tradycji nie stanie się zadość. To wyraz solidarności z Ukrainą",
+"l": "https://www.rmf24.pl/fakty/swiat/news-muzycznej-tradycji-nie-stanie-sie-zadosc-to-wyraz-solidarnos,nIdn,1032322",
+"z": "RMF24",
+"d": "2026-12-30T20:35:00+00:00"
+},
+{
+"t": "Najważniejsi klienci „dojeni jak krowy”. Wyciekły słowa szefa luksusowych marek",
+"l": "https://www.rmf24.pl/fakty/swiat/news-najwazniejsi-klienci-dojeni-jak-krowy-wyciekly-slowa-szefa-l,nIdn,1032315",
+"z": "RMF24",
+"d": "2026-12-30T19:56:00+00:00"
+},
+{
+"t": "„Sniżano, wyjdź za mnie”. Muzyk odzyskał wolność i od razu się oświadczył",
+"l": "https://www.rmf24.pl/fakty/swiat/news-snizano-wyjdz-za-mnie-muzyk-odzyskal-wolnosc-i-od-razu-sie-o,nIdn,1032316",
+"z": "RMF24",
+"d": "2026-12-30T19:56:00+00:00"
+},
+{
+"t": "To konfetti, nie pocisk. Przejmujący odruch młodej gimnastyczki z Charkowa",
+"l": "https://www.rmf24.pl/fakty/swiat/news-to-konfetti-nie-pocisk-przejmujacy-odruch-mlodej-gimnastyczk,nIdn,1032314",
+"z": "RMF24",
+"d": "2026-12-30T19:36:00+00:00"
+},
+{
+"t": "Nowe zasady dla bezpieczeństwa młodych. Snapchat musi zapłacić miliony",
+"l": "https://www.rmf24.pl/fakty/swiat/news-nowe-zasady-dla-bezpieczenstwa-mlodych-snapchat-musi-zaplaci,nIdn,1032309",
+"z": "RMF24",
+"d": "2026-12-30T18:46:00+00:00"
+},
+{
+"t": "\"Widać jak bardzo chce pokoju\". Zełenski podsumował Putina",
+"l": "https://wiadomosci.onet.pl/swiat/widac-jak-bardzo-chce-pokoju-zelenski-podsumowal-putina/87dczzk",
+"z": "Onet",
+"d": "2026-12-30T18:42:59+00:00"
+},
+{
+"t": "\"Zostanie wyssana jak szpik kostny\". Elita branży AI ujawniła swoją pogardę dla ludzkości [OPINIA]",
+"l": "https://wiadomosci.onet.pl/swiat/szef-ai-w-meta-wyswiadczyl-nam-przysluge-nazywajac-nas-niedorozwojami-opinia/mfbjdj2",
+"z": "Onet",
+"d": "2026-12-30T18:38:47+00:00"
+},
+{
+"t": "Zełenski ostro reaguje na słowa Trumpa o Putinie. „Chce jedynie zadawać ból”",
+"l": "https://www.rmf24.pl/fakty/swiat/news-zelenski-ostro-reaguje-na-slowa-trumpa-o-putinie-chce-jedyni,nIdn,1032308",
+"z": "RMF24",
+"d": "2026-12-30T18:26:00+00:00"
+},
+{
+"t": "Tajny plan ws. wojny zniknął z Magdeburga. Czego obawiał się niemiecki minister?",
+"l": "https://www.rmf24.pl/fakty/swiat/news-tajny-plan-ws-wojny-zniknal-z-magdeburga-czego-obawial-sie-n,nIdn,1032306",
+"z": "RMF24",
+"d": "2026-12-30T17:50:00+00:00"
+},
+{
+"t": "Co dalej po ataku na Kubę? Trump ma marne szanse na zwycięstwo w grze, którą sam rozpoczął",
+"l": "https://wiadomosci.onet.pl/swiat/co-dalej-po-ataku-na-kube-trump-moze-sie-znalezc-w-podwojnym-impasie/dmyx1hl",
+"z": "Onet",
+"d": "2026-12-30T17:47:42+00:00"
+},
+{
+"t": "USA szykują kolejne rozmowy Rosji i Ukrainy",
+"l": "https://www.rmf24.pl/fakty/swiat/news-usa-szykuja-kolejne-rozmowy-rosji-i-ukrainy,nIdn,1032298",
+"z": "RMF24",
+"d": "2026-12-30T16:57:00+00:00"
+},
 {
 "t": "Moskwa i Kijów porozumiały się w jednej kwestii. Dotyczy tysiąca Rosjan i Ukraińców",
 "l": "https://wiadomosci.onet.pl/swiat/uzgodniono-kolejna-wymiane-po-500-jencow-wojennych-z-rosja/hjjznn2",
@@ -158,24 +272,6 @@
 "l": "https://wiadomosci.onet.pl/swiat/wladimir-putin-pochwalil-donalda-trumpa-kreml-ujawnia-kulisy-ostatniej-rozmowy/52jvdkm",
 "z": "Onet",
 "d": "2026-12-30T16:49:33+00:00"
-},
-{
-"t": "Kreml postraszył Elona Muska? „WSJ” tropi sprawę Starlinków",
-"l": "https://www.rmf24.pl/fakty/swiat/news-kreml-postraszyl-elona-muska-wsj-tropi-sprawe-starlinkow,nIdn,1032297",
-"z": "RMF24",
-"d": "2026-12-30T16:42:00+00:00"
-},
-{
-"t": "Co z przechwytywaniem rosyjskich dronów? „Jeśli kurs prowadzi w kierunku Polski...”",
-"l": "https://www.rmf24.pl/fakty/swiat/news-co-z-przechwytywaniem-rosyjskich-dronow-jesli-kurs-prowadzi-,nIdn,1032296",
-"z": "RMF24",
-"d": "2026-12-30T16:39:00+00:00"
-},
-{
-"t": "W centrum biurowym w Kijowie doszło do eksplozji",
-"l": "https://www.rmf24.pl/fakty/swiat/news-w-centrum-biurowym-w-kijowie-doszlo-do-eksplozji,nIdn,1032293",
-"z": "RMF24",
-"d": "2026-12-30T16:27:00+00:00"
 },
 {
 "t": "Rosja traci wpływy na Bałkanach, ale nie składa broni. Albania ostrzega przed działaniami Kremla",
@@ -190,109 +286,19 @@
 "d": "2026-12-30T15:58:46+00:00"
 },
 {
-"t": "Dwóch naukowców nie żyje. Stali za irańskim programem broni chemicznej?",
-"l": "https://www.rmf24.pl/fakty/swiat/news-dwoch-naukowcow-nie-zyje-stali-za-iranskim-programem-broni-c,nIdn,1032287",
-"z": "RMF24",
-"d": "2026-12-30T15:30:00+00:00"
-},
-{
 "t": "Wołodymyr Zełenski poinformował o powrocie z Rosji 350 Ukraińców. \"Jestem wdzięczny\"",
 "l": "https://wiadomosci.onet.pl/swiat/ukraina-odzyskala-350-jencow-to-trzeci-etap-wielkiej-wymiany-z-rosja/xrl6lr0",
 "z": "Onet",
 "d": "2026-12-30T15:21:18+00:00"
-},
-{
-"t": "Największa wymiana jeńców wojennych. Trump: Właśnie rozmawiałem z Putinem",
-"l": "https://www.rmf24.pl/fakty/swiat/news-najwieksza-wymiana-jencow-wojennych-trump-wlasnie-rozmawiale,nIdn,1032281",
-"z": "RMF24",
-"d": "2026-12-30T14:47:00+00:00"
-},
-{
-"t": "Nawet 176 reform to za mało, by zadowolić Trumpa. Liczył na gospodarczą \"terapię szokową\" na Kubie",
-"l": "https://wiadomosci.onet.pl/swiat/176-reform-to-za-malo-by-zadowolic-trumpa-liczyl-na-gospodarcza-terapie-szokowa-na/hcm7wgd",
-"z": "Onet",
-"d": "2026-12-30T14:26:26+00:00"
-},
-{
-"t": "Firmy uciekają, mieszkańcy liczą pieniądze. Nad rosyjską gospodarkę nadciąga burza. \"Nie ma już nic do zaoferowania\" [OPINIA]",
-"l": "https://wiadomosci.onet.pl/swiat/firmy-uciekaja-mieszkancy-licza-pieniadze-nad-rosyjska-gospodarke-nadciaga-burza/glc5dzw",
-"z": "Onet",
-"d": "2026-12-30T14:12:01+00:00"
-},
-{
-"t": "Chiński smok pręży muskuły przed światem, ale słabnie u siebie. \"Nigdy wcześniej nie miało to miejsca\"",
-"l": "https://wiadomosci.onet.pl/swiat/chinski-smok-prezy-muskuly-przed-swiatem-ale-slabnie-u-siebie-nigdy-wczesniej-nie/xepdnrl",
-"z": "Onet",
-"d": "2026-12-30T14:10:45+00:00"
-},
-{
-"t": "Donald Trump rozmawiał z Putinem o wojnie w Ukrainie. \"Mam silne przekonanie\"",
-"l": "https://wiadomosci.onet.pl/swiat/donald-trump-rozmawial-z-wladimirem-putinem-mam-przekonanie-ze-chcialby-zakonczyc/tz2xzzn",
-"z": "Onet",
-"d": "2026-12-30T14:01:37+00:00"
-},
-{
-"t": "Przemilczana katastrofa. Mieszkańcy indyjskiego regionu walczą o przetrwanie. \"Całe zbiory uschły\"",
-"l": "https://wiadomosci.onet.pl/swiat/cicha-katastrofa-w-indiach-ludziom-grozi-smierc-z-glodu/0wr9ke8",
-"z": "Onet",
-"d": "2026-12-30T13:58:40+00:00"
-},
-{
-"t": "Geografia strachu. \"Kto mieszka w pobliżu obwodu królewieckiego, ten wie, że »niskie ryzyko« to jednak ryzyko\" [OPINIA]",
-"l": "https://wiadomosci.onet.pl/swiat/niemal-kazdy-kraj-sie-czegos-boi-jest-na-to-lekarstwo-stare-jak-swiat-opinia/7fhcxw9",
-"z": "Onet",
-"d": "2026-12-30T13:34:44+00:00"
-},
-{
-"t": "Rozpoczęło się spotkanie Ukraińców i Rosjan na Białorusi. Chodzi o jeńców",
-"l": "https://wiadomosci.onet.pl/swiat/rozpoczelo-sie-spotkanie-ukraincow-i-rosjan-na-bialorusi-chodzi-o-jencow/39p4kp0",
-"z": "Onet",
-"d": "2026-12-30T13:31:43+00:00"
-},
-{
-"t": "Polska wołowina może mieć problem z eksportem. Winę ponosi ministerstwo klimatu?",
-"l": "https://www.rmf24.pl/fakty/swiat/news-polska-wolowina-moze-miec-problem-z-eksportem-wine-ponosi-mi,nIdn,1032269",
-"z": "RMF24",
-"d": "2026-12-30T12:44:00+00:00"
-},
-{
-"t": "Zgromadzili się na parkingu. Wkrótce żołnierze zaalarmowali policję",
-"l": "https://www.rmf24.pl/fakty/swiat/news-zgromadzili-sie-na-parkingu-wkrotce-zolnierze-zaalarmowali-p,nIdn,1032263",
-"z": "RMF24",
-"d": "2026-12-30T12:22:00+00:00"
-},
-{
-"t": "Rosja nie chce Polski i Włoch przy stole negocjacyjnym. Sprzeciw Putina",
-"l": "https://www.rmf24.pl/fakty/swiat/news-rosja-nie-chce-polski-i-wloch-przy-stole-negocjacyjnym-sprze,nIdn,1032261",
-"z": "RMF24",
-"d": "2026-12-30T12:05:00+00:00"
-},
-{
-"t": "Ukraina zaatakowała Lgow. Są zabici i ranni, gubernator pisze o „ludobójstwie”",
-"l": "https://www.rmf24.pl/fakty/swiat/news-ukraina-zaatakowala-lgow-sa-zabici-i-ranni-gubernator-pisze-,nIdn,1032260",
-"z": "RMF24",
-"d": "2026-12-30T12:00:00+00:00"
-},
-{
-"t": "Bryan Adams z nowym obywatelstwem. Wszystko zaczęło się w dniu koncertu",
-"l": "https://www.rmf24.pl/fakty/kultura/news-bryan-adams-z-nowym-obywatelstwem-wszystko-zaczelo-sie-w-dni,nIdn,1032259",
-"z": "RMF24",
-"d": "2026-12-30T11:58:00+00:00"
-},
-{
-"t": "„Śledzę z głębokim zaniepokojeniem”. Pilny apel papieża",
-"l": "https://www.rmf24.pl/fakty/swiat/news-sledze-z-glebokim-zaniepokojeniem-pilny-apel-papieza,nIdn,1032251",
-"z": "RMF24",
-"d": "2026-12-30T11:09:00+00:00"
-},
-{
-"t": "Cios w zbrojeniówkę Moskwy. Turcja pozbywa się systemów S-400",
-"l": "https://www.rmf24.pl/fakty/swiat/news-cios-w-zbrojeniowke-moskwy-turcja-pozbywa-sie-systemow-s-400,nIdn,1032238",
-"z": "RMF24",
-"d": "2026-12-30T10:20:00+00:00"
 }
 ],
 "religia": [
+{
+"t": "W 2026 roku na świecie zabito 21 osób zaangażowanych w duszpasterstwo",
+"l": "https://www.vaticannews.va/pl/swiat/news/2026-12/raport-fides-o-kaplanach-ktorzy-zgineli-w-2026.html",
+"z": "Vatican News",
+"d": "2026-12-30T17:21:00+00:00"
+},
 {
 "t": "Trujillo w Peru. Dzieci pozbawione dzieciństwa odnajdują rodzinę",
 "l": "https://www.vaticannews.va/pl/kosciol/news/2026-12/centrum-opieki-i-edukacji-rodziny-w-peru-pomaga-sierotom.html",
@@ -390,12 +396,6 @@
 "d": "2026-12-30T09:13:00+00:00"
 },
 {
-"t": "Taize Łódź: pierwsza wspólna modlitwa o pokój",
-"l": "https://www.vaticannews.va/pl/kosciol/news/2026-12/taize-lodz-2026-pierwsza-wspolna-modlitwa-o-pokoj.html",
-"z": "Vatican News",
-"d": "2026-12-30T08:11:00+00:00"
-},
-{
 "t": "„Za miłość się nie płaci”. Hospicjum w Wilnie z nagrodą watykańską",
 "l": "https://stacja7.pl/ze-swiata/za-milosc-sie-nie-placi-hospicjum-w-wilnie-z-nagroda-watykanska/",
 "z": "Stacja7",
@@ -446,6 +446,24 @@
 ],
 "rolnicze": [
 {
+"t": "Rolnicy alarmują: koszty nawożenia uderzają w produkcję zbóż",
+"l": "https://www.agropolska.pl/aktualnosci/europa/rolnicy-alarmuja-koszty-nawozenia-uderzaja-w-produkcje-zboz/",
+"z": "agroPolska",
+"d": "2026-12-30T20:16:01+00:00"
+},
+{
+"t": "Zacznie się od 1 stycznia. Urzędnicy porównają liczniki wody z rachunkami za szambo. Posypią się grzywny do 5000 zł",
+"l": "https://www.agrofakt.pl/kontrola-szamba-rachunki-za-wode/",
+"z": "Agrofakt",
+"d": "2026-12-30T18:28:11+00:00"
+},
+{
+"t": "Rolnik ma o 5 krów mniej i zimą ratuje stado rzepą. Przed Sylwestrem prosi o jedno",
+"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/komenatrze-rolnikow/rolnik-ma-o-5-krow-mniej-i-zima-ratuje-stado-rzepa-przed-sylwestrem-prosi-o-jedno-2697993",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2026-12-30T17:00:00+00:00"
+},
+{
 "t": "Mają tylko 30 arów własnej ziemi, a utrzymują 750 owiec. Ktoś potrzebował pomocy przy koszeniu 100 ha",
 "l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-w-polsce/zaczynali-od-150-owiec-dzis-maja-ich-okolo-750-wypasaja-je-w-miejscu-ktore-moze-zaskoczyc-2697271",
 "z": "Tygodnik Poradnik Rolniczy",
@@ -476,13 +494,13 @@
 "d": "2026-12-30T14:00:00+00:00"
 },
 {
-"t": "Gminy sprawdzają szamba i rachunki za wodę. Grozi nawet 5000 zł grzywny",
-"l": "https://www.agrofakt.pl/kontrola-szamba-rachunki-za-wode-2/",
+"t": "Kontrola szamba w 2027. Ten jeden szczegół może zdecydować o karze",
+"l": "https://www.agrofakt.pl/ontrola-szamba-2027/",
 "z": "Agrofakt",
 "d": "2026-12-30T13:48:36+00:00"
 },
 {
-"t": "Ponad 603 mln zł dla rolników. ARiMR podsumowała pięć jesiennych naborów",
+"t": "ARiMR wypłaciła ponad 603 mln zł. Czy wszyscy rolnicy mają już pieniądze?",
 "l": "https://www.agrofakt.pl/pomoc-krajowa-dla-rolnikow/",
 "z": "Agrofakt",
 "d": "2026-12-30T13:11:04+00:00"
@@ -524,7 +542,7 @@
 "d": "2026-12-30T12:11:28+00:00"
 },
 {
-"t": "Ursus ma OC, a przyczepa nie? Od stycznia grozi za to nawet 1650 zł",
+"t": "Ursus ma 40 lat. Brak OC młodszej przyczepy może kosztować 1650 zł",
 "l": "https://www.agrofakt.pl/oc-przyczepy-rolniczej-2027-oplaty/",
 "z": "Agrofakt",
 "d": "2026-12-30T12:07:42+00:00"
@@ -566,12 +584,6 @@
 "d": "2026-12-30T10:00:00+00:00"
 },
 {
-"t": "Polagra Premiery 2027. Nowe maszyny, pokazy i tysiąc sołtysek. Mamy dla Czytelników darmowe bilety",
-"l": "https://www.tygodnik-rolniczy.pl/wiadomosci-rolnicze/rolnictwo-w-polsce/polagra-premiery-2027-nowe-maszyny-pokazy-i-tysiac-soltysek-mamy-dla-was-darmowe-bilety-2698109",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-30T09:15:00+00:00"
-},
-{
 "t": "11. ognisko ASF w Polsce. Tym razem w woj. w warmińsko-mazurskim.",
 "l": "https://www.agropolska.pl/hodowla/trzoda-chlewna/11-ognisko-asf-w-polsce-tym-razem-w-woj-w-warminsko-mazurskim/",
 "z": "agroPolska",
@@ -582,18 +594,6 @@
 "l": "https://www.agropolska.pl/prawo-i-pieniadze/wiesci-z-krus-na-2027-r-wyzsza-skladka-zdrowotna/",
 "z": "agroPolska",
 "d": "2026-12-30T07:30:00+00:00"
-},
-{
-"t": "Jemy mało wołowiny. Eksport pochłania nawet 85% krajowej produkcji",
-"l": "https://www.agropolska.pl/hodowla/bydlo/jemy-malo-wolowiny-eksport-pochlania-nawet-85-krajowej-produkcji/",
-"z": "agroPolska",
-"d": "2026-12-29T15:06:10+00:00"
-},
-{
-"t": "Izby: państwowa ziemia – dla gospodarstw rodzinnych",
-"l": "https://www.agropolska.pl/aktualnosci/polska/izby-panstwowa-ziemia-dla-gospodarstw-rodzinnych/",
-"z": "agroPolska",
-"d": "2026-12-29T13:33:30+00:00"
 }
 ]
 }
