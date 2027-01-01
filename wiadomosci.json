@@ -1,6 +1,18 @@
 {
-"zaktualizowano": "2026-12-31T20:06:25+00:00",
+"zaktualizowano": "2027-01-01T01:33:13+00:00",
 "polska": [
+{
+"t": "Polska wita Nowy Rok. Tak wyglądał sylwester [GALERIA ZDJĘĆ]",
+"l": "https://wiadomosci.onet.pl/kraj/wybila-polnoc-witamy-2027-rok/1mcs9de",
+"z": "Onet",
+"d": "2026-12-31T23:00:23+00:00"
+},
+{
+"t": "Robbie Williams, Maryla Rodowicz, Doda i wielu innych. Sylwestrowe szaleństwo w Katowicach",
+"l": "https://www.rmf24.pl/regiony/slaskie/news-robbie-williams-maryla-rodowicz-doda-i-wielu-innych-sylwestr,nIdn,1032408",
+"z": "RMF24",
+"d": "2026-12-31T20:42:00+00:00"
+},
 {
 "t": "Dwie osoby nie żyją. Tragiczny wypadek drogowy w Sylwestra",
 "l": "https://www.rmf24.pl/regiony/szczecin/news-dwie-osoby-nie-zyja-tragiczny-wypadek-drogowy-w-sylwestra,nIdn,1032405",
@@ -122,12 +134,6 @@
 "d": "2026-12-31T13:34:00+00:00"
 },
 {
-"t": "Mężczyzna podpalił drzwi dyskoteki. W środku było 400 osób",
-"l": "https://www.rmf24.pl/regiony/wroclaw/news-mezczyzna-podpalil-drzwi-dyskoteki-w-srodku-bylo-400-osob,nIdn,1032375",
-"z": "RMF24",
-"d": "2026-12-31T13:24:00+00:00"
-},
-{
 "t": "Ważne telefony do Donalda Tuska i Karola Nawrockiego. Rozmowy z dwoma prezydentami",
 "l": "https://wiadomosci.onet.pl/kraj/donald-tusk-odebral-dwa-pilne-telefony-od-europejskich-przywodcow/zq19l07",
 "z": "Onet",
@@ -138,15 +144,63 @@
 "l": "https://wiadomosci.onet.pl/kraj/bartosz-grodecki-wyslal-pismo-do-premiera-donalda-tuska-taka-dostal-odpowiedz/vlkm2yn",
 "z": "Onet",
 "d": "2026-12-31T12:25:53+00:00"
-},
-{
-"t": "Ujawnia, co w sylwestra dzieje się na SOR-ze. \"Częściej są to młode dziewczyny niż chłopcy\"",
-"l": "https://wiadomosci.onet.pl/kraj/ratownik-ujawnia-co-w-sylwestra-dzieje-sie-na-sor-ze-wspomina-o-policji/0s4nnzj",
-"z": "Onet",
-"d": "2026-12-31T11:38:38+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Trump wyciąga ustawę z czasów zimnej wojny przeciwko krytykom uderzenia na Kubę",
+"l": "https://wiadomosci.onet.pl/swiat/trump-wyciaga-ustawe-z-zimnej-wojny-przeciwko-krytykom-uderzenia-na-kube/drlpxmf",
+"z": "Onet",
+"d": "2027-01-01T01:01:32+00:00"
+},
+{
+"t": "Co z rozejmem w Ukrainie? Wołodymyr Zełenski ocenia",
+"l": "https://wiadomosci.onet.pl/swiat/co-z-rozejmem-w-ukrainie-wolodymyr-zelenski-ocenia/tpp7bjp",
+"z": "Onet",
+"d": "2027-01-01T00:51:43+00:00"
+},
+{
+"t": "Sylwester na świecie. Kolejne kraje witają Nowy Rok [GALERIA ZDJĘĆ]",
+"l": "https://wiadomosci.onet.pl/swiat/sylwester-na-swiecie-kolejne-kraje-witaja-nowy-rok-galeria-zdjec/nzsbezw",
+"z": "Onet",
+"d": "2026-12-31T22:47:07+00:00"
+},
+{
+"t": "27 osób rannych podczas powitania Nowego Roku w pakistańskim Karaczi",
+"l": "https://wiadomosci.onet.pl/swiat/27-osob-rannych-podczas-powitania-nowego-roku-w-pakistanskim-karaczi/0fpk1wr",
+"z": "Onet",
+"d": "2026-12-31T21:43:42+00:00"
+},
+{
+"t": "Gala sylwestrowa Donalda Trumpa. Bilety znacznie podrożały",
+"l": "https://wiadomosci.onet.pl/swiat/bilet-na-gale-sylwestrowa-donalda-trumpa-kosztuje-nawet-105-tys-zl/0rf3ydk",
+"z": "Onet",
+"d": "2026-12-31T20:54:03+00:00"
+},
+{
+"t": "Tysiące Amerykanów utknęło na Kubie. Trump szuka sposobu, by ich wydostać",
+"l": "https://www.rmf24.pl/fakty/swiat/news-tysiace-amerykanow-utknelo-na-kubie-trump-szuka-sposobu-by-i,nIdn,1032409",
+"z": "RMF24",
+"d": "2026-12-31T20:41:00+00:00"
+},
+{
+"t": "Ostatnie takie wystąpienie Emmanuela Macrona. \"Toczy się walka o naszą przyszłość\"",
+"l": "https://wiadomosci.onet.pl/swiat/ostatnie-takie-wystapienie-emmanuela-macrona-toczy-sie-walka-o-nasza-przyszlosc/nvgt6kh",
+"z": "Onet",
+"d": "2026-12-31T20:33:48+00:00"
+},
+{
+"t": "Tak Rosjanie przestrzegają rozejmu. Nie żyją trzy osoby",
+"l": "https://wiadomosci.onet.pl/swiat/rozejm-noworoczny-w-ukrainie-nie-zyje-troje-ukraincow/q1dn80l",
+"z": "Onet",
+"d": "2026-12-31T20:29:25+00:00"
+},
+{
+"t": "Eric zbliża się do Francji. Premier ostrzega przed „bombą meteorologiczną”",
+"l": "https://www.rmf24.pl/fakty/swiat/news-eric-zbliza-sie-do-francji-premier-ostrzega-przed-bomba-mete,nIdn,1032402",
+"z": "RMF24",
+"d": "2026-12-31T20:07:00+00:00"
+},
 {
 "t": "Co, jeśli Kuba odpowie na atak USA? Pentagon chce \"doprecyzowania\" planów",
 "l": "https://wiadomosci.onet.pl/swiat/co-jesli-kuba-odpowie-na-atak-usa-pentagon-chce-doprecyzowania-planow/1yhm8h9",
@@ -178,12 +232,6 @@
 "d": "2026-12-31T17:24:30+00:00"
 },
 {
-"t": "Premier Kosowa: rozszerzenie UE powinno być pilną sprawą. Nie wiemy, czy nowy rok będzie lepszy od poprzedniego",
-"l": "https://wiadomosci.onet.pl/swiat/premier-kosowa-o-ue-czasem-mam-wrazenie-ze-nie-chce-bysmy-przeszkadzali/y97z932",
-"z": "Onet",
-"d": "2026-12-31T16:50:28+00:00"
-},
-{
 "t": "Powerbank w samolocie? Wchodzą nowe zasady",
 "l": "https://www.rmf24.pl/fakty/swiat/news-powerbank-w-samolocie-wchodza-nowe-zasady,nIdn,1032392",
 "z": "RMF24",
@@ -196,52 +244,16 @@
 "d": "2026-12-31T16:06:00+00:00"
 },
 {
-"t": "Kubański reżim chce zademonstrować siłę. Pojazdy wojskowe na ulicach Hawany",
-"l": "https://wiadomosci.onet.pl/swiat/kubanski-rezim-chce-zademonstrowac-sile-pojazdy-wojskowe-na-ulicach-hawany/en3bjfp",
-"z": "Onet",
-"d": "2026-12-31T16:04:48+00:00"
-},
-{
-"t": "Eskalacja w kolejnym regionie świata. W Afryce wrze między sąsiadami",
-"l": "https://wiadomosci.onet.pl/swiat/nowy-punkt-zapalny-na-swiecie-w-afryce-iskrzy-miedzy-sasiadami/yxts1y8",
-"z": "Onet",
-"d": "2026-12-31T16:00:59+00:00"
-},
-{
-"t": "Wojny Trumpa zmieniają Amerykę. Sojusznicy, w tym Polska, boją się nowego podziału świata",
-"l": "https://wiadomosci.onet.pl/swiat/wojny-trumpa-sojusznicy-boja-sie-nowego-podzialu-swiata/jzgwvx3",
-"z": "Onet",
-"d": "2026-12-31T15:45:26+00:00"
-},
-{
 "t": "Strefa Schengen może się powiększyć. Jest ważny sygnał z Brukseli",
 "l": "https://www.rmf24.pl/fakty/swiat/news-strefa-schengen-moze-sie-powiekszyc-jest-wazny-sygnal-z-bruk,nIdn,1032241",
 "z": "RMF24",
 "d": "2026-12-31T15:18:00+00:00"
 },
 {
-"t": "Rosjanie zaatakowali Charków mimo rozejmu. Zginęło dziecko",
-"l": "https://wiadomosci.onet.pl/swiat/mimo-rozejmu-rosyjski-dron-uderzyl-w-samochod-w-charkowie-zginelo-dziecko/wep7hv4",
-"z": "Onet",
-"d": "2026-12-31T15:15:39+00:00"
-},
-{
 "t": "Węgry w szoku po morderstwie dziewięcioletniej Romki",
 "l": "https://www.rmf24.pl/fakty/swiat/news-wegry-w-szoku-po-morderstwie-dziewiecioletniej-romki,nIdn,1032382",
 "z": "RMF24",
 "d": "2026-12-31T14:42:00+00:00"
-},
-{
-"t": "\"Nie zdawałem sobie sprawy, że straciłem wszystkie kończyny\". Jak wojna dotarła do Lwowa [REPORTAŻ]",
-"l": "https://wiadomosci.onet.pl/swiat/nie-wiedzialem-ze-stracilem-wszystkie-konczyny-jak-wojna-dotarla-do-lwowa/2ewjg57",
-"z": "Onet",
-"d": "2026-12-31T14:31:47+00:00"
-},
-{
-"t": "Władimir Putin wygłosił orędzie noworoczne. Zwrócił się do żołnierzy",
-"l": "https://wiadomosci.onet.pl/swiat/wladimir-putin-przemowil-na-koniec-roku-wspomnial-o-wiecznej-rosji/t52679t",
-"z": "Onet",
-"d": "2026-12-31T13:00:23+00:00"
 },
 {
 "t": "Indie: Ogromna lawina zasypała wieś. Nie żyje kilkadziesiąt osób",
@@ -278,21 +290,15 @@
 "l": "https://www.rmf24.pl/fakty/swiat/news-gra-w-kotka-i-myszke-w-imperium-muska-potajemna-operacja-i-o,nIdn,1032341",
 "z": "RMF24",
 "d": "2026-12-31T08:12:00+00:00"
-},
-{
-"t": "Polscy wspinacze porwani przez lawinę w słowackich Tatrach",
-"l": "https://www.rmf24.pl/fakty/swiat/news-polscy-wspinacze-porwani-przez-lawine-w-slowackich-tatrach,nIdn,1032340",
-"z": "RMF24",
-"d": "2026-12-31T07:37:00+00:00"
-},
-{
-"t": "W środku dnia zapadnie noc. Zaćmienie Słońca zobaczymy też z Polski, choć inaczej",
-"l": "https://www.rmf24.pl/fakty/swiat/news-w-srodku-dnia-zapadnie-noc-zacmienie-slonca-zobaczymy-tez-z-,nIdn,1032039",
-"z": "RMF24",
-"d": "2026-12-31T07:26:00+00:00"
 }
 ],
 "religia": [
+{
+"t": "Orszak Trzech Króli w Lublinie",
+"l": "https://archidiecezjalubelska.pl/blog/orszak-trzech-kroli-w-lublinie-2/",
+"z": "Archidiecezja Lubelska",
+"d": "2026-12-31T18:05:00+00:00"
+},
 {
 "t": "Leon XIV modlił się przy żłóbku na Placu św. Piotra",
 "l": "https://www.vaticannews.va/pl/papiez/news/2026-12/po-uroczystych-nieszporach-papiez-wyjechal-na-plac-sw-piotra.html",
@@ -436,12 +442,6 @@
 "l": "https://stacja7.pl/analiza/jak-pierwszy-amerykanski-papiez-zareaguje-na-atak-usa-na-kube/",
 "z": "Stacja7",
 "d": "2026-12-29T11:16:39+00:00"
-},
-{
-"t": "Max – pies przyjęty do papieskiego domu. Wiemy, jak się tam znalazł! [ZDJĘCIA]",
-"l": "https://stacja7.pl/zwatykanu/max-pies-przyjety-do-papieskiego-domu-wiemy-jak-sie-tam-znalazl-zdjecia/",
-"z": "Stacja7",
-"d": "2026-12-29T09:36:07+00:00"
 }
 ],
 "rolnicze": [
