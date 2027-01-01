@@ -1,8 +1,110 @@
 {
-"zaktualizowano": "2027-01-01T01:33:13+00:00",
+"zaktualizowano": "2027-01-01T09:33:21+00:00",
 "polska": [
 {
-"t": "Polska wita Nowy Rok. Tak wyglądał sylwester [GALERIA ZDJĘĆ]",
+"t": "Groźny wypadek w Małopolsce. Zderzyły się trzy auta, 9 osób rannych",
+"l": "https://www.rmf24.pl/regiony/zakopane/news-grozny-wypadek-w-malopolsce-zderzyly-sie-trzy-auta-9-osob-ra,nIdn,1032424",
+"z": "RMF24",
+"d": "2027-01-01T09:06:00+00:00"
+},
+{
+"t": "Nowa stawka świadczenia pielęgnacyjnego. Zmiany od 1 stycznia 2027 r.",
+"l": "https://wiadomosci.onet.pl/kraj/wyplaca-3488-zl-od-1-stycznia-oto-komu-przysluguje-swiadczenie/ynmglyl",
+"z": "Onet",
+"d": "2027-01-01T09:00:00+00:00"
+},
+{
+"t": "Policja podsumowała sylwestra. Tysiące interwencji w ostatnim dniu roku",
+"l": "https://wiadomosci.onet.pl/kraj/sylwester-podsumowany-przez-policje-sluzby-pokazaly-statystyki/9tbjrk9",
+"z": "Onet",
+"d": "2027-01-01T08:51:38+00:00"
+},
+{
+"t": "Karol Nawrocki zwycięzcą sondażu. W 2026 roku pokonał Igę Świątek i Jerzego Owsiaka",
+"l": "https://wiadomosci.onet.pl/kraj/karol-nawrocki-zwyciezca-sondazu-w-2026-roku-pokonal-ige-swiatek-i-jerzego-owsiaka/ggrc0vb",
+"z": "Onet",
+"d": "2027-01-01T08:15:06+00:00"
+},
+{
+"t": "Rekordzistka na mapie Polski. Ta wieś jest większa niż niektóre państwa Europy razem wzięte",
+"l": "https://www.rmf24.pl/regiony/zakopane/news-rekordzistka-na-mapie-polski-ta-wies-jest-wieksza-niz-niekto,nIdn,1031971",
+"z": "RMF24",
+"d": "2027-01-01T08:14:00+00:00"
+},
+{
+"t": "Nie żyje Marcin „Różal” Różalski. Miał 48 lat",
+"l": "https://www.rmf24.pl/nie-zyje/news-nie-zyje-marcin-rozal-rozalski-mial-48-lat,nIdn,1032419",
+"z": "RMF24",
+"d": "2027-01-01T08:03:00+00:00"
+},
+{
+"t": "Tragiczny sylwester. Dwie osoby nie żyją po pożarze w Katowicach",
+"l": "https://www.rmf24.pl/fakty/polska/news-tragiczny-sylwester-dwie-osoby-nie-zyja-po-pozarze-w-katowic,nIdn,1032418",
+"z": "RMF24",
+"d": "2027-01-01T07:39:00+00:00"
+},
+{
+"t": "W tej części Polski znów zrobi się biało. IMGW ostrzega również przed wichurami",
+"l": "https://www.rmf24.pl/fakty/polska/news-w-tej-czesci-polski-znow-zrobi-sie-bialo-imgw-ostrzega-rowni,nIdn,1032415",
+"z": "RMF24",
+"d": "2027-01-01T07:22:00+00:00"
+},
+{
+"t": "Rewolucja na mapie Polski. Koniec z tymi nazwami",
+"l": "https://www.rmf24.pl/fakty/polska/news-rewolucja-na-mapie-polski-koniec-z-tymi-nazwami,nIdn,1032416",
+"z": "RMF24",
+"d": "2027-01-01T07:10:00+00:00"
+},
+{
+"t": "Te imiona rodzice najczęściej wybierali dla swoich dzieci w 2026 roku",
+"l": "https://www.rmf24.pl/regiony/news-te-imiona-rodzice-najczesciej-wybierali-dla-swoich-dzieci-w-,nIdn,1032089",
+"z": "RMF24",
+"d": "2027-01-01T06:57:00+00:00"
+},
+{
+"t": "Poważny wypadek w sylwestra w Małopolsce. Quad zderzył się z osobówką",
+"l": "https://www.rmf24.pl/regiony/krakow/news-powazny-wypadek-w-sylwestra-w-malopolsce-quad-zderzyl-sie-z-,nIdn,1032413",
+"z": "RMF24",
+"d": "2027-01-01T06:54:00+00:00"
+},
+{
+"t": "Minimalna krajowa 2027 już obowiązuje. Sprawdź, ile wynosi wynagrodzenie „na rękę”",
+"l": "https://www.rmf24.pl/fakty/ekonomia/news-minimalna-krajowa-2027-juz-obowiazuje-sprawdz-ile-wynosi-wyn,nIdn,1032411",
+"z": "RMF24",
+"d": "2027-01-01T06:33:00+00:00"
+},
+{
+"t": "Skazany w głośnej sprawie dostał medal od prezydenta. Poznaliśmy nowe szczegóły",
+"l": "https://wiadomosci.onet.pl/kraj/skazany-w-sprawie-zbrodni-polanieckiej-dostal-medal-mamy-nowe-szczegoly/mjq7sxs",
+"z": "Onet",
+"d": "2027-01-01T06:09:52+00:00"
+},
+{
+"t": "Taka pogoda czeka nas na początku Nowego Roku. Nie napawa optymizmem",
+"l": "https://wiadomosci.onet.pl/kraj/jaka-pogoda-czeka-nas-na-poczatku-nowego-roku-imgw-zapowiada-deszcz/5j5b2kw",
+"z": "Onet",
+"d": "2027-01-01T06:00:19+00:00"
+},
+{
+"t": "Nowe terapie na liście leków refundowanych. Zmiany od 1 stycznia 2027 r.",
+"l": "https://wiadomosci.onet.pl/kraj/nowe-zasady-refundacji-lekow-zmiany-wchodza-w-zycie-od-1-stycznia-2027-r/wc11dxk",
+"z": "Onet",
+"d": "2027-01-01T06:00:00+00:00"
+},
+{
+"t": "Pół roku po aferze w Szpitalu Południowym. Milionowa kara, zarzuty dla lekarza i śledztwa prokuratury [SPRAWDZAMY]",
+"l": "https://wiadomosci.onet.pl/kraj/pol-roku-po-aferze-w-szpitalu-poludniowym-milionowa-kara-zarzuty-dla-lekarza-i/7dp9slm",
+"z": "Onet",
+"d": "2027-01-01T05:00:00+00:00"
+},
+{
+"t": "Jaki może być 2027 r.? Zapytaliśmy o to Polaków. Widać pewne tendencje [SONDAŻ]",
+"l": "https://wiadomosci.onet.pl/kraj/sondaz-o-2027-r-pokazuje-podzial-mlodzi-patrza-na-przyszlosc-inaczej/55l2eye",
+"z": "Onet",
+"d": "2027-01-01T04:30:00+00:00"
+},
+{
+"t": "Polska powitała Nowy Rok. Tak wyglądał sylwester [ZDJĘCIA I NAGRANIA]",
 "l": "https://wiadomosci.onet.pl/kraj/wybila-polnoc-witamy-2027-rok/1mcs9de",
 "z": "Onet",
 "d": "2026-12-31T23:00:23+00:00"
@@ -32,121 +134,61 @@
 "d": "2026-12-31T19:05:34+00:00"
 },
 {
-"t": "Którymi drogami pojedziemy w przyszłym roku? GDDKiA przedstawia plany na 2027 r.",
-"l": "https://www.rmf24.pl/fakty/polska/news-ktorymi-drogami-pojedziemy-w-przyszlym-roku-gddkia-przedstaw,nIdn,1032403",
-"z": "RMF24",
-"d": "2026-12-31T19:04:00+00:00"
-},
-{
 "t": "Armia USA skonfiskowała kryptowaluty Iranu. Środki warte blisko 2 mld zł",
 "l": "https://wiadomosci.onet.pl/kraj/armia-usa-przejela-kryptowaluty-iranu-wyplaci-srodki-ofiarom-zamachow/35lnjks",
 "z": "Onet",
 "d": "2026-12-31T18:31:16+00:00"
 },
 {
-"t": "Zmarł ks. Mieczysław Polak. Był bratem prymasa Polski",
-"l": "https://www.rmf24.pl/regiony/poznan/news-zmarl-ks-mieczyslaw-polak-byl-bratem-prymasa-polski,nIdn,1032398",
-"z": "RMF24",
-"d": "2026-12-31T17:56:00+00:00"
-},
-{
 "t": "Polska interweniuje po wtargnięciu rosyjskiego drona. \"Domagamy się\"",
 "l": "https://wiadomosci.onet.pl/kraj/polska-interweniuje-w-sprawie-rosji-domagamy-sie/7qfle31",
 "z": "Onet",
 "d": "2026-12-31T17:45:30+00:00"
-},
-{
-"t": "Młodzi mężczyźni zginęli w Boże Narodzenie. „Kierujący nie miał uprawnień”",
-"l": "https://www.rmf24.pl/regiony/krakow/news-mlodzi-mezczyzni-zgineli-w-boze-narodzenie-kierujacy-nie-mia,nIdn,1032395",
-"z": "RMF24",
-"d": "2026-12-31T17:39:00+00:00"
-},
-{
-"t": "MSZ: Rosjanie dostali od nas notę i zdjęcie swojego drona",
-"l": "https://www.rmf24.pl/fakty/polska/news-msz-rosjanie-dostali-od-nas-note-i-zdjecie-swojego-drona,nIdn,1032397",
-"z": "RMF24",
-"d": "2026-12-31T17:38:00+00:00"
-},
-{
-"t": "\"Z policyjnej relacji z 7 listopada zapamiętałem jeden szczegół\". Dziennikarze Onetu podsumowują 2026 r. [GŁOS REDAKCJI]",
-"l": "https://wiadomosci.onet.pl/kraj/wojna-tuska-z-nawrockim-i-paradoks-brauna-dziennikarze-onetu-o-2026-r-glos-redakcji/je9mkpw",
-"z": "Onet",
-"d": "2026-12-31T17:33:00+00:00"
-},
-{
-"t": "Wszedł do mieszkania i zasnął koło obcej kobiety. Interweniowała policja",
-"l": "https://wiadomosci.onet.pl/kraj/wszedl-do-obcego-mieszkania-i-zasnal-w-cudzym-lozku-interweniowala-policja/9b0kdjc",
-"z": "Onet",
-"d": "2026-12-31T16:29:06+00:00"
-},
-{
-"t": "Kłótnia o amerykańską bazę? Bartosz Grodecki dostał odpowiedź rządu",
-"l": "https://www.rmf24.pl/fakty/polityka/news-klotnia-o-amerykanska-baze-bartosz-grodecki-dostal-odpowiedz,nIdn,1032385",
-"z": "RMF24",
-"d": "2026-12-31T15:16:00+00:00"
-},
-{
-"t": "Prezydent przedłużył misje polskich żołnierzy w Iraku, Libanie i Turcji",
-"l": "https://www.rmf24.pl/fakty/polska/news-prezydent-przedluzyl-misje-polskich-zolnierzy-w-iraku-libani,nIdn,1032386",
-"z": "RMF24",
-"d": "2026-12-31T15:14:00+00:00"
-},
-{
-"t": "Nieprawidłowości w więziennictwie. Poseł PiS wśród oskarżonych",
-"l": "https://www.rmf24.pl/fakty/polska/news-nieprawidlowosci-w-wieziennictwie-posel-pis-wsrod-oskarzonyc,nIdn,1032381",
-"z": "RMF24",
-"d": "2026-12-31T14:50:00+00:00"
-},
-{
-"t": "Sławomir Mentzen odpowiada Donaldowi Tuskowi. \"To pan dzwoni\"",
-"l": "https://wiadomosci.onet.pl/kraj/slawomir-mentzen-odpowiada-donaldowi-tuskowi-ale-to-pan-dzwoni/sb8y3n4",
-"z": "Onet",
-"d": "2026-12-31T14:49:53+00:00"
-},
-{
-"t": "Kiedy ruszą rozprawy w TK? Anna Korwin-Piotrowska wskazuje termin",
-"l": "https://wiadomosci.onet.pl/kraj/rozprawy-w-tk-nieco-pozniej-anna-korwin-piotrowska-mowi-o-przeszkodach/vbyfk2c",
-"z": "Onet",
-"d": "2026-12-31T14:40:28+00:00"
-},
-{
-"t": "Jest decyzja prezydenta w sprawie misji polskich żołnierzy za granicą",
-"l": "https://wiadomosci.onet.pl/kraj/jest-decyzja-prezydenta-w-sprawie-misji-polskich-zolnierzy-za-granica/mg6sm5c",
-"z": "Onet",
-"d": "2026-12-31T14:26:57+00:00"
-},
-{
-"t": "Nowy rok, nowa ekspresówka. Oddano kolejny fragment S19",
-"l": "https://www.rmf24.pl/regiony/bialystok/news-nowy-rok-nowa-ekspresowka-oddano-kolejny-fragment-s19,nIdn,1032379",
-"z": "RMF24",
-"d": "2026-12-31T14:02:00+00:00"
-},
-{
-"t": "Ruch prokuratury w sprawie Michała Wosia. Akt oskarżenia przeciwko posłowi PiS",
-"l": "https://wiadomosci.onet.pl/kraj/ruch-prokuratury-w-sprawie-michala-wosia-akt-oskarzenia-przeciwko-poslowi-pis/9y8t05d",
-"z": "Onet",
-"d": "2026-12-31T13:40:51+00:00"
-},
-{
-"t": "Pilna rozmowa z przywódcami Finlandii i Ukrainy. Tusk informuje",
-"l": "https://www.rmf24.pl/fakty/polska/news-pilna-rozmowa-z-przywodcami-finlandii-i-ukrainy-tusk-informu,nIdn,1032377",
-"z": "RMF24",
-"d": "2026-12-31T13:34:00+00:00"
-},
-{
-"t": "Ważne telefony do Donalda Tuska i Karola Nawrockiego. Rozmowy z dwoma prezydentami",
-"l": "https://wiadomosci.onet.pl/kraj/donald-tusk-odebral-dwa-pilne-telefony-od-europejskich-przywodcow/zq19l07",
-"z": "Onet",
-"d": "2026-12-31T13:18:27+00:00"
-},
-{
-"t": "Człowiek prezydenta ujawnił treść pisma od premiera. Nie kryje żalu",
-"l": "https://wiadomosci.onet.pl/kraj/bartosz-grodecki-wyslal-pismo-do-premiera-donalda-tuska-taka-dostal-odpowiedz/vlkm2yn",
-"z": "Onet",
-"d": "2026-12-31T12:25:53+00:00"
 }
 ],
 "swiat": [
+{
+"t": "Strategia szoku i trwogi zawiodła na Kubie. Trump ma już tylko dwa wyjścia",
+"l": "https://wiadomosci.onet.pl/swiat/strategia-szoku-i-trwogi-zawiodla-na-kubie-trump-ma-juz-tylko-dwa-wyjscia/04evmct",
+"z": "Onet",
+"d": "2027-01-01T09:25:42+00:00"
+},
+{
+"t": "Przesłanie papieża na 2027 rok. Leon XIV zaakcentował jedną rzecz",
+"l": "https://www.rmf24.pl/fakty/swiat/news-przeslanie-papieza-na-2027-rok-leon-xiv-zaakcentowal-jedna-r,nIdn,1032421",
+"z": "RMF24",
+"d": "2027-01-01T08:46:00+00:00"
+},
+{
+"t": "Feta w iście zachodnim stylu. Kim Dzong Un przywitał Nowy Rok na stadionie",
+"l": "https://www.rmf24.pl/fakty/swiat/news-feta-w-iscie-zachodnim-stylu-kim-dzong-un-przywital-nowy-rok,nIdn,1032422",
+"z": "RMF24",
+"d": "2027-01-01T08:41:00+00:00"
+},
+{
+"t": "Tylu żołnierzy straciła Rosja w ciągu ostatniej doby. Ukraina podała dane",
+"l": "https://wiadomosci.onet.pl/swiat/tylu-zolnierzy-stracila-rosja-w-ciagu-ostatniej-doby-ukraina-podala-dane/611lvd6",
+"z": "Onet",
+"d": "2027-01-01T07:35:48+00:00"
+},
+{
+"t": "Donald Trump bez ogródek o rodzinie Castro. „Myślę, że wyjadą”",
+"l": "https://www.rmf24.pl/fakty/swiat/news-donald-trump-bez-ogrodek-o-rodzinie-castro-mysle-ze-wyjada,nIdn,1032412",
+"z": "RMF24",
+"d": "2027-01-01T06:21:00+00:00"
+},
+{
+"t": "Gorzkie słowa Zełenskiego. Mówi o fortelu Putina i zdradzie niektórych sojuszników",
+"l": "https://www.rmf24.pl/fakty/swiat/news-gorzkie-slowa-zelenskiego-mowi-o-fortelu-putina-i-zdradzie-n,nIdn,1032410",
+"z": "RMF24",
+"d": "2027-01-01T05:07:00+00:00"
+},
+{
+"t": "Donald Trump podnosi cła na auta z Kanady",
+"l": "https://wiadomosci.onet.pl/swiat/donald-trump-podnosi-cla-na-auta-z-kanady/xmw6st1",
+"z": "Onet",
+"d": "2027-01-01T01:52:18+00:00"
+},
 {
 "t": "Trump wyciąga ustawę z czasów zimnej wojny przeciwko krytykom uderzenia na Kubę",
 "l": "https://wiadomosci.onet.pl/swiat/trump-wyciaga-ustawe-z-zimnej-wojny-przeciwko-krytykom-uderzenia-na-kube/drlpxmf",
@@ -160,7 +202,7 @@
 "d": "2027-01-01T00:51:43+00:00"
 },
 {
-"t": "Sylwester na świecie. Kolejne kraje witają Nowy Rok [GALERIA ZDJĘĆ]",
+"t": "Sylwester na świecie. Kolejne kraje powitały Nowy Rok [GALERIA ZDJĘĆ]",
 "l": "https://wiadomosci.onet.pl/swiat/sylwester-na-swiecie-kolejne-kraje-witaja-nowy-rok-galeria-zdjec/nzsbezw",
 "z": "Onet",
 "d": "2026-12-31T22:47:07+00:00"
@@ -214,24 +256,6 @@
 "d": "2026-12-31T19:28:28+00:00"
 },
 {
-"t": "Do Francji zbliża się groźny orkan. \"Bomba meteorologiczna\"",
-"l": "https://wiadomosci.onet.pl/swiat/do-francji-zbliza-sie-grozny-orkan-bomba-meteorologiczna/6mnm1lm",
-"z": "Onet",
-"d": "2026-12-31T18:58:16+00:00"
-},
-{
-"t": "Konflikt USA i Izraela z Iranem grozi wybuchem na nowo. \"Jesteśmy gotowi na wojnę\"",
-"l": "https://wiadomosci.onet.pl/swiat/konflikt-usa-i-izraela-z-iranem-grozi-eskalacja-jestesmy-gotowi-na-wojne/jxg3tpp",
-"z": "Onet",
-"d": "2026-12-31T18:33:31+00:00"
-},
-{
-"t": "Ukraińskie służby specjalne wspierały sudańską bojówkę oskarżoną o ludobójstwo",
-"l": "https://wiadomosci.onet.pl/swiat/ukraina-wspierala-oskarzonych-o-ludobojstwo-rebeliantow-w-sudanie/mhltgm3",
-"z": "Onet",
-"d": "2026-12-31T17:24:30+00:00"
-},
-{
 "t": "Powerbank w samolocie? Wchodzą nowe zasady",
 "l": "https://www.rmf24.pl/fakty/swiat/news-powerbank-w-samolocie-wchodza-nowe-zasady,nIdn,1032392",
 "z": "RMF24",
@@ -266,33 +290,27 @@
 "l": "https://www.rmf24.pl/fakty/swiat/news-kolejnych-350-obroncow-ukrainy-powrocilo-do-kraju-zelenski-o,nIdn,1032362",
 "z": "RMF24",
 "d": "2026-12-31T10:48:00+00:00"
-},
-{
-"t": "Premier zostanie sąsiadem byłego premiera? Netanjahu nie chce opuścić rezydencji",
-"l": "https://www.rmf24.pl/fakty/swiat/news-premier-zostanie-sasiadem-bylego-premiera-netanjahu-nie-chce,nIdn,1032358",
-"z": "RMF24",
-"d": "2026-12-31T10:29:00+00:00"
-},
-{
-"t": "600-tysięczny kraj najbliżej dołączenia do UE. Bruksela podjęła ważną decyzję",
-"l": "https://www.rmf24.pl/fakty/swiat/news-600-tysieczny-kraj-najblizej-dolaczenia-do-ue-bruksela-podje,nIdn,1032233",
-"z": "RMF24",
-"d": "2026-12-31T10:16:00+00:00"
-},
-{
-"t": "Od Kiritimati po bezludne wyspy Pacyfiku. Tak świat wita Nowy Rok",
-"l": "https://www.rmf24.pl/fakty/swiat/news-od-kiritimati-po-bezludne-wyspy-pacyfiku-tak-swiat-wita-nowy,nIdn,1032354",
-"z": "RMF24",
-"d": "2026-12-31T10:00:00+00:00"
-},
-{
-"t": "„Gra w kotka i myszkę” w imperium Muska. Potajemna operacja i obchodzenie blokad konkurencji",
-"l": "https://www.rmf24.pl/fakty/swiat/news-gra-w-kotka-i-myszke-w-imperium-muska-potajemna-operacja-i-o,nIdn,1032341",
-"z": "RMF24",
-"d": "2026-12-31T08:12:00+00:00"
 }
 ],
 "religia": [
+{
+"t": "Przewodniczący KEP na Nowy Rok 2027",
+"l": "https://www.vaticannews.va/pl/kosciol/news/2027-01/zyczenia-noworoczne-przewodniczacego-kep.html",
+"z": "Vatican News",
+"d": "2027-01-01T08:21:06+00:00"
+},
+{
+"t": "Papież: polityka powinna wykorzystać technologię w służbie pokoju",
+"l": "https://www.vaticannews.va/pl/papiez/news/2027-01/oredzie-leona-xiv-na-swiatowy-dzien-pokoju-2027.html",
+"z": "Vatican News",
+"d": "2027-01-01T07:33:00+00:00"
+},
+{
+"t": "Leon XIV do Polaków w 2026 r. Najważniejsze przesłania",
+"l": "https://www.vaticannews.va/pl/papiez/news/2027-01/leon-xiv-do-polakow-w-2026-r-najwazniejsze-przeslania.html",
+"z": "Vatican News",
+"d": "2027-01-01T06:46:17+00:00"
+},
 {
 "t": "Orszak Trzech Króli w Lublinie",
 "l": "https://archidiecezjalubelska.pl/blog/orszak-trzech-kroli-w-lublinie-2/",
@@ -354,28 +372,10 @@
 "d": "2026-12-31T11:03:47+00:00"
 },
 {
-"t": "Rok Leona XIV: głos pokoju w zranionym świecie",
-"l": "https://www.vaticannews.va/pl/papiez/news/2026-12/rok-leona-xiv-glos-pokoju-w-zranionym-swiecie.html",
-"z": "Vatican News",
-"d": "2026-12-31T10:32:00+00:00"
-},
-{
-"t": "100. rocznica urodzin Benedykta XVI: obchody w Watykanie i na świecie",
-"l": "https://www.vaticannews.va/pl/watykan/news/2026-12/100-rocznica-urodzin-benedykta-xvi-uroczystosci-jubileuszowe.html",
-"z": "Vatican News",
-"d": "2026-12-31T09:25:00+00:00"
-},
-{
 "t": "Zmarł ks. Edmund Markiewicz – kapłan diecezji sandomierskiej",
 "l": "https://archidiecezjalubelska.pl/blog/zmarl-ks-edmund-markiewicz-kaplan-diecezji-sandomierskiej/",
 "z": "Archidiecezja Lubelska",
 "d": "2026-12-31T09:02:00+00:00"
-},
-{
-"t": "Ponad 2,4 mln uczestników spotkań z Leonem XIV w 2026 roku",
-"l": "https://www.vaticannews.va/pl/watykan/news/2026-12/ponad-2-4-mln-uczestnikow-spotkan-z-leonem-xiv-w-2026-roku.html",
-"z": "Vatican News",
-"d": "2026-12-31T08:24:00+00:00"
 },
 {
 "t": "Czuwanie modlitewne Taizé z Łodzi w telewizji. Już dziś transmisja!",
@@ -445,6 +445,36 @@
 }
 ],
 "rolnicze": [
+{
+"t": "Kalendarz biodynamiczny na styczeń 2027. Co już siać, przycinać i sadzić w ogrodzie?",
+"l": "https://www.tygodnik-rolniczy.pl/wies-i-rodzina/ogrod/kalendarz-biodynamiczny-styczen-2697628",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2027-01-01T09:00:00+00:00"
+},
+{
+"t": "Ceny kukurydzy 2027 na MATIF. Listopad o 148 zł/t tańszy niż marzec",
+"l": "https://www.agrofakt.pl/ceny-kukurydzy-2027-matif-kontrakty/",
+"z": "Agrofakt",
+"d": "2027-01-01T08:44:52+00:00"
+},
+{
+"t": "Zwyczaje noworoczne na dawnej wsi. Jak gospodarze wróżyli sobie urodzaj?",
+"l": "https://www.agrofakt.pl/zwyczaje-noworoczne-na-dawnej-polskiej-wsi/",
+"z": "Agrofakt",
+"d": "2027-01-01T08:31:24+00:00"
+},
+{
+"t": "Syn choruje na schizofrenię, bank udzielił mu kredytu. Czy taka umowa jest ważna?",
+"l": "https://www.tygodnik-rolniczy.pl/prawo/porady-prawne/syn-choruje-na-schizofrenie-bank-udzielil-mu-kredytu-czy-taka-umowa-jest-wazna-2697522",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2027-01-01T08:00:00+00:00"
+},
+{
+"t": "14 ton pszenicy bez pługa i 20 ton kukurydzy z hektara. Takie plony zebrali polscy rolnicy",
+"l": "https://www.tygodnik-rolniczy.pl/uprawa/14-ton-pszenicy-bez-pluga-i-20-ton-kukurydzy-z-hektara-takie-plony-zebrali-polscy-rolnicy-2697521",
+"z": "Tygodnik Poradnik Rolniczy",
+"d": "2027-01-01T07:00:00+00:00"
+},
 {
 "t": "Koniec 2026 r. na rynku zbóż – jakie ceny i opłacalność produkcji?",
 "l": "https://www.agropolska.pl/prawo-i-pieniadze/koniec-2026-r-na-rynku-zboz-jakie-ceny-i-oplacalnosc-produkcji/",
@@ -564,36 +594,6 @@
 "l": "https://www.agropolska.pl/hodowla/drob/dwa-ogniska-grypy-ptakow-154-na-koniec-2026-roku/",
 "z": "agroPolska",
 "d": "2026-12-31T11:20:30+00:00"
-},
-{
-"t": "Ojciec zalesił 25 ha, syn chce odzyskać 2 ha pod uprawę. Jest odpowiedź ministerstwa",
-"l": "https://www.tygodnik-rolniczy.pl/prawo/porady-prawne/ojciec-zalesil-25-ha-syn-chce-odzyskac-2-ha-pod-uprawe-jest-odpowiedz-ministerstwa-2697376",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-31T11:00:00+00:00"
-},
-{
-"t": "Premia dla młodych rolników. Rok dłużej na inwestycje, jest jedno „ale”",
-"l": "https://www.agrofakt.pl/premia-dla-mlodych-rolnikow-aneks-biznesplan-2027/",
-"z": "Agrofakt",
-"d": "2026-12-31T10:06:05+00:00"
-},
-{
-"t": "Mniej mleka, więcej paszy i problemy z rozrodem. Co naprawdę dzieje się w oborze?",
-"l": "https://www.tygodnik-rolniczy.pl/mleko/rozrod-krow/mniej-mleka-wiecej-paszy-i-problemy-z-rozrodem-co-naprawde-dzieje-sie-w-oborze-2697515",
-"z": "Tygodnik Poradnik Rolniczy",
-"d": "2026-12-31T10:00:00+00:00"
-},
-{
-"t": "Transport pojazdów rolniczych wstrzymany. Zestaw trafił na parking",
-"l": "https://www.agropolska.pl/aktualnosci/polska/transport-pojazdow-rolniczych-wstrzymany-zestaw-trafil-na-parking/",
-"z": "agroPolska",
-"d": "2026-12-31T09:30:14+00:00"
-},
-{
-"t": "Rolnik powiększył gospodarstwo pięciokrotnie. Teraz nie ma co dokupić",
-"l": "https://www.agrofakt.pl/liczba-gospodarstw-rolnych-koncentracja-ziemi-brak-nastepcy/",
-"z": "Agrofakt",
-"d": "2026-12-31T09:23:23+00:00"
 }
 ]
 }
